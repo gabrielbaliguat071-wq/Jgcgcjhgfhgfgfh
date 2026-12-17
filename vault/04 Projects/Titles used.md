@@ -176,3 +176,9 @@
 - Is Dan Marino a Top 10 QB of All Time? 🐬 (tv6 marino)
 - His Parents Were in the Chat the Whole Time ❤️ (tv6 artist)
 - He's Signed a TON of These… but Never Kept One 🎟️ (tv6 keepsake)
+
+### byb26 text redo (Dec 17)
+User: text must not look AI-made. Hooks now lowercase, one coloured word, no "…"/ALL CAPS, no question CTA:
+- bbiverson: "he gave his boy a free box | and it hit a superfractor"
+- bbtrout: "ohtani and trout on one card | and it's a 1/1"
+- bblebron: "they pulled a $25k+ lebron | and completely lost it"

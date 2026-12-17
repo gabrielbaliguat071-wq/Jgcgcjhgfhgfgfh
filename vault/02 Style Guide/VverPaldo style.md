@@ -45,3 +45,6 @@ The style used for the "Guess the fake millionaire" and Trevor stream edits (Nov
 ## Text hooks
 - Curiosity + specific number or twist, true to the footage: "$20,000 card… now worth $500?!", "They voted him the FAKE… he was REAL".
 - Campaign rules win (e.g. FOMO: "Guess the millionaire LARPER" variants + @fomo; HardScope: @HardScope + #r3born, no FaZe).
+
+## Human text rule (Dec 17)
+User said hooks "look AI made". Write top text like a person types: lowercase, plain words, one coloured word, no "X… | then Y" formula, no ALL CAPS, no engagement-question CTA. Titles/descriptions short and casual too.
