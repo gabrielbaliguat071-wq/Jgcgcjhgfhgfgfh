@@ -2823,5 +2823,9747 @@
   "hardcut": true,
   "cutSfx": "s_camflash.mp3",
   "src": "g67_tvsweat.mp4"
+ },
+ "tvtells": {
+  "top": "How an NFL QB knows who's open BEFORE the snap",
+  "hl": {
+   "BEFORE": "#58EE28"
+  },
+  "cta": "*could you read this?*",
+  "music": [
+   "phonk_n",
+   22.4
+  ],
+  "ctaAt": [
+   "c4",
+   "huddle"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "wide"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "coverage"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "immediately"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c4",
+     "seam"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c4",
+    "seam"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "wide"
+   ],
+   [
+    "hook",
+    "open"
+   ],
+   [
+    "c1",
+    "coverages"
+   ],
+   [
+    "c1",
+    "tells"
+   ],
+   [
+    "c3",
+    "motion"
+   ],
+   [
+    "c3",
+    "formation"
+   ],
+   [
+    "c3",
+    "show"
+   ],
+   [
+    "c3",
+    "immediately"
+   ],
+   [
+    "c4",
+    "right"
+   ],
+   [
+    "c4",
+    "cover"
+   ],
+   [
+    "c4",
+    "seam"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c3",
+    "immediately"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c4"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "open"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "immediately"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c4",
+     "seam"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c4",
+     "seam"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvtells.mp4"
+ },
+ "tvpen": {
+  "top": "Peyton Manning CALLED him about his autograph",
+  "hl": {
+   "CALLED": "#58EE28"
+  },
+  "cta": "*is your signature goated?*",
+  "music": [
+   "blue_n",
+   21.5
+  ],
+  "ctaAt": [
+   "c2",
+   "mentioned"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "big"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "goated"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "peyton"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "goated"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "big"
+   ],
+   [
+    "hook",
+    "nice"
+   ],
+   [
+    "hook",
+    "signature"
+   ],
+   [
+    "c1",
+    "consistent"
+   ],
+   [
+    "c1",
+    "beautiful"
+   ],
+   [
+    "c1",
+    "goated"
+   ],
+   [
+    "c2",
+    "told"
+   ],
+   [
+    "c2",
+    "peyton"
+   ],
+   [
+    "c2",
+    "manning"
+   ],
+   [
+    "c2",
+    "called"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c2",
+    "peyton"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "every"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "c1",
+     "goated"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "peyton"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "hook",
+     "signature"
+    ],
+    "kind": "png",
+    "file": "e_heart.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvpen.mp4"
+ },
+ "tvworth": {
+  "top": "Why his COLLEGE 1 of 1 is worth way LESS",
+  "hl": {
+   "COLLEGE": "#58EE28",
+   "LESS": "#F40305"
+  },
+  "cta": "*would you rather have which?*",
+  "music": [
+   "funkabn_n",
+   33.2
+  ],
+  "ctaAt": [
+   "c2",
+   "hobby"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "$2"
+    ],
+    "R"
+   ],
+   [
+    [
+     "hook",
+     "million"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "20"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "million"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "$2"
+   ],
+   [
+    "hook",
+    "potentially"
+   ],
+   [
+    "hook",
+    "million"
+   ],
+   [
+    "c1",
+    "unbelievable"
+   ],
+   [
+    "c1",
+    "10"
+   ],
+   [
+    "c1",
+    "20"
+   ],
+   [
+    "c1",
+    "works"
+   ],
+   [
+    "c2",
+    "hobby"
+   ],
+   [
+    "c2",
+    "nfl"
+   ],
+   [
+    "c2",
+    "clemson"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "million"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "works"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "million"
+    ],
+    "kind": "sfx",
+    "file": "s_money.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "hook",
+     "million"
+    ],
+    "kind": "ov",
+    "file": "cashfall.mp4",
+    "dur": 45
+   },
+   {
+    "at": [
+     "hook",
+     "wow"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "20"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvworth.mp4"
+ },
+ "tvplate": {
+  "top": "College football did NOT prepare him for this",
+  "hl": {
+   "NOT": "#F40305"
+  },
+  "cta": "*is the NFL jump that big?*",
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "ctaAt": [
+   "c3",
+   "layer"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "different"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "recognition"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "plate"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c3",
+     "diagnose"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "plate"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "college"
+   ],
+   [
+    "hook",
+    "world"
+   ],
+   [
+    "c1",
+    "ton"
+   ],
+   [
+    "c1",
+    "recognition"
+   ],
+   [
+    "c1",
+    "protections"
+   ],
+   [
+    "c1",
+    "successful"
+   ],
+   [
+    "c2",
+    "plate"
+   ],
+   [
+    "c2",
+    "multiple"
+   ],
+   [
+    "c2",
+    "huddle"
+   ],
+   [
+    "c2",
+    "protection"
+   ],
+   [
+    "c3",
+    "whole"
+   ],
+   [
+    "c3",
+    "diagnose"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c2",
+    "plate"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "world"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "plate"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c3",
+     "diagnose"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.35
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvplate.mp4"
+ },
+ "tvnapkin": {
+  "top": "Why one patch is worth $15,000 and the other is a NAPKIN",
+  "hl": {
+   "$15,000": "#58EE28",
+   "NAPKIN": "#F40305"
+  },
+  "cta": "*would you know the difference?*",
+  "music": [
+   "montagem_n",
+   24.0
+  ],
+  "ctaAt": [
+   "c2",
+   "nicer"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "napkin"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "15"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "nicer"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "15"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "napkin"
+   ],
+   [
+    "c1",
+    "nice"
+   ],
+   [
+    "c1",
+    "15"
+   ],
+   [
+    "c1",
+    "jaguar"
+   ],
+   [
+    "c1",
+    "face"
+   ],
+   [
+    "c2",
+    "two"
+   ],
+   [
+    "c2",
+    "nicer"
+   ],
+   [
+    "c2",
+    "covers"
+   ],
+   [
+    "c2",
+    "swoosh"
+   ],
+   [
+    "c3",
+    "risk"
+   ],
+   [
+    "c3",
+    "hands"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "15"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "like"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "napkin"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "napkin"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c1",
+     "15"
+    ],
+    "kind": "sfx",
+    "file": "s_money.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c2",
+     "swoosh"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvnapkin.mp4"
+ },
+ "tvsign": {
+  "top": "Trevor is NOT a redemption guy\u2026 here's why",
+  "hl": {
+   "NOT": "#F40305"
+  },
+  "cta": "*should redemptions be banned?*",
+  "music": [
+   "phonk_n",
+   22.4
+  ],
+  "ctaAt": [
+   "c3",
+   "chase"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "redemption"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "woodson"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "gold"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "gold"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "trevor"
+   ],
+   [
+    "hook",
+    "sign"
+   ],
+   [
+    "c1",
+    "redemption"
+   ],
+   [
+    "c1",
+    "last"
+   ],
+   [
+    "c1",
+    "woodson"
+   ],
+   [
+    "c2",
+    "rookie"
+   ],
+   [
+    "c2",
+    "true"
+   ],
+   [
+    "c2",
+    "gold"
+   ],
+   [
+    "c3",
+    "chase"
+   ],
+   [
+    "c3",
+    "rpa"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c2",
+    "gold"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "woodson"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "sign"
+    ],
+    "kind": "sfx",
+    "file": "s_correct.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c1",
+     "redemption",
+     1
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "gold"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 34
+   },
+   {
+    "at": [
+     "c2",
+     "gold"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.35
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvsign.mp4"
+ },
+ "gdfear": {
+  "top": "Either you control your fears\u2026 or they control YOU",
+  "hl": {
+   "YOU": "#FF2A2A"
+  },
+  "cta": "*follow for more psychology*",
+  "music": [
+   "sentamento_n",
+   57.5
+  ],
+  "ctaAt": [
+   "c2",
+   "over"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "control"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "expose"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "rewire"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "expose"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "fears"
+   ],
+   [
+    "hook",
+    "control",
+    1
+   ],
+   [
+    "c1",
+    "only"
+   ],
+   [
+    "c1",
+    "controlled"
+   ],
+   [
+    "c1",
+    "low"
+   ],
+   [
+    "c1",
+    "judged"
+   ],
+   [
+    "c2",
+    "drops"
+   ],
+   [
+    "c2",
+    "rewire"
+   ],
+   [
+    "c2",
+    "stronger"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c2",
+    "stronger"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "for"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdfear.mp4",
+  "extras": [
+   {
+    "at": [
+     "c1",
+     "judged"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "drops"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "stronger"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   }
+  ]
+ },
+ "gdlying": {
+  "top": "Words and body don't match? It's NOT always a lie",
+  "hl": {
+   "NOT": "#FF2A2A"
+  },
+  "cta": "*follow for more body language*",
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "ctaAt": [
+   "c3",
+   "trust"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "wrong"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "anxiety"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "trust"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "anxiety"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "wrong"
+   ],
+   [
+    "hook",
+    "lying"
+   ],
+   [
+    "c1",
+    "conflict"
+   ],
+   [
+    "c1",
+    "lie"
+   ],
+   [
+    "c1",
+    "anxiety"
+   ],
+   [
+    "c2",
+    "conscious"
+   ],
+   [
+    "c2",
+    "stories"
+   ],
+   [
+    "c3",
+    "trust"
+   ],
+   [
+    "c3",
+    "fit"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c2",
+    "conscious"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdlying.mp4",
+  "extras": [
+   {
+    "at": [
+     "c1",
+     "anxiety"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "conscious"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "trust"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   }
+  ]
+ },
+ "gdsilence": {
+  "top": "People notice in 10 milliseconds when your attention drifts",
+  "hl": {
+   "10": "#58EE28",
+   "milliseconds": "#58EE28"
+  },
+  "cta": "*follow for more psychology*",
+  "music": [
+   "montagem_n",
+   24.0
+  ],
+  "ctaAt": [
+   "c3",
+   "ocular"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "10"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "scared"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c3",
+     "sustained"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "10"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "detect"
+   ],
+   [
+    "hook",
+    "10"
+   ],
+   [
+    "c1",
+    "powerful"
+   ],
+   [
+    "c1",
+    "scared"
+   ],
+   [
+    "c2",
+    "attention"
+   ],
+   [
+    "c2",
+    "wait"
+   ],
+   [
+    "c3",
+    "only"
+   ],
+   [
+    "c3",
+    "sustained"
+   ],
+   [
+    "c3",
+    "ocular"
+   ],
+   [
+    "c3",
+    "consciously"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "10"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdsilence.mp4",
+  "extras": [
+   {
+    "at": [
+     "c1",
+     "scared"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "10"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "sustained"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   }
+  ]
+ },
+ "gdlion": {
+  "top": "A lion is watching him\u2026 and it's a lesson about PEOPLE",
+  "hl": {
+   "PEOPLE": "#58EE28"
+  },
+  "cta": "*follow for more psychology*",
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "ctaAt": [
+   "c3",
+   "people"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "lion"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "psychology"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "invasive"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "psychology"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "lion"
+   ],
+   [
+    "hook",
+    "looking"
+   ],
+   [
+    "hook",
+    "eyes"
+   ],
+   [
+    "c1",
+    "distance"
+   ],
+   [
+    "c2",
+    "attention"
+   ],
+   [
+    "c2",
+    "humans"
+   ],
+   [
+    "c2",
+    "closer"
+   ],
+   [
+    "c3",
+    "inside"
+   ],
+   [
+    "c3",
+    "people"
+   ],
+   [
+    "c3",
+    "close"
+   ],
+   [
+    "c3",
+    "invasive"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "me"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2",
+    "but"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdlion.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "looking"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "looking"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "humans"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "invasive"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "invasive"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62c.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "gdperfect": {
+  "top": "If someone looks PERFECT\u2026 it's a red flag",
+  "hl": {
+   "PERFECT\u2026": "#FF2A2A"
+  },
+  "cta": "*follow for more psychology*",
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "ctaAt": [
+   "c2",
+   "careful"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "red"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "psychopathic"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c3",
+     "perfect"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "expert"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "flawless"
+   ],
+   [
+    "hook",
+    "red"
+   ],
+   [
+    "c1",
+    "hidden"
+   ],
+   [
+    "c1",
+    "perfect"
+   ],
+   [
+    "c2",
+    "narcissistic"
+   ],
+   [
+    "c2",
+    "psychopathic"
+   ],
+   [
+    "c2",
+    "expert"
+   ],
+   [
+    "c2",
+    "true"
+   ],
+   [
+    "c2",
+    "manipulation"
+   ],
+   [
+    "c3",
+    "social"
+   ],
+   [
+    "c3",
+    "perfect"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c2",
+    "true"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdperfect.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "red"
+    ],
+    "kind": "png",
+    "file": "emoji/1f6a8.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "red"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "psychopathic"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "true"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "perfect"
+    ],
+    "kind": "png",
+    "file": "emoji/1f914.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "gdmoney": {
+  "top": "Does money buy happiness? A psychologist answers",
+  "hl": {
+   "happiness?": "#58EE28"
+  },
+  "cta": "*follow for more psychology*",
+  "music": [
+   "sentamento_n",
+   57.5
+  ],
+  "ctaAt": [
+   "c2",
+   "manage"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "meaning"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "anxiety"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "meaning"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "resource"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "meaning"
+   ],
+   [
+    "hook",
+    "money"
+   ],
+   [
+    "hook",
+    "resource"
+   ],
+   [
+    "c1",
+    "anxiety"
+   ],
+   [
+    "c1",
+    "bills"
+   ],
+   [
+    "c1",
+    "decrease"
+   ],
+   [
+    "c1",
+    "happiness"
+   ],
+   [
+    "c2",
+    "meaning"
+   ],
+   [
+    "c2",
+    "bill"
+   ],
+   [
+    "c2",
+    "happiness"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "resource"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdmoney.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "money"
+    ],
+    "kind": "png",
+    "file": "emoji/1f4b8.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "resource"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "bills"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62c.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "happiness"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "meaning"
+    ],
+    "kind": "png",
+    "file": "emoji/1f914.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "gdspider": {
+  "top": "His first night with a hunter-gatherer tribe\u2026 then THIS fell on his head",
+  "hl": {
+   "THIS": "#FF2A2A"
+  },
+  "cta": "*follow for more human behavior*",
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "ctaAt": [
+   "c1",
+   "sleep",
+   1
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "spider"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "differently"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "dehydration"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "differently"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "falling"
+   ],
+   [
+    "hook",
+    "head"
+   ],
+   [
+    "hook",
+    "jump"
+   ],
+   [
+    "hook",
+    "spider"
+   ],
+   [
+    "hook",
+    "hand"
+   ],
+   [
+    "c1",
+    "night"
+   ],
+   [
+    "c1",
+    "dancing"
+   ],
+   [
+    "c1",
+    "differently"
+   ],
+   [
+    "c1",
+    "minutes"
+   ],
+   [
+    "c2",
+    "privilege"
+   ],
+   [
+    "c2",
+    "hard"
+   ],
+   [
+    "c2",
+    "dehydration"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "spider"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "so"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdspider.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "spider"
+    ],
+    "kind": "png",
+    "file": "emoji/1f631.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "jump"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "dancing"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "dehydration"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.25
+   }
+  ]
+ },
+ "gdgiraffe": {
+  "top": "A giraffe's kick is like a golf club with a HAMMER",
+  "hl": {
+   "HAMMER": "#FF2A2A"
+  },
+  "cta": "*follow for more psychology*",
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "ctaAt": [
+   "c3",
+   "body"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "kick"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "anxious"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "body"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "control"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "close"
+   ],
+   [
+    "hook",
+    "kick"
+   ],
+   [
+    "hook",
+    "dangerous"
+   ],
+   [
+    "hook",
+    "legs"
+   ],
+   [
+    "hook",
+    "hammer"
+   ],
+   [
+    "c1",
+    "see"
+   ],
+   [
+    "c1",
+    "control"
+   ],
+   [
+    "c1",
+    "anxious"
+   ],
+   [
+    "c2",
+    "curious"
+   ],
+   [
+    "c2",
+    "closer"
+   ],
+   [
+    "c3",
+    "distance"
+   ],
+   [
+    "c3",
+    "aggression"
+   ],
+   [
+    "c3",
+    "body"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "hammer"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdgiraffe.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "kick"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "hammer"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "curious"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "aggression"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62c.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "gdpoison": {
+  "top": "He cut this tree open\u2026 and it started bleeding POISON",
+  "hl": {
+   "POISON": "#FF2A2A"
+  },
+  "cta": "*follow for more from the bush*",
+  "music": [
+   "sentamento_n",
+   57.5
+  ],
+  "ctaAt": [
+   "c4",
+   "bush"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "poison"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "toxic"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c4",
+     "smoke"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "bleeds"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "cut"
+   ],
+   [
+    "hook",
+    "opening"
+   ],
+   [
+    "hook",
+    "bleeds"
+   ],
+   [
+    "hook",
+    "poison"
+   ],
+   [
+    "c1",
+    "euphorbia"
+   ],
+   [
+    "c1",
+    "toxic"
+   ],
+   [
+    "c1",
+    "liquid"
+   ],
+   [
+    "c2",
+    "finger"
+   ],
+   [
+    "c2",
+    "eyes"
+   ],
+   [
+    "c3",
+    "arrow"
+   ],
+   [
+    "c4",
+    "survival"
+   ],
+   [
+    "c4",
+    "burning"
+   ],
+   [
+    "c4",
+    "smoke"
+   ],
+   [
+    "c4",
+    "toxic"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "poison"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c4"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdpoison.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "bleeds"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "poison"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "eyes"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62c.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c4",
+     "smoke"
+    ],
+    "kind": "png",
+    "file": "emoji/274c.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c4",
+     "toxic"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   }
+  ]
+ },
+ "gdeyes": {
+  "top": "This tiny eye movement can destroy your CREDIBILITY",
+  "hl": {
+   "CREDIBILITY": "#FF2A2A"
+  },
+  "cta": "*follow for more body language*",
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "ctaAt": [
+   "c4",
+   "notice"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "credibility"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "anxiety"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c4",
+     "avoidance"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "saccadic"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "fine"
+   ],
+   [
+    "hook",
+    "finished"
+   ],
+   [
+    "hook",
+    "lost"
+   ],
+   [
+    "hook",
+    "credibility"
+   ],
+   [
+    "c1",
+    "saccadic"
+   ],
+   [
+    "c2",
+    "anxiety"
+   ],
+   [
+    "c2",
+    "positive"
+   ],
+   [
+    "c3",
+    "avoidance"
+   ],
+   [
+    "c4",
+    "brain"
+   ],
+   [
+    "c4",
+    "avoidance"
+   ],
+   [
+    "c4",
+    "notice"
+   ],
+   [
+    "c4",
+    "kick"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "credibility"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c4"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdeyes.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "fine"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "credibility"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62c.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "lost"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c4",
+     "avoidance"
+    ],
+    "kind": "png",
+    "file": "emoji/1f9e0.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c4",
+     "kick"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   }
+  ]
+ },
+ "gdhimba": {
+  "top": "Why this food had to go through the tribe's CHIEF first",
+  "hl": {
+   "CHIEF": "#58EE28"
+  },
+  "cta": "*follow for more human behavior*",
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "ctaAt": [
+   "c2",
+   "authority"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "chief"
+    ],
+    "G"
+   ],
+   [
+    [
+     "hook",
+     "hierarchy"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "200"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "200"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "chief"
+   ],
+   [
+    "hook",
+    "responsible"
+   ],
+   [
+    "hook",
+    "never"
+   ],
+   [
+    "hook",
+    "hierarchy"
+   ],
+   [
+    "c1",
+    "himba"
+   ],
+   [
+    "c1",
+    "namibia"
+   ],
+   [
+    "c1",
+    "200"
+   ],
+   [
+    "c1",
+    "maize"
+   ],
+   [
+    "c2",
+    "works"
+   ],
+   [
+    "c2",
+    "authority"
+   ],
+   [
+    "c3",
+    "top"
+   ],
+   [
+    "c3",
+    "distributes"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "hierarchy"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "so",
+    1
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdhimba.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "chief"
+    ],
+    "kind": "png",
+    "file": "emoji/1f451.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "chief"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "200"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "hierarchy"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.25
+   }
+  ]
+ },
+ "gdground": {
+  "top": "Early humans could read the ground like a STORY",
+  "hl": {
+   "STORY": "#58EE28"
+  },
+  "cta": "*follow for more psychology*",
+  "music": [
+   "sentamento_n",
+   57.5
+  ],
+  "ctaAt": [
+   "c3",
+   "relationship"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "soil"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "dangerous"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "elimination"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "tracks"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "answer"
+   ],
+   [
+    "hook",
+    "rocks"
+   ],
+   [
+    "hook",
+    "soil"
+   ],
+   [
+    "hook",
+    "story"
+   ],
+   [
+    "c1",
+    "questions"
+   ],
+   [
+    "c1",
+    "10,000"
+   ],
+   [
+    "c1",
+    "animals"
+   ],
+   [
+    "c1",
+    "dangerous"
+   ],
+   [
+    "c2",
+    "humans"
+   ],
+   [
+    "c2",
+    "tracks"
+   ],
+   [
+    "c2",
+    "elimination"
+   ],
+   [
+    "c3",
+    "recent"
+   ],
+   [
+    "c3",
+    "running"
+   ],
+   [
+    "c3",
+    "ground"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "story"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdground.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "story"
+    ],
+    "kind": "png",
+    "file": "emoji/1f50d.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "story"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "dangerous"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62c.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "tracks"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "ground"
+    ],
+    "kind": "png",
+    "file": "emoji/1f9e0.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "gdlion2": {
+  "top": "One step closer\u2026 and this LION reacts",
+  "hl": {
+   "LION": "#FF2A2A"
+  },
+  "cta": "*follow for more psychology*",
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "ctaAt": [
+   "c2",
+   "space"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "react"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "millimeter"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "inside"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "millimeter"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "closer"
+   ],
+   [
+    "hook",
+    "react"
+   ],
+   [
+    "hook",
+    "limit"
+   ],
+   [
+    "c1",
+    "closer"
+   ],
+   [
+    "c1",
+    "millimeter"
+   ],
+   [
+    "c2",
+    "relaxed"
+   ],
+   [
+    "c2",
+    "limit"
+   ],
+   [
+    "c2",
+    "inside"
+   ],
+   [
+    "c2",
+    "space"
+   ],
+   [
+    "c3",
+    "people"
+   ],
+   [
+    "c3",
+    "principle"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "react"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdlion2.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "react"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "react"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "inside"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62c.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "people"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "gdmars": {
+  "top": "We're building rockets to Mars\u2026 and they still live 100% traditionally",
+  "hl": {
+   "Mars\u2026": "#58EE28",
+   "100%": "#58EE28"
+  },
+  "cta": "*follow for more human behavior*",
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "ctaAt": [
+   "c1",
+   "adventure"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "mars"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "tired"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "moon"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "mars"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "planet"
+   ],
+   [
+    "hook",
+    "rockets"
+   ],
+   [
+    "hook",
+    "mars"
+   ],
+   [
+    "hook",
+    "hadzabe"
+   ],
+   [
+    "hook",
+    "100"
+   ],
+   [
+    "c1",
+    "morning"
+   ],
+   [
+    "c1",
+    "energy"
+   ],
+   [
+    "c1",
+    "tired"
+   ],
+   [
+    "c1",
+    "follow"
+   ],
+   [
+    "c1",
+    "exactly"
+   ],
+   [
+    "c2",
+    "moon"
+   ],
+   [
+    "c2",
+    "beautiful"
+   ],
+   [
+    "c2",
+    "surreal"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "100"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2",
+    "there"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdmars.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "mars"
+    ],
+    "kind": "png",
+    "file": "emoji/1f680.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "mars"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "tired"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62e.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "moon"
+    ],
+    "kind": "png",
+    "file": "emoji/2728.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "surreal"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   }
+  ]
+ },
+ "gdtracks": {
+  "top": "Fresh tracks or old ones? In the bush it decides if you are SAFE",
+  "hl": {
+   "SAFE": "#58EE28"
+  },
+  "cta": "*follow for more from the bush*",
+  "music": [
+   "sentamento_n",
+   57.5
+  ],
+  "ctaAt": [
+   "c2",
+   "water"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "dangerous"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "animals"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "water"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "fresh"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "fresh"
+   ],
+   [
+    "hook",
+    "old"
+   ],
+   [
+    "hook",
+    "decisions"
+   ],
+   [
+    "hook",
+    "dangerous"
+   ],
+   [
+    "c1",
+    "identify"
+   ],
+   [
+    "c1",
+    "tracks"
+   ],
+   [
+    "c1",
+    "animals"
+   ],
+   [
+    "c1",
+    "close"
+   ],
+   [
+    "c2",
+    "difference"
+   ],
+   [
+    "c2",
+    "water"
+   ],
+   [
+    "c2",
+    "soft"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "dangerous"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdtracks.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "dangerous"
+    ],
+    "kind": "png",
+    "file": "emoji/1f6a8.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "dangerous"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "tracks"
+    ],
+    "kind": "png",
+    "file": "emoji/1f50d.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "water"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "segaall": {
+  "top": "SEGA games are up to 85% OFF on Steam right now",
+  "hl": {
+   "85%": "#58EE28",
+   "OFF": "#58EE28"
+  },
+  "cta": "*limited time only*",
+  "ctaAt": [
+   "c1",
+   "Two"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "85%"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "85%"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "WARHAMMER"
+   ],
+   [
+    "hook",
+    "85%"
+   ],
+   [
+    "c1",
+    "85%"
+   ],
+   [
+    "c1",
+    "75%"
+   ],
+   [
+    "c1",
+    "80%"
+   ],
+   [
+    "c1",
+    "65%"
+   ],
+   [
+    "c1",
+    "40%"
+   ],
+   [
+    "c1",
+    "33%"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "85%"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c1",
+    "Sonic"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "85%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   },
+   {
+    "at": [
+     "c1",
+     "Like"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 190
+   },
+   {
+    "at": [
+     "c1",
+     "Two"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "src": "sega_s1.mp4",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "fxOff": true
+ },
+ "segajrpg": {
+  "top": "JRPG fans\u2026 these are on sale on Steam right now",
+  "hl": {
+   "JRPG": "#58EE28"
+  },
+  "cta": "*limited time only*",
+  "ctaAt": [
+   "c3"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "80%"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Infinite"
+   ],
+   [
+    "hook",
+    "80%"
+   ],
+   [
+    "c2",
+    "Persona"
+   ],
+   [
+    "c2",
+    "65%"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "80%"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "80%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   },
+   {
+    "at": [
+     "c2",
+     "65%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 190
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "png",
+    "file": "emoji/23f3.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "src": "sega_s2.mp4",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "fxOff": true
+ },
+ "segasonic": {
+  "top": "Sonic games are on sale on Steam for Black Friday",
+  "hl": {
+   "Sonic": "#2F8CFF"
+  },
+  "cta": "*limited time only*",
+  "ctaAt": [
+   "c4"
+  ],
+  "tints": [
+   [
+    [
+     "c1",
+     "75%"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "CrossWorlds"
+   ],
+   [
+    "hook",
+    "40%"
+   ],
+   [
+    "c1",
+    "Sonic"
+   ],
+   [
+    "c1",
+    "75%"
+   ],
+   [
+    "c3",
+    "40%"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "75%"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "40%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   },
+   {
+    "at": [
+     "c1",
+     "75%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 230,
+    "y": 1240,
+    "size": 190
+   },
+   {
+    "at": [
+     "c4"
+    ],
+    "kind": "png",
+    "file": "emoji/23f3.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "src": "sega_s2.mp4",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "fxOff": true
+ },
+ "gdgiraffe2": {
+  "top": "Never make the first move with a giraffe\u2026 let it come to YOU",
+  "hl": {
+   "YOU": "#58EE28"
+  },
+  "cta": "*follow for more from the bush*",
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "ctaAt": [
+   "c1",
+   "giraffe"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "first"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "body"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "stop"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "body"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "wait"
+   ],
+   [
+    "hook",
+    "giraffe"
+   ],
+   [
+    "hook",
+    "first"
+   ],
+   [
+    "hook",
+    "decision"
+   ],
+   [
+    "c1",
+    "communicate"
+   ],
+   [
+    "c1",
+    "body"
+   ],
+   [
+    "c1",
+    "towards"
+   ],
+   [
+    "c1",
+    "stop"
+   ],
+   [
+    "c1",
+    "contact"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "first"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "but"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdgiraffe2.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "giraffe"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "first"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "body"
+    ],
+    "kind": "png",
+    "file": "emoji/1f9e0.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "gddisgust": {
+  "top": "Your brain can feel DISGUST\u2026 toward yourself",
+  "hl": {
+   "DISGUST\u2026": "#FF2A2A"
+  },
+  "cta": "*follow for more psychology*",
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "ctaAt": [
+   "c2",
+   "metacognition"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "reject"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "disgust"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "metacognition"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "metacognition"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "reject"
+   ],
+   [
+    "hook",
+    "ugly"
+   ],
+   [
+    "c1",
+    "guard"
+   ],
+   [
+    "c1",
+    "corrupt"
+   ],
+   [
+    "c1",
+    "disgust"
+   ],
+   [
+    "c1",
+    "distance"
+   ],
+   [
+    "c1",
+    "contaminate"
+   ],
+   [
+    "c2",
+    "brain"
+   ],
+   [
+    "c2",
+    "judging"
+   ],
+   [
+    "c2",
+    "metacognition"
+   ],
+   [
+    "c2",
+    "ugly"
+   ],
+   [
+    "c2",
+    "separate"
+   ],
+   [
+    "c2",
+    "integrity"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "ugly"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "and"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gddisgust.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "ugly"
+    ],
+    "kind": "png",
+    "file": "emoji/1f922.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "reject"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c2",
+     "metacognition"
+    ],
+    "kind": "png",
+    "file": "emoji/1f9e0.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "metacognition"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   }
+  ]
+ },
+ "gdeyecontact": {
+  "top": "Looking away while you talk is NOT a bad sign",
+  "hl": {
+   "NOT": "#58EE28"
+  },
+  "cta": "*follow for more body language*",
+  "music": [
+   "sentamento_n",
+   57.5
+  ],
+  "ctaAt": [
+   "c1",
+   "translate"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "normal"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "cognitively"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "eyes"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "normal"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "normal"
+   ],
+   [
+    "hook",
+    "away"
+   ],
+   [
+    "hook",
+    "absolutely"
+   ],
+   [
+    "c1",
+    "rehearsed"
+   ],
+   [
+    "c1",
+    "natural"
+   ],
+   [
+    "c1",
+    "cognitively"
+   ],
+   [
+    "c1",
+    "information"
+   ],
+   [
+    "c1",
+    "translate"
+   ],
+   [
+    "c2",
+    "end"
+   ],
+   [
+    "c2",
+    "back"
+   ],
+   [
+    "c2",
+    "eyes"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "absolutely"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdeyecontact.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "away"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "absolutely"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "cognitively"
+    ],
+    "kind": "png",
+    "file": "emoji/1f9e0.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "eyes"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "segastrat": {
+  "top": "Strategy fans\u2026 Warhammer III is 85% OFF on Steam",
+  "hl": {
+   "85%": "#58EE28",
+   "OFF": "#58EE28"
+  },
+  "cta": "*limited time only*",
+  "ctaAt": [
+   "c3"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "85%"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "WARHAMMER"
+   ],
+   [
+    "hook",
+    "85%"
+   ],
+   [
+    "c2",
+    "Two"
+   ],
+   [
+    "c2",
+    "33%"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "85%"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "85%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   },
+   {
+    "at": [
+     "c2",
+     "33%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 190
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "png",
+    "file": "emoji/23f3.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "src": "sega_s2.mp4",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "fxOff": true
+ },
+ "segatop3": {
+  "top": "The 3 biggest SEGA discounts on Steam right now",
+  "hl": {
+   "3": "#58EE28"
+  },
+  "cta": "*limited time only*",
+  "ctaAt": [
+   "c4"
+  ],
+  "tints": [
+   [
+    [
+     "c3",
+     "85%"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "c1",
+    "75%"
+   ],
+   [
+    "c2",
+    "80%"
+   ],
+   [
+    "c3",
+    "WARHAMMER"
+   ],
+   [
+    "c3",
+    "85%"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c3",
+    "85%"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c2"
+   ],
+   [
+    "c3"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "c2",
+     "80%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 190
+   },
+   {
+    "at": [
+     "c3",
+     "85%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   },
+   {
+    "at": [
+     "c4"
+    ],
+    "kind": "png",
+    "file": "emoji/23f3.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "src": "sega_s1.mp4",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "fxOff": true
+ },
+ "segaquick": {
+  "top": "Every SEGA Black Friday deal on Steam in 10 seconds",
+  "hl": {
+   "10": "#58EE28"
+  },
+  "cta": "*limited time only*",
+  "ctaAt": [
+   "c1",
+   "33%"
+  ],
+  "tints": [
+   [
+    [
+     "c1",
+     "85%"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "c1",
+    "75%"
+   ],
+   [
+    "c1",
+    "80%"
+   ],
+   [
+    "c1",
+    "65%"
+   ],
+   [
+    "c1",
+    "40%"
+   ],
+   [
+    "c1",
+    "85%"
+   ],
+   [
+    "c1",
+    "33%"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "85%"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [
+   {
+    "at": [
+     "c1",
+     "85%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   },
+   {
+    "at": [
+     "c1",
+     "33%"
+    ],
+    "kind": "png",
+    "file": "emoji/23f3.png",
+    "x": 230,
+    "y": 1240,
+    "size": 190
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "src": "sega_q2.mp4",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "fxOff": true
+ },
+ "gdwild": {
+  "top": "Walking up to wild animals that aren't used to HUMANS",
+  "hl": {
+   "HUMANS": "#FF2A2A"
+  },
+  "cta": "*follow for more from the bush*",
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "ctaAt": [
+   "c2",
+   "closer"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "human"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "five"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "dangerous"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "five"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "human"
+   ],
+   [
+    "hook",
+    "never"
+   ],
+   [
+    "c1",
+    "surrounded"
+   ],
+   [
+    "c1",
+    "wild"
+   ],
+   [
+    "c1",
+    "elephants"
+   ],
+   [
+    "c1",
+    "rhinos"
+   ],
+   [
+    "c1",
+    "lions"
+   ],
+   [
+    "c2",
+    "rare"
+   ],
+   [
+    "c2",
+    "close"
+   ],
+   [
+    "c2",
+    "dangerous"
+   ],
+   [
+    "c2",
+    "closer"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c2",
+    "dangerous"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "here"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdwild.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "human"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "never"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "lions"
+    ],
+    "kind": "png",
+    "file": "emoji/1f631.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "dangerous"
+    ],
+    "kind": "png",
+    "file": "emoji/1f6a8.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "dangerous"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.25
+   }
+  ]
+ },
+ "gdleopard": {
+  "top": "Where would YOU sleep if leopards were around?",
+  "hl": {
+   "YOU": "#FF2A2A"
+  },
+  "cta": "*follow for more from the bush*",
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "ctaAt": [
+   "c2",
+   "escape"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "leopard"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "ants"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "sheltered"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "choose"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "dangerous"
+   ],
+   [
+    "hook",
+    "caracal"
+   ],
+   [
+    "hook",
+    "leopard"
+   ],
+   [
+    "hook",
+    "escape"
+   ],
+   [
+    "c1",
+    "first"
+   ],
+   [
+    "c1",
+    "choose"
+   ],
+   [
+    "c1",
+    "best"
+   ],
+   [
+    "c2",
+    "flat"
+   ],
+   [
+    "c2",
+    "ants"
+   ],
+   [
+    "c2",
+    "attack"
+   ],
+   [
+    "c2",
+    "never"
+   ],
+   [
+    "c2",
+    "wind"
+   ],
+   [
+    "c2",
+    "escape"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "leopard"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdleopard.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "leopard"
+    ],
+    "kind": "png",
+    "file": "emoji/1f631.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "leopard"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c2",
+     "ants"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62c.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "never"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.25
+   }
+  ]
+ },
+ "gdfire": {
+  "top": "Making fire looks easy on YouTube\u2026 the reality is DIFFERENT",
+  "hl": {
+   "DIFFERENT": "#FF2A2A"
+  },
+  "cta": "*follow for more psychology*",
+  "music": [
+   "sentamento_n",
+   57.5
+  ],
+  "ctaAt": [
+   "c2",
+   "expert"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "fire"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "difficult"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "skill"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "skill"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "make"
+   ],
+   [
+    "hook",
+    "fire"
+   ],
+   [
+    "hook",
+    "flint"
+   ],
+   [
+    "c1",
+    "easy"
+   ],
+   [
+    "c1",
+    "second"
+   ],
+   [
+    "c1",
+    "reality"
+   ],
+   [
+    "c1",
+    "difficult"
+   ],
+   [
+    "c1",
+    "metaphor"
+   ],
+   [
+    "c2",
+    "magic"
+   ],
+   [
+    "c2",
+    "skill"
+   ],
+   [
+    "c2",
+    "control"
+   ],
+   [
+    "c2",
+    "expert"
+   ],
+   [
+    "c2",
+    "sense"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c2",
+    "magic"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_gdfire.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "flint"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "fire"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "difficult"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62c.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "skill"
+    ],
+    "kind": "png",
+    "file": "emoji/1f9e0.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "expert"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.25
+   }
+  ]
+ },
+ "dreamboss": {
+  "top": "This Roblox boss lands on the plaza and NOBODY is ready",
+  "hl": {
+   "NOBODY": "#FF2A2A"
+  },
+  "cta": "*play Dreamscape on Roblox*",
+  "music": [
+   "phonk_n",
+   22.4
+  ],
+  "ctaAt": [
+   "c1",
+   "Dreamscape"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "ready"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "dazed"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "Grumble"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "dazed"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "boss"
+   ],
+   [
+    "hook",
+    "nobody"
+   ],
+   [
+    "c1",
+    "Horde"
+   ],
+   [
+    "c1",
+    "charges"
+   ],
+   [
+    "c1",
+    "stomps"
+   ],
+   [
+    "c1",
+    "cleaves"
+   ],
+   [
+    "c1",
+    "shield"
+   ],
+   [
+    "c1",
+    "weak"
+   ],
+   [
+    "c1",
+    "771"
+   ],
+   [
+    "c1",
+    "Grumble"
+   ],
+   [
+    "c1",
+    "Giant"
+   ],
+   [
+    "c1",
+    "Dreamscape"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "771"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1",
+    "Big"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "Giant"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "nobody"
+    ],
+    "kind": "png",
+    "file": "emoji/1f631.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "771"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.5
+   },
+   {
+    "at": [
+     "c1",
+     "771"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Big"
+    ],
+    "kind": "sfx",
+    "file": "m_oh-hell-nah.mp3",
+    "v": 0.5
+   },
+   {
+    "at": [
+     "c1",
+     "Grumble"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Dreamscape"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-tada.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "dreamboss.mp4"
+ },
+ "dreamfree": {
+  "top": "This Roblox game gives you a FREE spin every day",
+  "hl": {
+   "FREE": "#58EE28"
+  },
+  "cta": "*play Dreamscape on Roblox*",
+  "music": [
+   "funkabn_n",
+   33.2
+  ],
+  "ctaAt": [
+   "c1",
+   "Dreamscape"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "free"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "odds"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "Common"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "free"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "free"
+   ],
+   [
+    "hook",
+    "spin"
+   ],
+   [
+    "hook",
+    "every"
+   ],
+   [
+    "c1",
+    "Wheel"
+   ],
+   [
+    "c1",
+    "gifts"
+   ],
+   [
+    "c1",
+    "mount"
+   ],
+   [
+    "c1",
+    "odds"
+   ],
+   [
+    "c1",
+    "rolled"
+   ],
+   [
+    "c1",
+    "Common"
+   ],
+   [
+    "c1",
+    "Bro"
+   ],
+   [
+    "c1",
+    "Candy"
+   ],
+   [
+    "c1",
+    "Dreamscape"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "Bro"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1",
+    "Common"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "Candy"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "free"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "rolled"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-build2.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c1",
+     "Common"
+    ],
+    "kind": "sfx",
+    "file": "s_fahhh.mp3",
+    "v": 0.5
+   },
+   {
+    "at": [
+     "c1",
+     "Common"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62d.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Bro"
+    ],
+    "kind": "sfx",
+    "file": "m_record-scratch.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "Bro"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Dreamscape"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-tada.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "dreamfree.mp4"
+ },
+ "dreamworlds": {
+  "top": "From puffballs to 1.8 MILLION damage in this Roblox RPG",
+  "hl": {
+   "1.8": "#58EE28",
+   "MILLION": "#58EE28"
+  },
+  "cta": "*play Dreamscape on Roblox*",
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "ctaAt": [
+   "c1",
+   "Dreamscape"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "million"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "unlock"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "golems"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "unlock"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "puffballs"
+   ],
+   [
+    "hook",
+    "1.8"
+   ],
+   [
+    "hook",
+    "million"
+   ],
+   [
+    "c1",
+    "kills"
+   ],
+   [
+    "c1",
+    "unlock"
+   ],
+   [
+    "c1",
+    "Cotton"
+   ],
+   [
+    "c1",
+    "gate"
+   ],
+   [
+    "c1",
+    "Gumdrop"
+   ],
+   [
+    "c1",
+    "Toybox"
+   ],
+   [
+    "c1",
+    "Crystal"
+   ],
+   [
+    "c1",
+    "Magic"
+   ],
+   [
+    "c1",
+    "Mega"
+   ],
+   [
+    "c1",
+    "Eight"
+   ],
+   [
+    "c1",
+    "Dreamscape"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "million"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1",
+    "Crystal"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "Gumdrop"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "million"
+    ],
+    "kind": "sfx",
+    "file": "m_anime-wow.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "hook",
+     "million"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "golems"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "golems"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Mega"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Dreamscape"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-tada.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "dreamworlds.mp4"
+ },
+ "segapoll": {
+  "top": "You can only pick ONE\u2026 which SEGA game are you buying?",
+  "hl": {
+   "ONE\u2026": "#58EE28"
+  },
+  "cta": "*comment your number*",
+  "ctaAt": [
+   "c7"
+  ],
+  "tints": [
+   [
+    [
+     "c5",
+     "85%"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "c1",
+    "75%"
+   ],
+   [
+    "c2",
+    "80%"
+   ],
+   [
+    "c3",
+    "65%"
+   ],
+   [
+    "c4",
+    "40%"
+   ],
+   [
+    "c5",
+    "85%"
+   ],
+   [
+    "c6",
+    "33%"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c5",
+    "85%"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c2"
+   ],
+   [
+    "c4"
+   ],
+   [
+    "c6"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "c5",
+     "85%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   },
+   {
+    "at": [
+     "c7"
+    ],
+    "kind": "png",
+    "file": "emoji/1f914.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "src": "sega_s2.mp4",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "fxOff": true
+ },
+ "segapersona": {
+  "top": "Persona 3 Reload is 65% OFF on Steam right now",
+  "hl": {
+   "65%": "#58EE28",
+   "OFF": "#58EE28"
+  },
+  "cta": "*limited time only*",
+  "ctaAt": [
+   "c3"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "65%"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Persona"
+   ],
+   [
+    "hook",
+    "65%"
+   ],
+   [
+    "c2",
+    "65%"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "65%"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "65%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "png",
+    "file": "emoji/23f3.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "src": "sega_s2.mp4",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "fxOff": true
+ },
+ "segafrontiers": {
+  "top": "Sonic Frontiers is 75% OFF on Steam right now",
+  "hl": {
+   "75%": "#58EE28",
+   "OFF": "#58EE28"
+  },
+  "cta": "*limited time only*",
+  "ctaAt": [
+   "c3"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "75%"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Sonic"
+   ],
+   [
+    "hook",
+    "75%"
+   ],
+   [
+    "c2",
+    "75%"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "75%"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "75%"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "png",
+    "file": "emoji/23f3.png",
+    "x": 870,
+    "y": 1290,
+    "size": 190
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "src": "sega_s2.mp4",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "fxOff": true
+ },
+ "wowquetes": {
+  "top": "Plus de 1000 NOUVELLES qu\u00eates dans WoW Forever",
+  "hl": {
+   "NOUVELLES": "#58EE28"
+  },
+  "cta": "*World of Warcraft: Forever est disponible*",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "ctaAt": [
+   "c3",
+   "jamais"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "1000"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "raids"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "aventure"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "1000"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "1000"
+   ],
+   [
+    "hook",
+    "race"
+   ],
+   [
+    "hook",
+    "zones"
+   ],
+   [
+    "c1",
+    "massifs"
+   ],
+   [
+    "c2",
+    "9"
+   ],
+   [
+    "c2",
+    "raids"
+   ],
+   [
+    "c2",
+    "amis"
+   ],
+   [
+    "c2",
+    "r\u00e9imagin\u00e9"
+   ],
+   [
+    "c3",
+    "jamais"
+   ],
+   [
+    "c3",
+    "aventure"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "1000"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "wowfr_whatis.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "1000"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "raids"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "wowrace": {
+  "top": "La nouvelle race de WoW Forever peut marcher sur L'AIR",
+  "hl": {
+   "L'AIR": "#58EE28"
+  },
+  "cta": "*World of Warcraft: Forever est disponible*",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "ctaAt": [
+   "c2",
+   "Horde"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "glissade"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "ciel"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "Horde"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "marche"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "marche"
+   ],
+   [
+    "hook",
+    "chute"
+   ],
+   [
+    "hook",
+    "glissade"
+   ],
+   [
+    "c1",
+    "habitants"
+   ],
+   [
+    "c1",
+    "nouvelle"
+   ],
+   [
+    "c1",
+    "ciel"
+   ],
+   [
+    "c1",
+    "\u00e9l\u00e9ments"
+   ],
+   [
+    "c2",
+    "l'exploration"
+   ],
+   [
+    "c2",
+    "embarrassantes"
+   ],
+   [
+    "c2",
+    "Horde"
+   ],
+   [
+    "c2",
+    "l'Alliance"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "glissade"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c1",
+    "Leur"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "wowfr_whatis.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "glissade"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "embarrassantes"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "wowraid": {
+  "top": "Un raid \u00e0 40 JOUEURS dans WoW Forever",
+  "hl": {
+   "JOUEURS": "#58EE28"
+  },
+  "cta": "*World of Warcraft: Forever est disponible*",
+  "music": [
+   "silent_n",
+   0
+  ],
+  "ctaAt": [
+   "c3",
+   "Hyjal"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "40"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "raids"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "Hyjal"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "40"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "40"
+   ],
+   [
+    "hook",
+    "d'Onyxia"
+   ],
+   [
+    "c1",
+    "groupe"
+   ],
+   [
+    "c1",
+    "15"
+   ],
+   [
+    "c1",
+    "maximum"
+   ],
+   [
+    "c1",
+    "raids"
+   ],
+   [
+    "c1",
+    "10"
+   ],
+   [
+    "c1",
+    "20"
+   ],
+   [
+    "c2",
+    "mille"
+   ],
+   [
+    "c3",
+    "donjons"
+   ],
+   [
+    "c3",
+    "Hyjal"
+   ],
+   [
+    "c3",
+    "deux"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "40"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "wowfr_whatis.mp4",
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "40"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 860,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "raids"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ]
+ },
+ "wcmatthew": {
+  "top": "\"So far it's fine\"\u2026 10 seconds later \ud83d\udc80",
+  "hl": {
+   "fine\"\u2026": "#58EE28"
+  },
+  "cta": "*would you try Final Heat?*",
+  "music": [
+   "funkabn_n",
+   33.2
+  ],
+  "ctaAt": [
+   "c3",
+   "good"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "water"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "fine"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "tingling"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "fine"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "can't"
+   ],
+   [
+    "hook",
+    "bottom"
+   ],
+   [
+    "hook",
+    "water"
+   ],
+   [
+    "c1",
+    "fine"
+   ],
+   [
+    "c2",
+    "lips"
+   ],
+   [
+    "c2",
+    "Wow"
+   ],
+   [
+    "c3",
+    "good"
+   ],
+   [
+    "c3",
+    "another"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "water"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3",
+    "But"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "water"
+    ],
+    "kind": "sfx",
+    "file": "s_fahhh.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "hook",
+     "water"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62d.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "everyone"
+    ],
+    "kind": "sfx",
+    "file": "m_record-scratch.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c2",
+     "Wow"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c2",
+     "Wow"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "another"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c3",
+     "another"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_wcmatthew.mp4",
+  "noSkull": true
+ },
+ "wcjp": {
+  "top": "\"I grew up eating hot peppers\"\u2026 then THIS \ud83d\udc80",
+  "hl": {
+   "THIS": "#FF2A2A"
+  },
+  "cta": "*could you handle it?*",
+  "music": [
+   "phonk_n",
+   22.4
+  ],
+  "ctaAt": [
+   "c3",
+   "heat"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "sweating"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "peppers"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c4",
+     "lips"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "peppers"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "can't"
+   ],
+   [
+    "hook",
+    "bottom"
+   ],
+   [
+    "hook",
+    "sweating"
+   ],
+   [
+    "c1",
+    "got"
+   ],
+   [
+    "c1",
+    "peppers"
+   ],
+   [
+    "c2",
+    "fine"
+   ],
+   [
+    "c3",
+    "heat"
+   ],
+   [
+    "c3",
+    "numbing"
+   ],
+   [
+    "c4",
+    "tingling"
+   ],
+   [
+    "c4",
+    "lips"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "sweating"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c4"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "sweating"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "hook",
+     "sweating"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62d.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "peppers"
+    ],
+    "kind": "sfx",
+    "file": "m_rizz-sound-effect.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c1",
+     "peppers"
+    ],
+    "kind": "png",
+    "file": "emoji/1f60e.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "fine"
+    ],
+    "kind": "sfx",
+    "file": "m_record-scratch.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c4",
+     "lips"
+    ],
+    "kind": "sfx",
+    "file": "s_fahhh.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c4",
+     "lips"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_wcjp.mp4",
+  "noSkull": true
+ },
+ "wcchop": {
+  "top": "GIANT chopsticks\u2026 for ONE spicy peanut \ud83d\udc80",
+  "hl": {
+   "GIANT": "#58EE28",
+   "ONE": "#FF2A2A"
+  },
+  "cta": "*would you try it?*",
+  "music": [
+   "montagem_n",
+   24.0
+  ],
+  "ctaAt": [
+   "c2",
+   "it's\u2026"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "NOT"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "GIANT"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "uh"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "GIANT"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "NOT"
+   ],
+   [
+    "c1",
+    "GIANT"
+   ],
+   [
+    "c2",
+    "ok"
+   ],
+   [
+    "c2",
+    "it's"
+   ],
+   [
+    "c3",
+    "the"
+   ],
+   [
+    "c3",
+    "uh"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "NOT"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3",
+    "uh"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "NOT"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "hook",
+     "NOT"
+    ],
+    "kind": "png",
+    "file": "emoji/1f631.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "GIANT"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c1",
+     "GIANT"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "uh"
+    ],
+    "kind": "sfx",
+    "file": "m_oh-hell-nah.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c3",
+     "uh"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_wcchop.mp4",
+  "noSkull": true
+ },
+ "tvgoat2": {
+  "top": "Asked an NFL QB for his NBA GOAT\u2026 he said THIS",
+  "hl": {
+   "THIS": "#FF2A2A"
+  },
+  "cta": "*who is YOUR NBA goat?*",
+  "music": [
+   "dubist_n",
+   1.0
+  ],
+  "ctaAt": [
+   "c3",
+   "tension"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "Dellavedova"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "tension"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "Dellavedova"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "Gotta"
+   ],
+   [
+    "hook",
+    "Dellavedova"
+   ],
+   [
+    "hook",
+    "no"
+   ],
+   [
+    "c1",
+    "NBA"
+   ],
+   [
+    "c1",
+    "goat"
+   ],
+   [
+    "c1",
+    "Greatest"
+   ],
+   [
+    "c3",
+    "feel"
+   ],
+   [
+    "c3",
+    "tension"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Dellavedova"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "Greatest"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Dellavedova"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "hook",
+     "Dellavedova"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "goat"
+    ],
+    "kind": "png",
+    "file": "emoji/1f914.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "tension"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c3",
+     "tension"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvgoat2.mp4"
+ },
+ "tvneck2": {
+  "top": "When the card you pull gets ROASTED live",
+  "hl": {
+   "ROASTED": "#FF2A2A"
+  },
+  "cta": "*was that too far?*",
+  "music": [
+   "funkabn_n",
+   0.5
+  ],
+  "ctaAt": [
+   "c2",
+   "you"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "Ew"
+    ],
+    "R"
+   ],
+   [
+    [
+     "hook",
+     "neck"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "neck"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "Davis"
+   ],
+   [
+    "hook",
+    "Ew"
+   ],
+   [
+    "hook",
+    "longer"
+   ],
+   [
+    "hook",
+    "neck"
+   ],
+   [
+    "hook",
+    "Glennon"
+   ],
+   [
+    "hook",
+    "Trevor"
+   ],
+   [
+    "c1",
+    "Red"
+   ],
+   [
+    "c1",
+    "Adam"
+   ],
+   [
+    "c2",
+    "guys"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Ew"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "here"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Ew"
+    ],
+    "kind": "sfx",
+    "file": "m_record-scratch.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "hook",
+     "neck"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "hook",
+     "neck"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "guys"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvneck2.mp4"
+ },
+ "tvcelly2": {
+  "top": "They invented Trevor's next touchdown celly",
+  "hl": {
+   "celly": "#58EE28"
+  },
+  "cta": "*would you do this celly?*",
+  "music": [
+   "montagem_n",
+   24.0
+  ],
+  "ctaAt": [
+   "c3",
+   "collectors"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "10"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "dance"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c4",
+     "No"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "10"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "point"
+   ],
+   [
+    "hook",
+    "10"
+   ],
+   [
+    "hook",
+    "easy"
+   ],
+   [
+    "c1",
+    "celly"
+   ],
+   [
+    "c1",
+    "touchdown"
+   ],
+   [
+    "c1",
+    "Maybe"
+   ],
+   [
+    "c2",
+    "choreographed"
+   ],
+   [
+    "c2",
+    "dance"
+   ],
+   [
+    "c3",
+    "PSA"
+   ],
+   [
+    "c3",
+    "best"
+   ],
+   [
+    "c4",
+    "like"
+   ],
+   [
+    "c4",
+    "No"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c4",
+    "No"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "10"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "dance"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c2",
+     "dance"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c4",
+     "No"
+    ],
+    "kind": "sfx",
+    "file": "m_oh-hell-nah.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c4",
+     "No"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvcelly2.mp4"
+ },
+ "dreamsteal": {
+  "top": "This Roblox game lets you STEAL from the night market",
+  "hl": {
+   "STEAL": "#FF2A2A"
+  },
+  "cta": "*play Dreamscape on Roblox*",
+  "music": [
+   "funkabn_n",
+   33.2
+  ],
+  "ctaAt": [
+   "c1",
+   "Dreamscape"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "steal"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "Steal"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "Trade"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "Trade"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "night"
+   ],
+   [
+    "hook",
+    "steal"
+   ],
+   [
+    "c1",
+    "stall"
+   ],
+   [
+    "c1",
+    "prompt"
+   ],
+   [
+    "c1",
+    "Steal"
+   ],
+   [
+    "c1",
+    "risky"
+   ],
+   [
+    "c1",
+    "Trade"
+   ],
+   [
+    "c1",
+    "every"
+   ],
+   [
+    "c1",
+    "bank"
+   ],
+   [
+    "c1",
+    "Dreamscape"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "Steal"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1",
+    "Too"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "Then"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "steal"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "hook",
+     "steal"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Steal"
+    ],
+    "kind": "sfx",
+    "file": "m_record-scratch.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "Steal"
+    ],
+    "kind": "png",
+    "file": "emoji/1f608.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "bank"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c1",
+     "coins"
+    ],
+    "kind": "png",
+    "file": "emoji/1f4b0.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Dreamscape"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-tada.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "dreamsteal.mp4"
+ },
+ "dreampotions": {
+  "top": "What happens when you stack ALL 4 potions?",
+  "hl": {
+   "ALL": "#58EE28",
+   "4": "#58EE28"
+  },
+  "cta": "*play Dreamscape on Roblox*",
+  "music": [
+   "phonk_n",
+   22.4
+  ],
+  "ctaAt": [
+   "c1",
+   "Dreamscape"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "KILLS"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "stack"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "1.7"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "stack"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "KILLS"
+   ],
+   [
+    "hook",
+    "XP"
+   ],
+   [
+    "c1",
+    "damage"
+   ],
+   [
+    "c1",
+    "drop"
+   ],
+   [
+    "c1",
+    "stack"
+   ],
+   [
+    "c1",
+    "four"
+   ],
+   [
+    "c1",
+    "Power"
+   ],
+   [
+    "c1",
+    "numbers"
+   ],
+   [
+    "c1",
+    "883"
+   ],
+   [
+    "c1",
+    "1.7"
+   ],
+   [
+    "c1",
+    "million"
+   ],
+   [
+    "c1",
+    "Dreamscape"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "1.7"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1",
+    "Power"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "In"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "KILLS"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "stack"
+    ],
+    "kind": "sfx",
+    "file": "m_rizz-sound-effect.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c1",
+     "883"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "883"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "1.7"
+    ],
+    "kind": "sfx",
+    "file": "m_anime-wow.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "1.7"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Dreamscape"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-tada.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "dreampotions.mp4"
+ },
+ "dreamgolem": {
+  "top": "This Roblox boss was asleep\u2026 until NOW",
+  "hl": {
+   "NOW": "#FF2A2A"
+  },
+  "cta": "*play Dreamscape on Roblox*",
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "ctaAt": [
+   "c1",
+   "Dreamscape"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "asleep"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "wakes"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "erupt"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "Mega"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "golem"
+   ],
+   [
+    "hook",
+    "asleep"
+   ],
+   [
+    "c1",
+    "wakes"
+   ],
+   [
+    "c1",
+    "middle"
+   ],
+   [
+    "c1",
+    "shrugs"
+   ],
+   [
+    "c1",
+    "spikes"
+   ],
+   [
+    "c1",
+    "erupt"
+   ],
+   [
+    "c1",
+    "Mega"
+   ],
+   [
+    "c1",
+    "Rift"
+   ],
+   [
+    "c1",
+    "1.1"
+   ],
+   [
+    "c1",
+    "Dreamscape"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "wakes"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1",
+    "Crystal"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "Jump"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "asleep"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "wakes"
+    ],
+    "kind": "sfx",
+    "file": "m_oh-hell-nah.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "wakes"
+    ],
+    "kind": "png",
+    "file": "emoji/1f631.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "erupt"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "1.1"
+    ],
+    "kind": "sfx",
+    "file": "m_anime-wow.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "1.1"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Dreamscape"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-tada.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "dreamgolem.mp4"
+ },
+ "tvteal2": {
+  "top": "He called Trevor Lawrence the pride and joy of the NFL",
+  "hl": {
+   "NFL": "#58EE28"
+  },
+  "cta": "*is Trevor the best QB in the league?*",
+  "music": [
+   "blue_n",
+   21.5
+  ],
+  "ctaAt": [
+   "c2",
+   "Mendoza"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "greatest"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "lose"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c3",
+     "NFL"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "greatest"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "teal"
+   ],
+   [
+    "hook",
+    "greatest"
+   ],
+   [
+    "hook",
+    "quarterback"
+   ],
+   [
+    "hook",
+    "pride"
+   ],
+   [
+    "hook",
+    "NFL"
+   ],
+   [
+    "c1",
+    "Mahomes"
+   ],
+   [
+    "c1",
+    "Brady"
+   ],
+   [
+    "c1",
+    "lose"
+   ],
+   [
+    "c2",
+    "crazy"
+   ],
+   [
+    "c3",
+    "NFL"
+   ],
+   [
+    "c3",
+    "card"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "pride"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "greatest"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "hook",
+     "NFL"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c1",
+     "lose"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c1",
+     "lose"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "NFL"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c3",
+     "card"
+    ],
+    "kind": "png",
+    "file": "emoji/1f451.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvteal2.mp4"
+ },
+ "tvjosh3": {
+  "top": "Pulling your teammate's card from BEFORE he changed his name",
+  "hl": {
+   "BEFORE": "#FF2A2A"
+  },
+  "cta": "*would you keep this card?*",
+  "music": [
+   "funkabn_n",
+   0.5
+  ],
+  "ctaAt": [
+   "c2",
+   "rookie"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "real"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "gold"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "fire"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "gold"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "rookie"
+   ],
+   [
+    "hook",
+    "real"
+   ],
+   [
+    "hook",
+    "Hines-Allen"
+   ],
+   [
+    "hook",
+    "changed"
+   ],
+   [
+    "hook",
+    "name"
+   ],
+   [
+    "c1",
+    "gold"
+   ],
+   [
+    "c1",
+    "teal"
+   ],
+   [
+    "c1",
+    "glove"
+   ],
+   [
+    "c2",
+    "Josh"
+   ],
+   [
+    "c2",
+    "fire"
+   ],
+   [
+    "c2",
+    "rookie"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "changed"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "No"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "changed"
+    ],
+    "kind": "png",
+    "file": "react/t4_grant.png",
+    "x": 540,
+    "y": 1230,
+    "size": 640
+   },
+   {
+    "at": [
+     "hook",
+     "name"
+    ],
+    "kind": "sfx",
+    "file": "m_anime-wow.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c1",
+     "glove"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c1",
+     "glove"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "fire"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c2",
+     "fire"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvjosh3.mp4",
+  "blurBg": true
+ },
+ "tvtiger3": {
+  "top": "Gifting an NFL QB a TIGER WOODS game-worn auto",
+  "hl": {
+   "TIGER": "#58EE28",
+   "WOODS": "#58EE28"
+  },
+  "cta": "*best gift ever?*",
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "ctaAt": [
+   "c2",
+   "shirt"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "me"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "Tiger"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "Wow"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "Tiger"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "care"
+   ],
+   [
+    "hook",
+    "package"
+   ],
+   [
+    "hook",
+    "me"
+   ],
+   [
+    "c1",
+    "four"
+   ],
+   [
+    "c1",
+    "exquisite"
+   ],
+   [
+    "c1",
+    "Tiger"
+   ],
+   [
+    "c1",
+    "Patch"
+   ],
+   [
+    "c1",
+    "9.5"
+   ],
+   [
+    "c2",
+    "shirt"
+   ],
+   [
+    "c2",
+    "glove"
+   ],
+   [
+    "c2",
+    "cap"
+   ],
+   [
+    "c2",
+    "Wow"
+   ],
+   [
+    "c3",
+    "awesome"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "me"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "This"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "me"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "exquisite"
+    ],
+    "kind": "png",
+    "file": "react/tiger_forme.png",
+    "x": 540,
+    "y": 1230,
+    "size": 640
+   },
+   {
+    "at": [
+     "hook",
+     "me"
+    ],
+    "kind": "sfx",
+    "file": "m_anime-wow.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c1",
+     "Patch"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "9.5"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "Wow"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c2",
+     "Wow"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvtiger3.mp4",
+  "blurBg": true
+ },
+ "tvticket3": {
+  "top": "Imagine being so good you got gifted YOURSELF",
+  "hl": {
+   "YOURSELF": "#FF2A2A"
+  },
+  "cta": "*would you gift him this?*",
+  "music": [
+   "montagem_n",
+   24.0
+  ],
+  "ctaAt": [
+   "c2",
+   "Clemson"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "thank"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "weird"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "MVP"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "MVP"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "sweet"
+   ],
+   [
+    "hook",
+    "give"
+   ],
+   [
+    "hook",
+    "me"
+   ],
+   [
+    "hook",
+    "thank"
+   ],
+   [
+    "c1",
+    "gift"
+   ],
+   [
+    "c1",
+    "weird"
+   ],
+   [
+    "c1",
+    "gifting"
+   ],
+   [
+    "c2",
+    "signed"
+   ],
+   [
+    "c2",
+    "national"
+   ],
+   [
+    "c2",
+    "MVP"
+   ],
+   [
+    "c2",
+    "Clemson"
+   ],
+   [
+    "c3",
+    "gifting"
+   ],
+   [
+    "c3",
+    "auto"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "gifting"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "thank"
+    ],
+    "kind": "png",
+    "file": "emoji/1f979.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "gifting"
+    ],
+    "kind": "png",
+    "file": "react/t4_thanks.png",
+    "x": 540,
+    "y": 1230,
+    "size": 640
+   },
+   {
+    "at": [
+     "c2",
+     "national"
+    ],
+    "kind": "png",
+    "file": "react/t4_grant.png",
+    "x": 540,
+    "y": 1230,
+    "size": 640
+   },
+   {
+    "at": [
+     "c1",
+     "gifting"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c2",
+     "MVP"
+    ],
+    "kind": "sfx",
+    "file": "m_anime-wow.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c2",
+     "MVP"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "auto"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c3",
+     "auto"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvticket3.mp4",
+  "blurBg": true
+ },
+ "dreameater": {
+  "top": "This Roblox boss was watching you the WHOLE time",
+  "hl": {
+   "WHOLE": "#FF2A2A"
+  },
+  "cta": "*play Dreamscape on Roblox*",
+  "music": [
+   "phonk_n",
+   22.4
+  ],
+  "ctaAt": [
+   "c1",
+   "Dreamscape"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "woke"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "plaza"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "nightmare"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "Dreamless"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "Dream"
+   ],
+   [
+    "hook",
+    "woke"
+   ],
+   [
+    "c1",
+    "hanging"
+   ],
+   [
+    "c1",
+    "plaza"
+   ],
+   [
+    "c1",
+    "worlds"
+   ],
+   [
+    "c1",
+    "Dreamless"
+   ],
+   [
+    "c1",
+    "nightmare"
+   ],
+   [
+    "c1",
+    "Boss"
+   ],
+   [
+    "c1",
+    "every"
+   ],
+   [
+    "c1",
+    "Dreamscape"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "nightmare"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1",
+    "hanging"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "then"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "woke"
+    ],
+    "kind": "png",
+    "file": "emoji/1f631.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "hanging"
+    ],
+    "kind": "sfx",
+    "file": "m_oh-hell-nah.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "plaza"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "nightmare"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "nightmare"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Dreamscape"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-tada.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "dreameater.mp4",
+  "blurBg": true
+ },
+ "dreamfame": {
+  "top": "Get top 3 in this Roblox game and your name turns GOLD",
+  "hl": {
+   "GOLD": "#FFD21F"
+  },
+  "cta": "*play Dreamscape on Roblox*",
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "ctaAt": [
+   "c1",
+   "Dreamscape"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "Hall"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "gold"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "gold"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "name"
+   ],
+   [
+    "hook",
+    "Hall"
+   ],
+   [
+    "c1",
+    "top"
+   ],
+   [
+    "c1",
+    "giant"
+   ],
+   [
+    "c1",
+    "plaza"
+   ],
+   [
+    "c1",
+    "coins"
+   ],
+   [
+    "c1",
+    "fastest"
+   ],
+   [
+    "c1",
+    "weekly"
+   ],
+   [
+    "c1",
+    "combat"
+   ],
+   [
+    "c1",
+    "3"
+   ],
+   [
+    "c1",
+    "gold"
+   ],
+   [
+    "c1",
+    "Dreamscape"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "gold"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1",
+    "Most"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "and"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Hall"
+    ],
+    "kind": "png",
+    "file": "emoji/1f451.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "giant"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c1",
+     "gold"
+    ],
+    "kind": "sfx",
+    "file": "m_anime-wow.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "gold"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "coins"
+    ],
+    "kind": "png",
+    "file": "emoji/1f4b0.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Dreamscape"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-tada.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "dreamfame.mp4",
+  "blurBg": true
+ },
+ "dreambay": {
+  "top": "Every world in this Roblox game looks COMPLETELY different",
+  "hl": {
+   "COMPLETELY": "#58EE28"
+  },
+  "cta": "*play Dreamscape on Roblox*",
+  "music": [
+   "funkabn_n",
+   33.2
+  ],
+  "ctaAt": [
+   "c1",
+   "Dreamscape"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "different"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "blob"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "1.8"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "Bubble"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "world"
+   ],
+   [
+    "hook",
+    "different"
+   ],
+   [
+    "c1",
+    "Bubble"
+   ],
+   [
+    "c1",
+    "crabs"
+   ],
+   [
+    "c1",
+    "Moonlit"
+   ],
+   [
+    "c1",
+    "blob"
+   ],
+   [
+    "c1",
+    "Toybox"
+   ],
+   [
+    "c1",
+    "Crystal"
+   ],
+   [
+    "c1",
+    "1.8"
+   ],
+   [
+    "c1",
+    "gate"
+   ],
+   [
+    "c1",
+    "Dreamscape"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "1.8"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1",
+    "Moonlit"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "Toybox"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "different"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "crabs"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c1",
+     "crabs"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "1.8"
+    ],
+    "kind": "sfx",
+    "file": "m_anime-wow.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "1.8"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "Dreamscape"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-tada.mp3",
+    "v": 0.3
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "dreambay.mp4",
+  "blurBg": true
+ },
+ "tvjesus": {
+  "top": "Trevor Lawrence's dream golf foursome includes\u2026 JESUS",
+  "hl": {
+   "JESUS": "#58EE28"
+  },
+  "cta": "*who is in YOUR dream foursome?*",
+  "music": [
+   "dubist_n",
+   1.0
+  ],
+  "ctaAt": [
+   "c4",
+   "Tiger"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "Jesus"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c4",
+     "goat"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "Jesus"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "throw"
+   ],
+   [
+    "hook",
+    "Jesus"
+   ],
+   [
+    "hook",
+    "unbelievable"
+   ],
+   [
+    "c1",
+    "dream"
+   ],
+   [
+    "c2",
+    "humans"
+   ],
+   [
+    "c2",
+    "anybody"
+   ],
+   [
+    "c2",
+    "artist"
+   ],
+   [
+    "c3",
+    "week"
+   ],
+   [
+    "c4",
+    "Tiger"
+   ],
+   [
+    "c4",
+    "goat"
+   ],
+   [
+    "c4",
+    "sick"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Jesus"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c4"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Jesus"
+    ],
+    "kind": "png",
+    "file": "react/golf_host.png",
+    "x": 540,
+    "y": 1230,
+    "size": 640
+   },
+   {
+    "at": [
+     "hook",
+     "Jesus"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c2",
+     "humans"
+    ],
+    "kind": "png",
+    "file": "react/golf_trevor.png",
+    "x": 540,
+    "y": 1230,
+    "size": 640
+   },
+   {
+    "at": [
+     "c3",
+     "week"
+    ],
+    "kind": "sfx",
+    "file": "m_record-scratch.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c3",
+     "week"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c4",
+     "goat"
+    ],
+    "kind": "sfx",
+    "file": "s_wow.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c4",
+     "goat"
+    ],
+    "kind": "png",
+    "file": "emoji/1f410.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvjesus.mp4",
+  "blurBg": true
+ },
+ "tvwhacked": {
+  "top": "Trevor Lawrence met his biggest superfans\u2026 and called them WHACKED",
+  "hl": {
+   "WHACKED": "#FF2A2A"
+  },
+  "cta": "*would you join the Traveling Trevors?*",
+  "music": [
+   "funkabn_n",
+   0.5
+  ],
+  "ctaAt": [
+   "c3",
+   "funny"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "whacked"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "algorithm"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "funny"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "algorithm"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "first"
+   ],
+   [
+    "hook",
+    "think"
+   ],
+   [
+    "hook",
+    "dude"
+   ],
+   [
+    "hook",
+    "whacked"
+   ],
+   [
+    "c1",
+    "biggest"
+   ],
+   [
+    "c1",
+    "Trevors"
+   ],
+   [
+    "c2",
+    "follow"
+   ],
+   [
+    "c2",
+    "algorithm"
+   ],
+   [
+    "c3",
+    "second"
+   ],
+   [
+    "c3",
+    "obviously"
+   ],
+   [
+    "c3",
+    "funny"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "whacked"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "whacked"
+    ],
+    "kind": "png",
+    "file": "react/fans_host.png",
+    "x": 540,
+    "y": 1230,
+    "size": 640
+   },
+   {
+    "at": [
+     "hook",
+     "whacked"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "Trevors"
+    ],
+    "kind": "png",
+    "file": "react/fans_trevor.png",
+    "x": 540,
+    "y": 1230,
+    "size": 640
+   },
+   {
+    "at": [
+     "c2",
+     "algorithm"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "funny"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "funny"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvwhacked.mp4",
+  "blurBg": true
+ },
+ "tvant2": {
+  "top": "They said this NFL QB's autograph looks like an ANT",
+  "hl": {
+   "ANT": "#FF2A2A"
+  },
+  "cta": "*whose autograph is the worst?*",
+  "music": [
+   "phonk_n",
+   22.4
+  ],
+  "ctaAt": [
+   "c2",
+   "goated"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "ant"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "respect"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "goated"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "goated"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "auto"
+   ],
+   [
+    "hook",
+    "ant"
+   ],
+   [
+    "hook",
+    "big"
+   ],
+   [
+    "hook",
+    "respect"
+   ],
+   [
+    "c1",
+    "respect"
+   ],
+   [
+    "c1",
+    "Anthony"
+   ],
+   [
+    "c1",
+    "disrespect"
+   ],
+   [
+    "c2",
+    "consistent"
+   ],
+   [
+    "c2",
+    "beautiful"
+   ],
+   [
+    "c2",
+    "goated"
+   ],
+   [
+    "c3",
+    "signature"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "ant"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "Like"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "ant"
+    ],
+    "kind": "png",
+    "file": "react/ant_trevor.png",
+    "x": 540,
+    "y": 1230,
+    "size": 640
+   },
+   {
+    "at": [
+     "hook",
+     "ant"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "disrespect"
+    ],
+    "kind": "sfx",
+    "file": "m_record-scratch.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c1",
+     "disrespect"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "goated"
+    ],
+    "kind": "sfx",
+    "file": "m_anime-wow.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c2",
+     "goated"
+    ],
+    "kind": "png",
+    "file": "emoji/1f410.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvant2.mp4",
+  "blurBg": true
+ },
+ "wcchucks": {
+  "top": "POV: he opens his snacks with INVISIBLE nunchucks",
+  "hl": {
+   "INVISIBLE": "#58EE28"
+  },
+  "cta": "*would you trust him with your snacks?*",
+  "music": [
+   "kungfu_n",
+   0
+  ],
+  "ctaAt": [
+   "c2",
+   "KUNG-FU"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "SEE"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "INVISIBLE"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "INVISIBLE"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "what"
+   ],
+   [
+    "hook",
+    "SEE"
+   ],
+   [
+    "c1",
+    "INVISIBLE"
+   ],
+   [
+    "c1",
+    "who"
+   ],
+   [
+    "c2",
+    "see"
+   ],
+   [
+    "c2",
+    "KUNG-FU"
+   ],
+   [
+    "c2",
+    "bag"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "SEE"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2",
+    "KUNG-FU"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1",
+    "what"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "SEE"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "hook",
+     "SEE"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "who"
+    ],
+    "kind": "sfx",
+    "file": "m_record-scratch.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c1",
+     "who"
+    ],
+    "kind": "png",
+    "file": "emoji/1f914.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "bag"
+    ],
+    "kind": "sfx",
+    "file": "m_anime-wow.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c2",
+     "bag"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_wcchucks.mp4",
+  "blurBg": true
+ },
+ "wcweapons": {
+  "top": "This kung-fu master opens snacks with REAL weapons",
+  "hl": {
+   "REAL": "#FF2A2A"
+  },
+  "cta": "*which weapon would you pick?*",
+  "music": [
+   "kungfu_n",
+   0
+  ],
+  "ctaAt": [
+   "c3",
+   "respect"
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "PEANUT"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c2",
+     "NUNCHAKU"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "DEVIL"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "NUNCHAKU"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "PEANUT"
+   ],
+   [
+    "c1",
+    "BONK"
+   ],
+   [
+    "c1",
+    "peanuts"
+   ],
+   [
+    "c2",
+    "NUNCHAKU"
+   ],
+   [
+    "c2",
+    "for"
+   ],
+   [
+    "c2",
+    "bro"
+   ],
+   [
+    "c3",
+    "DEVIL"
+   ],
+   [
+    "c3",
+    "on"
+   ],
+   [
+    "c3",
+    "respect"
+   ],
+   [
+    "c4",
+    "KUNG-FU"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c1",
+    "BONK"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3",
+    "DEVIL"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2",
+    "opened"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "PEANUT"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c1",
+     "BONK"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "c1",
+     "BONK"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   },
+   {
+    "at": [
+     "c2",
+     "for"
+    ],
+    "kind": "sfx",
+    "file": "s_huh.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c2",
+     "bro"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 870,
+    "y": 1290,
+    "size": 200
+   },
+   {
+    "at": [
+     "c3",
+     "on"
+    ],
+    "kind": "sfx",
+    "file": "m_oh-hell-nah.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "c3",
+     "respect"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 230,
+    "y": 1240,
+    "size": 200
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_wcweapons.mp4",
+  "blurBg": true
  }
 }

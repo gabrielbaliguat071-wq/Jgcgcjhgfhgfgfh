@@ -2733,5 +2733,2400 @@
     0.25
    ]
   ]
+ },
+ "bbnever": {
+  "base": "ylm/bbnever.mp4",
+  "dur": 54.438,
+  "baseVol": 1,
+  "music": [
+   "einaudi_n",
+   0,
+   0.07
+  ],
+  "punch": true,
+  "whooshVol": 0.2,
+  "cuts": [
+   4.2,
+   6.65,
+   19.87,
+   30.12,
+   36.82,
+   46.29
+  ],
+  "freezes": [
+   {
+    "a": 3.6,
+    "b": 4.2,
+    "z": 1.1,
+    "flash": true
+   },
+   {
+    "a": 53.438,
+    "b": 99,
+    "z": 1.08,
+    "flash": true
+   }
+  ],
+  "texts": [
+   {
+    "from": 0,
+    "to": 4.2,
+    "lines": [
+     "he owns 10 MORE of these\u2026",
+     "and they make him SICK"
+    ],
+    "y": 210,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f922",
+    "hl": [
+     "SICK"
+    ]
+   },
+   {
+    "from": 3.6,
+    "to": 4.2,
+    "lines": [
+     "HOW IT STARTED"
+    ],
+    "y": 1300,
+    "size": 96,
+    "box": false,
+    "rot": -3,
+    "emoji": "23ea"
+   },
+   {
+    "from": 4.2,
+    "to": 6.65,
+    "lines": [
+     "CARDS I WILL NEVER",
+     "PROFIT ON"
+    ],
+    "y": 560,
+    "size": 60,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f4b8",
+    "hl": [
+     "NEVER"
+    ]
+   },
+   {
+    "from": 6.65,
+    "to": 19.87,
+    "lines": [
+     "bought for $15,000",
+     "offered 30K\u2026 then:"
+    ],
+    "y": 210,
+    "size": 54,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f62c",
+    "hl": [
+     "30K\u2026"
+    ]
+   },
+   {
+    "from": 19.87,
+    "to": 30.12,
+    "lines": [
+     "bought the hype year"
+    ],
+    "y": 210,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f4c9"
+   },
+   {
+    "from": 30.12,
+    "to": 36.82,
+    "lines": [
+     "$6,000 \u2192 $1,500"
+    ],
+    "y": 210,
+    "size": 60,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f62d",
+    "hl": [
+     "$1,500"
+    ]
+   },
+   {
+    "from": 36.82,
+    "to": 46.29,
+    "lines": [
+     "he didn't buy ONE\u2026"
+    ],
+    "y": 210,
+    "size": 58,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f480",
+    "hl": [
+     "ONE\u2026"
+    ]
+   },
+   {
+    "from": 46.29,
+    "to": 99,
+    "lines": [
+     "\"I haven't lost",
+     "if I haven't sold\""
+    ],
+    "y": 210,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f9e0"
+   },
+   {
+    "from": 53.438,
+    "to": 99,
+    "lines": [
+     "COPE OR FACTS?"
+    ],
+    "y": 1300,
+    "size": 100,
+    "box": false,
+    "rot": -4,
+    "emoji": "1f914"
+   }
+  ],
+  "words": [
+   {
+    "w": "TREY LANCE",
+    "s": 0.04,
+    "hl": false
+   },
+   {
+    "w": "AND I GOT",
+    "s": 0.72,
+    "hl": false
+   },
+   {
+    "w": "ANOTHER 10",
+    "s": 0.98,
+    "hl": true
+   },
+   {
+    "w": "I'M NOT EVEN",
+    "s": 1.72,
+    "hl": false
+   },
+   {
+    "w": "SHOWING YOU CAUSE",
+    "s": 2.08,
+    "hl": false
+   },
+   {
+    "w": "IT MAKES ME",
+    "s": 2.8,
+    "hl": false
+   },
+   {
+    "w": "SICK",
+    "s": 3.46,
+    "hl": true,
+    "e": 3.6
+   },
+   {
+    "w": "CARDS THAT I",
+    "s": 4.2,
+    "hl": false
+   },
+   {
+    "w": "WILL NEVER PROFIT",
+    "s": 5.46,
+    "hl": true
+   },
+   {
+    "w": "ON",
+    "s": 6.26,
+    "hl": false,
+    "e": 6.65
+   },
+   {
+    "w": "MAYBE MY WORST",
+    "s": 6.67,
+    "hl": true
+   },
+   {
+    "w": "PURCHASE OF ALL",
+    "s": 7.47,
+    "hl": false
+   },
+   {
+    "w": "TIME",
+    "s": 8.15,
+    "hl": false
+   },
+   {
+    "w": "BUT IT WAS",
+    "s": 8.51,
+    "hl": false
+   },
+   {
+    "w": "THERE",
+    "s": 9.07,
+    "hl": false
+   },
+   {
+    "w": "TREY LANCE",
+    "s": 9.79,
+    "hl": false
+   },
+   {
+    "w": "I THINK I",
+    "s": 10.23,
+    "hl": false
+   },
+   {
+    "w": "BOUGHT THIS FOR",
+    "s": 10.45,
+    "hl": false
+   },
+   {
+    "w": "$15,000",
+    "s": 11.09,
+    "hl": false
+   },
+   {
+    "w": "I DID CONFIRM",
+    "s": 12.73,
+    "hl": false
+   },
+   {
+    "w": "TO HAVE AN",
+    "s": 13.97,
+    "hl": false
+   },
+   {
+    "w": "OFFER ON THIS",
+    "s": 14.41,
+    "hl": false
+   },
+   {
+    "w": "FOR 30K PLUS",
+    "s": 15.59,
+    "hl": true
+   },
+   {
+    "w": "A MONTH LATER",
+    "s": 16.69,
+    "hl": false
+   },
+   {
+    "w": "AND THEN HE",
+    "s": 18.51,
+    "hl": false
+   },
+   {
+    "w": "SNAPPED HIS ANKLE",
+    "s": 18.81,
+    "hl": true,
+    "e": 19.87
+   },
+   {
+    "w": "TANK BIGSBY 101",
+    "s": 19.91,
+    "hl": false
+   },
+   {
+    "w": "BLACK SHIMMER",
+    "s": 21.17,
+    "hl": false
+   },
+   {
+    "w": "HE WAS ON",
+    "s": 22.35,
+    "hl": false
+   },
+   {
+    "w": "THE JAGS",
+    "s": 23.03,
+    "hl": false
+   },
+   {
+    "w": "HE HAD A",
+    "s": 23.61,
+    "hl": false
+   },
+   {
+    "w": "GREAT YEAR",
+    "s": 23.81,
+    "hl": false
+   },
+   {
+    "w": "I BOUGHT IT",
+    "s": 24.35,
+    "hl": false
+   },
+   {
+    "w": "AND GUESS WHAT?",
+    "s": 25.49,
+    "hl": false
+   },
+   {
+    "w": "NOW HE CAN'T",
+    "s": 26.61,
+    "hl": false
+   },
+   {
+    "w": "EVEN CATCH A",
+    "s": 27.15,
+    "hl": false
+   },
+   {
+    "w": "KICKOFF FOR THE",
+    "s": 27.73,
+    "hl": true
+   },
+   {
+    "w": "EAGLES",
+    "s": 28.57,
+    "hl": true
+   },
+   {
+    "w": "HE'S DONE FOR",
+    "s": 29.17,
+    "hl": true
+   },
+   {
+    "w": "IT",
+    "s": 29.97,
+    "hl": false,
+    "e": 30.12
+   },
+   {
+    "w": "I BOUGHT THIS",
+    "s": 30.2,
+    "hl": false
+   },
+   {
+    "w": "ON RELEASE DATE",
+    "s": 30.76,
+    "hl": false
+   },
+   {
+    "w": "FOR LIKE 6K",
+    "s": 31.38,
+    "hl": true
+   },
+   {
+    "w": "RAW",
+    "s": 32.16,
+    "hl": false
+   },
+   {
+    "w": "AND THEN THE",
+    "s": 32.98,
+    "hl": false
+   },
+   {
+    "w": "CARD DOES 1500",
+    "s": 33.32,
+    "hl": true
+   },
+   {
+    "w": "TODAY",
+    "s": 34.06,
+    "hl": false
+   },
+   {
+    "w": "BUT I'M HOLDING",
+    "s": 34.62,
+    "hl": false
+   },
+   {
+    "w": "WE HAVEN'T TRULY",
+    "s": 35.74,
+    "hl": false
+   },
+   {
+    "w": "LOST YET",
+    "s": 36.28,
+    "hl": true,
+    "e": 36.82
+   },
+   {
+    "w": "AND THEN HERE",
+    "s": 36.84,
+    "hl": false
+   },
+   {
+    "w": "IT IS",
+    "s": 37.34,
+    "hl": false
+   },
+   {
+    "w": "AND THERE WASN'T",
+    "s": 37.84,
+    "hl": false
+   },
+   {
+    "w": "ONLY ONE TREY",
+    "s": 38.56,
+    "hl": false
+   },
+   {
+    "w": "LANCE",
+    "s": 39.22,
+    "hl": false
+   },
+   {
+    "w": "WHEN WE GO",
+    "s": 39.52,
+    "hl": false
+   },
+   {
+    "w": "BIG",
+    "s": 39.94,
+    "hl": true
+   },
+   {
+    "w": "WE GO REALLY",
+    "s": 40.76,
+    "hl": false
+   },
+   {
+    "w": "BIG",
+    "s": 41.46,
+    "hl": true
+   },
+   {
+    "w": "TREY LANCE",
+    "s": 42.68,
+    "hl": false
+   },
+   {
+    "w": "AND I GOT",
+    "s": 43.36,
+    "hl": false
+   },
+   {
+    "w": "ANOTHER 10",
+    "s": 43.62,
+    "hl": true
+   },
+   {
+    "w": "I'M NOT EVEN",
+    "s": 44.36,
+    "hl": false
+   },
+   {
+    "w": "SHOWING YOU CAUSE",
+    "s": 44.72,
+    "hl": false
+   },
+   {
+    "w": "IT MAKES ME",
+    "s": 45.44,
+    "hl": false
+   },
+   {
+    "w": "SICK",
+    "s": 46.1,
+    "hl": true,
+    "e": 46.29
+   },
+   {
+    "w": "THESE ARE CARDS",
+    "s": 46.33,
+    "hl": false
+   },
+   {
+    "w": "I DON'T THINK",
+    "s": 46.83,
+    "hl": false
+   },
+   {
+    "w": "I CAN EVER",
+    "s": 47.27,
+    "hl": false
+   },
+   {
+    "w": "SELL BECAUSE GUESS",
+    "s": 47.73,
+    "hl": false
+   },
+   {
+    "w": "WHAT?",
+    "s": 49.33,
+    "hl": false
+   },
+   {
+    "w": "I HAVEN'T REALLY",
+    "s": 50.33,
+    "hl": false
+   },
+   {
+    "w": "LOST BECAUSE I",
+    "s": 51.13,
+    "hl": true
+   },
+   {
+    "w": "HAVEN'T SOLD",
+    "s": 52.83,
+    "hl": true,
+    "e": 53.34
+   }
+  ],
+  "sfx": [
+   [
+    "s_huh",
+    1.2,
+    0.3
+   ],
+   [
+    "m_rewind",
+    3.6,
+    0.3,
+    0.6
+   ],
+   [
+    "m_cha-ching",
+    11.07,
+    0.3
+   ],
+   [
+    "s_money",
+    15.87,
+    0.3
+   ],
+   [
+    "m_record-scratch",
+    18.77,
+    0.3
+   ],
+   [
+    "s_fahhh",
+    19.17,
+    0.3
+   ],
+   [
+    "m_oh-hell-nah",
+    26.67,
+    0.3
+   ],
+   [
+    "s_awk",
+    33.62,
+    0.25
+   ],
+   [
+    "m_anime-wow",
+    39.84,
+    0.25
+   ],
+   [
+    "s_huh",
+    44.74,
+    0.3
+   ],
+   [
+    "m_record-scratch",
+    53.438,
+    0.25
+   ]
+  ]
+ },
+ "ttbrady": {
+  "base": "ylm/ttbrady.mp4",
+  "dur": 38.09,
+  "baseVol": 1,
+  "music": [
+   "phonk_n",
+   22.4,
+   0.07
+  ],
+  "punch": true,
+  "whooshVol": 0.2,
+  "cuts": [
+   5.8,
+   32.4
+  ],
+  "wordsY": 1460,
+  "wordSize": 80,
+  "freezes": [
+   {
+    "a": 5.2,
+    "b": 5.8,
+    "z": 1.1,
+    "flash": true
+   },
+   {
+    "a": 37.09,
+    "b": 99,
+    "z": 1.08,
+    "flash": true
+   }
+  ],
+  "texts": [
+   {
+    "from": 0,
+    "to": 5.8,
+    "lines": [
+     "he KNEW what was coming\u2026"
+    ],
+    "y": 585,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f631",
+    "hl": [
+     "KNEW"
+    ]
+   },
+   {
+    "from": 5.2,
+    "to": 5.8,
+    "lines": [
+     "HOW IT STARTED"
+    ],
+    "y": 1000,
+    "size": 96,
+    "box": false,
+    "rot": -3,
+    "emoji": "23ea"
+   },
+   {
+    "from": 5.8,
+    "to": 25.3,
+    "lines": [
+     "\"DON'T YOU DARE\u2026\"",
+     "WAIT FOR THE TEAM"
+    ],
+    "y": 585,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f440",
+    "hl": [
+     "TEAM"
+    ]
+   },
+   {
+    "from": 25.3,
+    "to": 99,
+    "lines": [
+     "TOM BRADY",
+     "TRUE ORANGE AUTO /25"
+    ],
+    "y": 585,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f525",
+    "hl": [
+     "ORANGE"
+    ]
+   },
+   {
+    "from": 37.09,
+    "to": 99,
+    "lines": [
+     "GREATEST BREAK EVER?"
+    ],
+    "y": 1000,
+    "size": 96,
+    "box": false,
+    "rot": -4,
+    "emoji": "1f914"
+   }
+  ],
+  "words": [
+   {
+    "w": "NO",
+    "s": 0.16,
+    "hl": true
+   },
+   {
+    "w": "NO",
+    "s": 0.98,
+    "hl": true
+   },
+   {
+    "w": "NO",
+    "s": 1.52,
+    "hl": true
+   },
+   {
+    "w": "NO",
+    "s": 1.68,
+    "hl": true
+   },
+   {
+    "w": "NO",
+    "s": 1.74,
+    "hl": true
+   },
+   {
+    "w": "NO WAY",
+    "s": 2.12,
+    "hl": true
+   },
+   {
+    "w": "OH MY GOD",
+    "s": 4.28,
+    "hl": false,
+    "e": 5.2
+   },
+   {
+    "w": "PATRIOTS",
+    "s": 5.919,
+    "hl": true
+   },
+   {
+    "w": "DON'T YOU DARE",
+    "s": 7.06,
+    "hl": true
+   },
+   {
+    "w": "THAT'S WHERE IT",
+    "s": 8.42,
+    "hl": false
+   },
+   {
+    "w": "WOULD BE",
+    "s": 9.22,
+    "hl": false
+   },
+   {
+    "w": "THAT'S WHERE IT",
+    "s": 9.46,
+    "hl": false
+   },
+   {
+    "w": "WOULD BE",
+    "s": 10.2,
+    "hl": false
+   },
+   {
+    "w": "DON'T YOU DARE",
+    "s": 11.1,
+    "hl": true
+   },
+   {
+    "w": "OH MY GOD",
+    "s": 13.519,
+    "hl": false
+   },
+   {
+    "w": "OH MY GOD",
+    "s": 16.02,
+    "hl": false
+   },
+   {
+    "w": "NO",
+    "s": 18.96,
+    "hl": true
+   },
+   {
+    "w": "NO",
+    "s": 19.78,
+    "hl": true
+   },
+   {
+    "w": "NO",
+    "s": 20.32,
+    "hl": true
+   },
+   {
+    "w": "NO",
+    "s": 20.48,
+    "hl": true
+   },
+   {
+    "w": "NO",
+    "s": 20.54,
+    "hl": true
+   },
+   {
+    "w": "NO WAY",
+    "s": 20.92,
+    "hl": true
+   },
+   {
+    "w": "OH MY GOD",
+    "s": 23.08,
+    "hl": false
+   },
+   {
+    "w": "TOM BRADY TRUE",
+    "s": 25.4,
+    "hl": true
+   },
+   {
+    "w": "ORANGE",
+    "s": 26.52,
+    "hl": true,
+    "e": 32.4
+   },
+   {
+    "w": "HOLY MOLY",
+    "s": 32.38,
+    "hl": true
+   },
+   {
+    "w": "SAME ONE",
+    "s": 34.86,
+    "hl": true
+   },
+   {
+    "w": "SAME ONE",
+    "s": 35.52,
+    "hl": true
+   },
+   {
+    "w": "SAME ONE",
+    "s": 35.88,
+    "hl": true
+   },
+   {
+    "w": "SAME ONE",
+    "s": 36.62,
+    "hl": true,
+    "e": 37.3
+   }
+  ],
+  "sfx": [
+   [
+    "m_rewind",
+    5.2,
+    0.3,
+    0.6
+   ],
+   [
+    "m_record-scratch",
+    37.09,
+    0.22
+   ],
+   [
+    "s_huh",
+    5.9,
+    0.3
+   ],
+   [
+    "m_crowd-cheer",
+    19.8,
+    0.25
+   ],
+   [
+    "m_anime-wow",
+    25.4,
+    0.3
+   ],
+   [
+    "s_wow",
+    33.7,
+    0.3
+   ]
+  ]
+ },
+ "ttgrail": {
+  "base": "ylm/ttgrail.mp4",
+  "dur": 49.221,
+  "baseVol": 1,
+  "music": [
+   "empire_n",
+   18.8,
+   0.07
+  ],
+  "punch": true,
+  "whooshVol": 0.2,
+  "cuts": [
+   4.9,
+   9.0
+  ],
+  "wordsY": 1190,
+  "wordSize": 80,
+  "freezes": [
+   {
+    "a": 4.3,
+    "b": 4.9,
+    "z": 1.1,
+    "flash": true
+   },
+   {
+    "a": 48.221,
+    "b": 99,
+    "z": 1.08,
+    "flash": true
+   }
+  ],
+  "texts": [
+   {
+    "from": 0,
+    "to": 4.9,
+    "lines": [
+     "his ALL-TIME",
+     "favorite purchase\u2026"
+    ],
+    "y": 210,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f48e",
+    "hl": [
+     "ALL-TIME"
+    ]
+   },
+   {
+    "from": 4.3,
+    "to": 4.9,
+    "lines": [
+     "HOW IT STARTED"
+    ],
+    "y": 1000,
+    "size": 96,
+    "box": false,
+    "rot": -3,
+    "emoji": "23ea"
+   },
+   {
+    "from": 4.9,
+    "to": 21.8,
+    "lines": [
+     "the GOAT of his position",
+     "is NOT who you think"
+    ],
+    "y": 210,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f914",
+    "hl": [
+     "NOT"
+    ]
+   },
+   {
+    "from": 21.8,
+    "to": 99,
+    "lines": [
+     "CAM LITTLE",
+     "SUPERFRACTOR 1/1"
+    ],
+    "y": 210,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f410",
+    "hl": [
+     "SUPERFRACTOR"
+    ]
+   },
+   {
+    "from": 48.221,
+    "to": 99,
+    "lines": [
+     "GOAT KICKER?"
+    ],
+    "y": 1000,
+    "size": 96,
+    "box": false,
+    "rot": -4,
+    "emoji": "1f914"
+   }
+  ],
+  "words": [
+   {
+    "w": "CAM LITTLE SUPERFRACTOR",
+    "s": 0.08,
+    "hl": true,
+    "e": 4.3
+   },
+   {
+    "w": "ONE OF MY",
+    "s": 4.9,
+    "hl": false
+   },
+   {
+    "w": "FAVORITE PURCHASES IN",
+    "s": 5.6,
+    "hl": true
+   },
+   {
+    "w": "THE HISTORY OF",
+    "s": 6.78,
+    "hl": false
+   },
+   {
+    "w": "MY LIFE",
+    "s": 7.34,
+    "hl": false,
+    "e": 9.0
+   },
+   {
+    "w": "HE'S THE GREATEST",
+    "s": 9.06,
+    "hl": true
+   },
+   {
+    "w": "AT HIS POSITION",
+    "s": 10.18,
+    "hl": false
+   },
+   {
+    "w": "OF ALL TIME",
+    "s": 11.1,
+    "hl": false
+   },
+   {
+    "w": "ALREADY YOU MIGHT",
+    "s": 12.36,
+    "hl": false
+   },
+   {
+    "w": "BE THINKING ONE",
+    "s": 14.5,
+    "hl": false
+   },
+   {
+    "w": "NAME YOU'RE WRONG",
+    "s": 15.16,
+    "hl": true
+   },
+   {
+    "w": "IT'S ANOTHER NAME",
+    "s": 17.0,
+    "hl": false
+   },
+   {
+    "w": "IT'S CL AND",
+    "s": 19.8,
+    "hl": true
+   },
+   {
+    "w": "I'M NOT TALKING",
+    "s": 21.38,
+    "hl": false
+   },
+   {
+    "w": "CARD LADDER OH",
+    "s": 21.98,
+    "hl": false
+   },
+   {
+    "w": "LOOK AT THIS",
+    "s": 26.4,
+    "hl": false
+   },
+   {
+    "w": "CAM LITTLE SUPERFRACTOR",
+    "s": 29.08,
+    "hl": true
+   },
+   {
+    "w": "RECORD BREAKER THE",
+    "s": 33.36,
+    "hl": true
+   },
+   {
+    "w": "GREATEST KICK IN",
+    "s": 35.54,
+    "hl": true
+   },
+   {
+    "w": "NFL HISTORY SUPER",
+    "s": 37.92,
+    "hl": false
+   },
+   {
+    "w": "FACTOR",
+    "s": 39.5,
+    "hl": false
+   },
+   {
+    "w": "CAM LITTLE IS",
+    "s": 40.24,
+    "hl": true
+   },
+   {
+    "w": "THE GOAT",
+    "s": 41.36,
+    "hl": true
+   },
+   {
+    "w": "DON'T FORGET IT",
+    "s": 41.94,
+    "hl": false
+   },
+   {
+    "w": "AND AT THE",
+    "s": 43.24,
+    "hl": false
+   },
+   {
+    "w": "END OF THIS",
+    "s": 43.78,
+    "hl": false
+   },
+   {
+    "w": "YEAR CAM'S GOING",
+    "s": 44.22,
+    "hl": false
+   },
+   {
+    "w": "TO HAVE A",
+    "s": 46.04,
+    "hl": false
+   },
+   {
+    "w": "RING AND I",
+    "s": 46.46,
+    "hl": true
+   },
+   {
+    "w": "AIN'T TALKING PINKY",
+    "s": 47.22,
+    "hl": false,
+    "e": 48.2
+   }
+  ],
+  "sfx": [
+   [
+    "m_rewind",
+    4.3,
+    0.3,
+    0.6
+   ],
+   [
+    "m_record-scratch",
+    48.221,
+    0.22
+   ],
+   [
+    "s_huh",
+    16.1,
+    0.3
+   ],
+   [
+    "m_anime-wow",
+    29.1,
+    0.3
+   ],
+   [
+    "s_ding",
+    31.8,
+    0.3
+   ],
+   [
+    "m_crowd-cheer",
+    41.3,
+    0.22
+   ]
+  ]
+ },
+ "ttpsa": {
+  "base": "ylm/ttpsa.mp4",
+  "dur": 45.021,
+  "baseVol": 1,
+  "music": [
+   "funkabn_n",
+   33.2,
+   0.07
+  ],
+  "punch": true,
+  "whooshVol": 0.2,
+  "cuts": [
+   5.4,
+   10.4,
+   26.8,
+   37.8
+  ],
+  "wordsY": 1270,
+  "wordSize": 80,
+  "freezes": [
+   {
+    "a": 4.8,
+    "b": 5.4,
+    "z": 1.1,
+    "flash": true
+   },
+   {
+    "a": 44.021,
+    "b": 99,
+    "z": 1.08,
+    "flash": true
+   }
+  ],
+  "texts": [
+   {
+    "from": 0,
+    "to": 5.4,
+    "lines": [
+     "the PSA return",
+     "nobody expected\u2026"
+    ],
+    "y": 210,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f92f",
+    "hl": [
+     "nobody"
+    ]
+   },
+   {
+    "from": 4.8,
+    "to": 5.4,
+    "lines": [
+     "HOW IT STARTED"
+    ],
+    "y": 1000,
+    "size": 96,
+    "box": false,
+    "rot": -3,
+    "emoji": "23ea"
+   },
+   {
+    "from": 5.4,
+    "to": 99,
+    "lines": [
+     "PSA GRADING RETURN",
+     "W OR L?"
+    ],
+    "y": 210,
+    "size": 56,
+    "box": true,
+    "rot": 0,
+    "emoji": "1f4af",
+    "hl": [
+     "W",
+     "L?"
+    ]
+   },
+   {
+    "from": 44.021,
+    "to": 99,
+    "lines": [
+     "W OR L?"
+    ],
+    "y": 1000,
+    "size": 96,
+    "box": false,
+    "rot": -4,
+    "emoji": "1f914"
+   }
+  ],
+  "words": [
+   {
+    "w": "AND THEN LOOK",
+    "s": -0.02,
+    "hl": false
+   },
+   {
+    "w": "AT THIS",
+    "s": 0.72,
+    "hl": false
+   },
+   {
+    "w": "OH MY GOD",
+    "s": 1.3,
+    "hl": false
+   },
+   {
+    "w": "WHAT A RETURN",
+    "s": 1.66,
+    "hl": false
+   },
+   {
+    "w": "SPIDER-MAN GREEN SAPPHIRE",
+    "s": 2.26,
+    "hl": true
+   },
+   {
+    "w": "GEM",
+    "s": 4.18,
+    "hl": true,
+    "e": 4.8
+   },
+   {
+    "w": "PSA RETURN ON",
+    "s": 5.4,
+    "hl": false
+   },
+   {
+    "w": "VETERANS DAY",
+    "s": 6.78,
+    "hl": false
+   },
+   {
+    "w": "THESE ARE GRANDIOSE",
+    "s": 7.52,
+    "hl": false
+   },
+   {
+    "w": "OH MY GOD",
+    "s": 8.38,
+    "hl": false
+   },
+   {
+    "w": "IT'S A BIG",
+    "s": 9.04,
+    "hl": true
+   },
+   {
+    "w": "RETURN",
+    "s": 9.58,
+    "hl": false,
+    "e": 10.4
+   },
+   {
+    "w": "HOLY SMOKES LOOK",
+    "s": 10.379,
+    "hl": false
+   },
+   {
+    "w": "AT THIS LOOK",
+    "s": 12.38,
+    "hl": false
+   },
+   {
+    "w": "AT THIS COOPER",
+    "s": 13.54,
+    "hl": false
+   },
+   {
+    "w": "FLAGG GOLD SAPPHIRE",
+    "s": 14.86,
+    "hl": true
+   },
+   {
+    "w": "PSA 9 RAY",
+    "s": 16.44,
+    "hl": true
+   },
+   {
+    "w": "ALLEN SUPERFRACTOR MOMENTS",
+    "s": 18.76,
+    "hl": true
+   },
+   {
+    "w": "IN TIME",
+    "s": 21.02,
+    "hl": false
+   },
+   {
+    "w": "OH NASTY VICTOR",
+    "s": 22.1,
+    "hl": true
+   },
+   {
+    "w": "WEMBANYAMA GOLD JERSEY",
+    "s": 24.18,
+    "hl": false
+   },
+   {
+    "w": "MATCH MVP",
+    "s": 25.98,
+    "hl": true,
+    "e": 26.8
+   },
+   {
+    "w": "KEVIN DURANT LOOK",
+    "s": 26.84,
+    "hl": false
+   },
+   {
+    "w": "HOW SICK THAT",
+    "s": 28.66,
+    "hl": false
+   },
+   {
+    "w": "CARD IS THOUGH",
+    "s": 29.22,
+    "hl": false
+   },
+   {
+    "w": "THAT'S TOUGH AND",
+    "s": 29.86,
+    "hl": true
+   },
+   {
+    "w": "THEN LOOK AT",
+    "s": 31.06,
+    "hl": false
+   },
+   {
+    "w": "THIS",
+    "s": 31.46,
+    "hl": false
+   },
+   {
+    "w": "OH MY GOD",
+    "s": 31.9,
+    "hl": false
+   },
+   {
+    "w": "WHAT A RETURN",
+    "s": 32.26,
+    "hl": false
+   },
+   {
+    "w": "SPIDER-MAN GREEN SAPPHIRE",
+    "s": 32.86,
+    "hl": true
+   },
+   {
+    "w": "GEM IRON FIST",
+    "s": 34.78,
+    "hl": true
+   },
+   {
+    "w": "PAPA GEM",
+    "s": 36.88,
+    "hl": true,
+    "e": 37.8
+   },
+   {
+    "w": "SHAQ AUTO TATUM",
+    "s": 37.76,
+    "hl": true
+   },
+   {
+    "w": "ORANGE GEO GEM",
+    "s": 40.48,
+    "hl": true
+   },
+   {
+    "w": "STOP IT",
+    "s": 42.92,
+    "hl": true
+   },
+   {
+    "w": "MAN",
+    "s": 43.74,
+    "hl": false,
+    "e": 44.0
+   }
+  ],
+  "sfx": [
+   [
+    "m_rewind",
+    4.8,
+    0.3,
+    0.6
+   ],
+   [
+    "m_record-scratch",
+    44.021,
+    0.22
+   ],
+   [
+    "s_wow",
+    8.8,
+    0.25
+   ],
+   [
+    "s_awk",
+    17.1,
+    0.25
+   ],
+   [
+    "s_ding",
+    19.2,
+    0.25
+   ],
+   [
+    "m_anime-wow",
+    32.9,
+    0.3
+   ],
+   [
+    "m_cha-ching",
+    34.8,
+    0.25
+   ],
+   [
+    "m_crowd-cheer",
+    42.9,
+    0.22
+   ]
+  ]
+ },
+ "gdfear": {
+  "base": "ylm/gdfear.mp4",
+  "dur": 39.194,
+  "baseVol": 1,
+  "music": [
+   "einaudi_n",
+   0,
+   0.045
+  ],
+  "punch": false,
+  "whooshVol": 0,
+  "cuts": [],
+  "wordsY": 905,
+  "wordSize": 66,
+  "freezes": [],
+  "texts": [
+   {
+    "from": 0,
+    "to": 99,
+    "lines": [
+     "How to stop fear",
+     "from controlling your life"
+    ],
+    "y": 1440,
+    "size": 54,
+    "box": true,
+    "rot": 0
+   }
+  ],
+  "words": [
+   {
+    "w": "You have two",
+    "s": 0.0,
+    "hl": false
+   },
+   {
+    "w": "choices",
+    "s": 0.4,
+    "hl": false
+   },
+   {
+    "w": "Either you control",
+    "s": 0.96,
+    "hl": true
+   },
+   {
+    "w": "your fears or",
+    "s": 1.7,
+    "hl": false
+   },
+   {
+    "w": "your fears control",
+    "s": 2.56,
+    "hl": true
+   },
+   {
+    "w": "you",
+    "s": 3.6,
+    "hl": false
+   },
+   {
+    "w": "The only way",
+    "s": 4.14,
+    "hl": false
+   },
+   {
+    "w": "to overcome fears",
+    "s": 4.5,
+    "hl": false
+   },
+   {
+    "w": "is to expose",
+    "s": 5.88,
+    "hl": true
+   },
+   {
+    "w": "yourself to a",
+    "s": 6.9,
+    "hl": false
+   },
+   {
+    "w": "specific fear in",
+    "s": 7.84,
+    "hl": false
+   },
+   {
+    "w": "a controlled environment",
+    "s": 8.88,
+    "hl": false
+   },
+   {
+    "w": "but at a",
+    "s": 10.26,
+    "hl": false
+   },
+   {
+    "w": "low level anxiety",
+    "s": 10.66,
+    "hl": true
+   },
+   {
+    "w": "For example",
+    "s": 12.26,
+    "hl": false
+   },
+   {
+    "w": "if you're scared",
+    "s": 12.64,
+    "hl": false
+   },
+   {
+    "w": "of being judged",
+    "s": 13.32,
+    "hl": true
+   },
+   {
+    "w": "all the time",
+    "s": 14.64,
+    "hl": false
+   },
+   {
+    "w": "you need to",
+    "s": 15.44,
+    "hl": false
+   },
+   {
+    "w": "practice exposition",
+    "s": 15.74,
+    "hl": false
+   },
+   {
+    "w": "So you need",
+    "s": 17.16,
+    "hl": false
+   },
+   {
+    "w": "to show yourself",
+    "s": 17.5,
+    "hl": false
+   },
+   {
+    "w": "accept some part",
+    "s": 18.74,
+    "hl": false
+   },
+   {
+    "w": "of judgment from",
+    "s": 19.82,
+    "hl": false
+   },
+   {
+    "w": "the environment that",
+    "s": 20.64,
+    "hl": false
+   },
+   {
+    "w": "create only low",
+    "s": 21.66,
+    "hl": true
+   },
+   {
+    "w": "anxiety for you",
+    "s": 22.62,
+    "hl": true
+   },
+   {
+    "w": "And you maintain",
+    "s": 23.8,
+    "hl": false
+   },
+   {
+    "w": "the exposition until",
+    "s": 24.44,
+    "hl": false
+   },
+   {
+    "w": "the anxiety drops",
+    "s": 25.7,
+    "hl": true
+   },
+   {
+    "w": "If you do",
+    "s": 27.56,
+    "hl": false
+   },
+   {
+    "w": "that over and",
+    "s": 28.06,
+    "hl": false
+   },
+   {
+    "w": "over again",
+    "s": 28.86,
+    "hl": false
+   },
+   {
+    "w": "the brain rewire",
+    "s": 29.44,
+    "hl": true
+   },
+   {
+    "w": "itself and relearn",
+    "s": 30.94,
+    "hl": false
+   },
+   {
+    "w": "to not be",
+    "s": 32.46,
+    "hl": false
+   },
+   {
+    "w": "scared of the",
+    "s": 33.26,
+    "hl": false
+   },
+   {
+    "w": "specific factors",
+    "s": 34.12,
+    "hl": false
+   },
+   {
+    "w": "So the more",
+    "s": 35.46,
+    "hl": false
+   },
+   {
+    "w": "you expose yourself",
+    "s": 35.86,
+    "hl": true
+   },
+   {
+    "w": "in a careful",
+    "s": 36.94,
+    "hl": false
+   },
+   {
+    "w": "way",
+    "s": 37.5,
+    "hl": false
+   },
+   {
+    "w": "the stronger you",
+    "s": 37.96,
+    "hl": true
+   },
+   {
+    "w": "will get",
+    "s": 38.64,
+    "hl": false,
+    "e": 39.2
+   }
+  ],
+  "sfx": []
+ },
+ "gdlying": {
+  "base": "ylm/gdlying.mp4",
+  "dur": 42.121,
+  "baseVol": 1,
+  "music": [
+   "einaudi_n",
+   0,
+   0.045
+  ],
+  "punch": false,
+  "whooshVol": 0,
+  "cuts": [
+   3.4
+  ],
+  "wordsY": 1470,
+  "wordSize": 66,
+  "freezes": [],
+  "texts": [
+   {
+    "from": 0,
+    "to": 99,
+    "lines": [
+     "When words and body language",
+     "don't match"
+    ],
+    "y": 1690,
+    "size": 54,
+    "box": true,
+    "rot": 0
+   }
+  ],
+  "words": [
+   {
+    "w": "It's the wrong",
+    "s": 0.06,
+    "hl": true
+   },
+   {
+    "w": "strategy to assume",
+    "s": 0.64,
+    "hl": false
+   },
+   {
+    "w": "that the person",
+    "s": 1.82,
+    "hl": false
+   },
+   {
+    "w": "is lying",
+    "s": 2.6,
+    "hl": true,
+    "e": 3.4
+   },
+   {
+    "w": "So when you",
+    "s": 3.52,
+    "hl": false
+   },
+   {
+    "w": "have symptoms like",
+    "s": 4.08,
+    "hl": false
+   },
+   {
+    "w": "this",
+    "s": 5.1,
+    "hl": false
+   },
+   {
+    "w": "there's a conflict",
+    "s": 5.56,
+    "hl": true
+   },
+   {
+    "w": "inside",
+    "s": 6.64,
+    "hl": false
+   },
+   {
+    "w": "Again",
+    "s": 7.6,
+    "hl": false
+   },
+   {
+    "w": "it doesn't mean",
+    "s": 7.78,
+    "hl": false
+   },
+   {
+    "w": "it's pure lie",
+    "s": 8.2,
+    "hl": false
+   },
+   {
+    "w": "It can be",
+    "s": 9.34,
+    "hl": false
+   },
+   {
+    "w": "just anxiety",
+    "s": 10.0,
+    "hl": true
+   },
+   {
+    "w": "Anxiety will create",
+    "s": 11.34,
+    "hl": true
+   },
+   {
+    "w": "that",
+    "s": 12.0,
+    "hl": false
+   },
+   {
+    "w": "So it's not",
+    "s": 12.88,
+    "hl": false
+   },
+   {
+    "w": "good to just",
+    "s": 13.66,
+    "hl": false
+   },
+   {
+    "w": "say you're lying",
+    "s": 14.3,
+    "hl": true
+   },
+   {
+    "w": "It's the wrong",
+    "s": 15.56,
+    "hl": true
+   },
+   {
+    "w": "strategy to assume",
+    "s": 16.14,
+    "hl": false
+   },
+   {
+    "w": "that the person",
+    "s": 17.32,
+    "hl": false
+   },
+   {
+    "w": "is lying",
+    "s": 18.1,
+    "hl": true
+   },
+   {
+    "w": "And most of",
+    "s": 18.9,
+    "hl": false
+   },
+   {
+    "w": "the lies from",
+    "s": 19.34,
+    "hl": false
+   },
+   {
+    "w": "people are not",
+    "s": 20.16,
+    "hl": false
+   },
+   {
+    "w": "even conscious because",
+    "s": 20.94,
+    "hl": true
+   },
+   {
+    "w": "people believe their",
+    "s": 22.24,
+    "hl": false
+   },
+   {
+    "w": "own stories while",
+    "s": 23.36,
+    "hl": true
+   },
+   {
+    "w": "they're telling it",
+    "s": 24.92,
+    "hl": false
+   },
+   {
+    "w": "So the concept",
+    "s": 26.86,
+    "hl": false
+   },
+   {
+    "w": "of lies is",
+    "s": 28.28,
+    "hl": false
+   },
+   {
+    "w": "not the best",
+    "s": 29.0,
+    "hl": false
+   },
+   {
+    "w": "However",
+    "s": 30.12,
+    "hl": false
+   },
+   {
+    "w": "if you want",
+    "s": 30.58,
+    "hl": false
+   },
+   {
+    "w": "to focus on",
+    "s": 31.14,
+    "hl": false
+   },
+   {
+    "w": "trust",
+    "s": 32.06,
+    "hl": true
+   },
+   {
+    "w": "relationship",
+    "s": 33.02,
+    "hl": false
+   },
+   {
+    "w": "vulnerability",
+    "s": 33.64,
+    "hl": false
+   },
+   {
+    "w": "you want the",
+    "s": 34.6,
+    "hl": false
+   },
+   {
+    "w": "less incongruences as",
+    "s": 35.94,
+    "hl": false
+   },
+   {
+    "w": "possible",
+    "s": 37.94,
+    "hl": false
+   },
+   {
+    "w": "So you want",
+    "s": 39.3,
+    "hl": false
+   },
+   {
+    "w": "things that fit",
+    "s": 39.62,
+    "hl": true
+   },
+   {
+    "w": "verbally and non",
+    "s": 40.54,
+    "hl": false
+   },
+   {
+    "w": "-verbally",
+    "s": 41.46,
+    "hl": false,
+    "e": 42.1
+   }
+  ],
+  "sfx": []
+ },
+ "gdsilence": {
+  "base": "ylm/gdsilence.mp4",
+  "dur": 61.621,
+  "baseVol": 1,
+  "music": [
+   "einaudi_n",
+   0,
+   0.045
+  ],
+  "punch": false,
+  "whooshVol": 0,
+  "cuts": [
+   2.7,
+   34.1
+  ],
+  "wordsY": 1470,
+  "wordSize": 66,
+  "freezes": [],
+  "texts": [
+   {
+    "from": 0,
+    "to": 99,
+    "lines": [
+     "Why silence makes",
+     "conversations work"
+    ],
+    "y": 1690,
+    "size": 54,
+    "box": true,
+    "rot": 0
+   }
+  ],
+  "words": [
+   {
+    "w": "The other person",
+    "s": 0.14,
+    "hl": false
+   },
+   {
+    "w": "will detect it",
+    "s": 0.58,
+    "hl": false
+   },
+   {
+    "w": "in less than",
+    "s": 1.16,
+    "hl": false
+   },
+   {
+    "w": "10 milliseconds",
+    "s": 1.86,
+    "hl": true,
+    "e": 2.7
+   },
+   {
+    "w": "A silence is",
+    "s": 2.84,
+    "hl": true
+   },
+   {
+    "w": "very powerful",
+    "s": 4.24,
+    "hl": true
+   },
+   {
+    "w": "We are scared",
+    "s": 5.4,
+    "hl": true
+   },
+   {
+    "w": "of silence in",
+    "s": 6.26,
+    "hl": true
+   },
+   {
+    "w": "conversation",
+    "s": 7.5,
+    "hl": false
+   },
+   {
+    "w": "Why?",
+    "s": 8.72,
+    "hl": false
+   },
+   {
+    "w": "Because if you",
+    "s": 9.48,
+    "hl": false
+   },
+   {
+    "w": "don't know how",
+    "s": 10.5,
+    "hl": false
+   },
+   {
+    "w": "to communicate properly",
+    "s": 11.02,
+    "hl": false
+   },
+   {
+    "w": "if you don't",
+    "s": 12.38,
+    "hl": false
+   },
+   {
+    "w": "know which psychological",
+    "s": 12.76,
+    "hl": false
+   },
+   {
+    "w": "processes are at",
+    "s": 13.56,
+    "hl": false
+   },
+   {
+    "w": "work at a",
+    "s": 14.58,
+    "hl": false
+   },
+   {
+    "w": "certain time",
+    "s": 15.26,
+    "hl": false
+   },
+   {
+    "w": "second per second",
+    "s": 16.02,
+    "hl": false
+   },
+   {
+    "w": "every time there's",
+    "s": 17.36,
+    "hl": false
+   },
+   {
+    "w": "a silence",
+    "s": 18.16,
+    "hl": true
+   },
+   {
+    "w": "it will increase",
+    "s": 19.34,
+    "hl": false
+   },
+   {
+    "w": "anxiety on both",
+    "s": 20.02,
+    "hl": true
+   },
+   {
+    "w": "sides because both",
+    "s": 20.94,
+    "hl": false
+   },
+   {
+    "w": "feel that they",
+    "s": 22.32,
+    "hl": false
+   },
+   {
+    "w": "are incompetent in",
+    "s": 23.08,
+    "hl": false
+   },
+   {
+    "w": "the conversation and",
+    "s": 24.78,
+    "hl": false
+   },
+   {
+    "w": "the risk that",
+    "s": 26.46,
+    "hl": false
+   },
+   {
+    "w": "they will not",
+    "s": 27.48,
+    "hl": false
+   },
+   {
+    "w": "be appreciated by",
+    "s": 28.06,
+    "hl": false
+   },
+   {
+    "w": "the other person",
+    "s": 29.28,
+    "hl": false
+   },
+   {
+    "w": "So you transfer",
+    "s": 30.32,
+    "hl": false
+   },
+   {
+    "w": "your attention on",
+    "s": 31.68,
+    "hl": true
+   },
+   {
+    "w": "the other person",
+    "s": 32.58,
+    "hl": false
+   },
+   {
+    "w": "and you wait",
+    "s": 33.28,
+    "hl": false,
+    "e": 34.1
+   },
+   {
+    "w": "It will work",
+    "s": 34.18,
+    "hl": false
+   },
+   {
+    "w": "only if your",
+    "s": 34.84,
+    "hl": false
+   },
+   {
+    "w": "attention is sustained",
+    "s": 35.54,
+    "hl": true
+   },
+   {
+    "w": "on the other",
+    "s": 37.06,
+    "hl": false
+   },
+   {
+    "w": "person",
+    "s": 37.84,
+    "hl": false
+   },
+   {
+    "w": "If you're thinking",
+    "s": 38.78,
+    "hl": false
+   },
+   {
+    "w": "at the same",
+    "s": 39.64,
+    "hl": false
+   },
+   {
+    "w": "time",
+    "s": 40.32,
+    "hl": false
+   },
+   {
+    "w": "we will read",
+    "s": 40.78,
+    "hl": false
+   },
+   {
+    "w": "it in your",
+    "s": 41.5,
+    "hl": false
+   },
+   {
+    "w": "ocular movement",
+    "s": 42.06,
+    "hl": false
+   },
+   {
+    "w": "which you cannot",
+    "s": 42.96,
+    "hl": false
+   },
+   {
+    "w": "control consciously",
+    "s": 43.86,
+    "hl": false
+   },
+   {
+    "w": "The other person",
+    "s": 44.94,
+    "hl": false
+   },
+   {
+    "w": "will detect it",
+    "s": 45.38,
+    "hl": false
+   },
+   {
+    "w": "in less than",
+    "s": 45.96,
+    "hl": false
+   },
+   {
+    "w": "10 milliseconds",
+    "s": 46.66,
+    "hl": true
+   },
+   {
+    "w": "And therefore he",
+    "s": 47.98,
+    "hl": false
+   },
+   {
+    "w": "calculates that the",
+    "s": 49.1,
+    "hl": false
+   },
+   {
+    "w": "exchange is a",
+    "s": 50.46,
+    "hl": false
+   },
+   {
+    "w": "form of manipulation",
+    "s": 51.36,
+    "hl": true
+   },
+   {
+    "w": "and his brain",
+    "s": 52.83,
+    "hl": false
+   },
+   {
+    "w": "will stop him",
+    "s": 53.72,
+    "hl": false
+   },
+   {
+    "w": "from speaking",
+    "s": 54.64,
+    "hl": false
+   },
+   {
+    "w": "So just how",
+    "s": 56.42,
+    "hl": false
+   },
+   {
+    "w": "you manage your",
+    "s": 57.24,
+    "hl": false
+   },
+   {
+    "w": "attention during the",
+    "s": 58.16,
+    "hl": true
+   },
+   {
+    "w": "silence phases is",
+    "s": 59.14,
+    "hl": true
+   },
+   {
+    "w": "really important",
+    "s": 60.88,
+    "hl": true,
+    "e": 61.6
+   }
+  ],
+  "sfx": []
  }
 }

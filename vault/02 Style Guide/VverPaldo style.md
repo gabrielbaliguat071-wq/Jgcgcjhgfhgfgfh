@@ -48,3 +48,8 @@ The style used for the "Guess the fake millionaire" and Trevor stream edits (Nov
 
 ## Human text rule (Dec 17)
 User said hooks "look AI made". Write top text like a person types: lowercase, plain words, one coloured word, no "X… | then Y" formula, no ALL CAPS, no engagement-question CTA. Titles/descriptions short and casual too.
+
+## Reference update (2026-11-25): YT short O6yC7hsTXnA "This Card Lost $19,500 💀 @BackyardBreaks" (Backyard Breaks Daily) — user: "also use this kind of style"
+Same VverPaldo base (video box + white top text ending 💀 + one-word captions) PLUS: blurred copy of the video filling the frame behind the box (instead of black),
+and green-screen MEME REACTION cutouts popping over the lower part of the box (shocked guy holding head, monkey covering mouth, streamer covering mouth).
+Top text = money-number curiosity ("This Card Lost $19,500"). Careful: BYB rule "no other streamers/celebs to pull views" → prefer non-celebrity/animal reaction memes.

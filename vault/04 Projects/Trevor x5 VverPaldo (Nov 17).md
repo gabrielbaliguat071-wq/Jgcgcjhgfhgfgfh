@@ -38,3 +38,21 @@ comps `Guess-tvjosh|tvgolf|tvslab|tvpeyton|tvplays`, outputs `viral-short/out/fi
 | tvartist | golf (58–78 s) | "Oh I love Chris (Stapleton)" → favorite artist → shout out mom and dad in the chat | Blue | 17.2 s |
 | tvkeepsake | ticket (40–71 s) | "I don't have the ticket for the national championship" → signed a ton for fans, kept a couple game-worn in his closet | Montagem | 25.2 s |
 Framing: Trevor crops need centre y ≈ 510–520 (face high, captions on chest). NT rip seat: Trevor x 980.
+
+## Batch tv8 (2026-11-22): 3 more, fresh moments — `viral-short/plan_tv8.py` → `src/yv.cfg.json`, render `.work/render_tv8.sh`
+| id | source | hook → story | song | len |
+|---|---|---|---|---|
+| tvtells | u6_coen 66–109 (unused part) | "it looks like oh that guy's wide open" → coverage tells → motion/formation shows the coverage → "it's cover 3, I got the seam" | AURA phonk | 28.8 s |
+| tvpen | t1 20–40 | "it's a big deal to have a nice signature" → "goated pen" → "you know who told me that? Peyton Manning called me" (loops) | Blue | 18.6 s |
+| tvworth | t4 0–7 + 70–82 | "1-of-1 Clemson ~$2,000 vs $500 to a million" → bought for 10, hold it → 20 → 1-of-1 NFL vs Clemson | Funk Abnormal | 17.9 s |
+Notes: tight Trevor crop y 465 at 1.8× (hat no longer clipped); left host crop (470, 1.5, 415). Disk filled during render (ERR_BLOB_OUT_OF_MEMORY) → free space first.
+Remaining unused Trevor material is thin now: t3 98–114 ("we need more Jax fans"), nt_rip 75–94 (Rod Woodson redemption), u3 redemption (used twice).
+
+## Batch tv9 (2026-11-22): `viral-short/plan_tv9.py`, render `.work/render_tv9.sh`
+- tvplate (u6_coen 28–66, 32.4 s, Empire): "college is a different world" → didn't know defensive recognition → past systems put less on the QB's plate → whole other layer.
+- tvnapkin (nt_rip 0–14, 14.2 s, Montagem): "that's like a napkin" → nice patch $15,000+ / Jaguar face → two-color, covers it, swoosh.
+- tvsign (nt_rip 87–106, 14.0 s, AURA phonk): "I don't think Trevor's a redemption. No, you sign" → Rod Woodson redemption → true RPA gold, what you chase.
+Unused Trevor material is now basically gone (only t3 98–114 and nt_rip 75–86 "Ew, don't show that"). Next asks → re-edits in a new style.
+Re-edits (2026-11-25): plan_tv10.py → tvgoat2 (Dellavedova), tvneck2 (Davis Mills neck roast), tvcelly2 (PSA 10-10 celly). Template adds 💀 itself — don't put emoji at the end of top text.
+Fix15 (2026-11-25): tvgoat2 18 s, tvneck2 16.8 s, tvsign 19.9 s (excerpt 86–111), tvteal2 19.9 s (VverPaldo redo of tl5). bb11 (Trevor Silver PSA 9, 1tYmJ_…) Drive 'Quota exceeded' — retry later.
+Batch 11 (2026-11-25, new style): plan_tv11.py → tvjosh3, tvtiger3, tvticket3 (blurBg + rembg reaction cutouts public/res/react/, shown over the OTHER person's shot, x540 y1230 size640).
