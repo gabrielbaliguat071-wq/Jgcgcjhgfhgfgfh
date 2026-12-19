@@ -9,6 +9,7 @@ This repo is a **Remotion + Whisper Shorts editing setup**, and this `vault/` fo
 Edit podcast/streamer clips into viral vertical Shorts in a **meme / brainrot clipping style**, copying the references they gave and the patterns from researching 50 top Shorts. They give feedback on each version, so check the feedback log in the project note before editing again.
 
 ## User preferences
+- (2026-12-19) Send each video ONE BY ONE as soon as it is finished, and with EVERY video send its own title (one code block) and its own caption (description + tags, second code block), individually, right after that video. Never batch them. Hook/top text must read human (lowercase, no "X… then Y" formula).
 - **No colour fades + only a little blur (2026-11-17).** No colour tints that fade in/out (green/red flash fades), no white fade-outs, no darkened/washed footage. Blur only lightly (a short whip is fine; no heavy blurred backgrounds or smeared frames).
 - **Frame the person who is ACTUALLY talking (2026-11-01).** Before picking shots, check who speaks each line: run `scripts/voice_diarize.py` (voice clusters) + `scripts/speaker_check.py` (mouth motion per seat), then confirm with a frame strip. Laughing fools the mouth check. If unsure, use the wide shot.
 - **Plain words only on screen (2026-11-01).** Captions and 3D text use words an average viewer knows. Swap hobby slang (auto → autograph, redeem → "why the wait", prism, numbered, etc.) for everyday words, or cut the line.
