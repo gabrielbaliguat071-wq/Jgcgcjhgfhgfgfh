@@ -53,3 +53,12 @@ User said hooks "look AI made". Write top text like a person types: lowercase, p
 Same VverPaldo base (video box + white top text ending 💀 + one-word captions) PLUS: blurred copy of the video filling the frame behind the box (instead of black),
 and green-screen MEME REACTION cutouts popping over the lower part of the box (shocked guy holding head, monkey covering mouth, streamer covering mouth).
 Top text = money-number curiosity ("This Card Lost $19,500"). Careful: BYB rule "no other streamers/celebs to pull views" → prefer non-celebrity/animal reaction memes.
+
+## BYB EDITING GUIDELINE (Drive doc 1--nTMKr9kgEX9aMbKK9dCfOVjBNRahn7yNgbVTAQp0Q, read 2026-12-19) — built into viral-short/vp.py
+- ≥ 15.50 s (after speed-up). No streamer / unrelated b-roll or pop-ups. "Only use what's inside EDITING RESOURCES V2" — V2 (1D_5AkVXSlzGuTwrbgtC5-JuwKnFvZG-I) is NOT readable from here (shows empty); used V1 + BYB clips until the user shares it.
+- Songs (V2): Wtf u tryna say / Ts Pmo / Kai-cenat-suspense 0:00–0:15, Joyful chess 0:02–0:17, Say Goodbye 0:00–0:15 at −10..−12 dB. Speech always clearly audible, music noticeable.
+- NBA-goat picture pop: good photo → green flash + cash/ding/awkward/correct; meme photo → red flash + fah + shocked.
+- Cut/move to whoever talks (nose centred); responder in same shot → move, don't cut. Idle/thinking → slow zoom + suspense + heartbeat (or loading SFX + circle).
+- Pop-ups centred and big + swoosh/ding/breast-twitch/pop/awkward/money SFX. Awkward SFX at the start of every question. Typing text → typing 2 SFX.
+- Captions must vanish in silence (vp.py GAP=8 frames, template holds +3 frames).
+- Finishing: sharpen, denoise, colour/contrast. Anti view-jail: smooth mirror on a cut (scene flag 'm'), speed + pitch up (1.05x in .work/render_byb27.sh). Don't mirror a card reveal.

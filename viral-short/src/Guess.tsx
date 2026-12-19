@@ -219,7 +219,7 @@ export const Guess: React.FC<{edit: string}> = ({edit}) => {
   // caption word
   const words = SCENES.flatMap((s) => s.words.map((w) => ({...w, at: START[s.id] + w.startFrame, end: START[s.id] + w.endFrame, sceneEnd: START[s.id] + s.durationInFrames})));
   let wi = -1; words.forEach((w, j) => { if (f >= w.at) wi = j; });
-  const word = wi >= 0 && f < words[wi].sceneEnd && f <= words[wi].end + 20 ? words[wi] : null, wk = word ? f - word.at : 9;
+  const word = wi >= 0 && f < words[wi].sceneEnd && f <= words[wi].end + 3 ? words[wi] : null, wk = word ? f - word.at : 9;
   const ctaFrom = cfg.ctaEnd ? END - 45 : cfg.ctaAt ? at(cfg.ctaAt) : END - 75, ctaTo = cfg.ctaEnd ? END : cfg.ctaAt ? ctaFrom + 75 : END;
 
   // every effect carries the SFX the reference Shorts pair with it (sfxmatch on refs): call-out/rewind/white blow-out -> flash,

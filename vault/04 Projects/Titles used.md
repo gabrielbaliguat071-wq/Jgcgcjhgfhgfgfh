@@ -182,3 +182,16 @@ User: text must not look AI-made. Hooks now lowercase, one coloured word, no "â€
 - bbiverson: "he gave his boy a free box | and it hit a superfractor"
 - bbtrout: "ohtani and trout on one card | and it's a 1/1"
 - bblebron: "they pulled a $25k+ lebron | and completely lost it"
+
+### BYB x10 (2026-12-19) â€” plan_byb27.py (Trevor re-edits) + plan_byb28.py (EDITING RESOURCES/BYB Drive clips), shared vp.py
+- tvgoat3: "we asked trevor lawrence who his nba goat is"
+- tvredeem3: "he said this card was $20,000 and now it's maybe $500"
+- tvneck3: "they pulled a davis mills card and roasted his neck"
+- bbpapa (it_burns): "a random viewer got a free box and it hit a 1/1"
+- bbsuper (rise_up): "2 chatters got a free box and it hit a superfractor"
+- bbmora (no_way_he_did_it): "first time on stream and he pulled a mora 1/1"
+- bbdebut (thats_the_goat): "he said this could be a million dollar card"
+- bbbrady (holy_scream): "only 10 of these exist and they pulled one"
+- bballen (this_product_is_unbelievable): "they thought it was herbert and it was josh allen"
+- bbwemby (the_greatest_player): "first auto of the box was wemby on wemby friday"
+Unused Drive BYB clips: 1_of_1_whos_the_man (free box 1/1), omg_we_cant_be_hotter (2 papas in 1 case), friendship (superfractor 1980 set, QM Monday), funny_scream (last spot red auto), oh_my_god_our_first_one (anime, Dodgers MVP), cmon_thats_the_best_player_oat (LeBron papa), banggg, cmon, gangster, rip_table, scream, scream_yessir, dinosaur, theyre_gonna_say_its_rigged, trip_mind_boggling, costco_guys_boom (14 s, too short).

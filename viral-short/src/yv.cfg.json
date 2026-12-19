@@ -12565,5 +12565,2085 @@
   "cutSfx": "s_camflash.mp3",
   "src": "g67_wcweapons.mp4",
   "blurBg": true
+ },
+ "tvgoat3": {
+  "top": "we asked trevor lawrence who his nba goat is",
+  "hl": {
+   "goat": "#58EE28"
+  },
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "capHl": {
+   "goat?": "#58EE28",
+   "nba": "#FFD23A",
+   "dellavedova": "#58EE28",
+   "matthew": "#58EE28",
+   "no": "#FF2A2A",
+   "tension": "#FF2A2A",
+   "greatest": "#FFD23A"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "Matthew"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "Matthew"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "no"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "hook",
+    "Matthew"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "Matthew"
+   ],
+   [
+    "hook",
+    "Dellavedova"
+   ],
+   [
+    "c1",
+    "NBA"
+   ],
+   [
+    "c1",
+    "goat?"
+   ],
+   [
+    "c1",
+    "Greatest"
+   ],
+   [
+    "c2",
+    "Dellavedova"
+   ],
+   [
+    "c2",
+    "no"
+   ],
+   [
+    "c3",
+    "tension"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Dellavedova"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "c3"
+   ],
+   [
+    "c1",
+    "Greatest"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Dellavedova"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_cinematic-suspense-riser.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_heartbeat-loud.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "c2",
+     "Dellavedova"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26
+   },
+   {
+    "at": [
+     "c2",
+     "Dellavedova"
+    ],
+    "kind": "png",
+    "file": "cut/delly1.png",
+    "x": 540,
+    "y": 1230,
+    "size": 520
+   },
+   {
+    "at": [
+     "c2",
+     "Dellavedova"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "Dellavedova"
+    ],
+    "kind": "sfx",
+    "file": "s_correct.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "no"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62d.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c2",
+     "no"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "tension"
+    ],
+    "kind": "sfx",
+    "file": "m_record-scratch.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "Who"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "NBA",
+     1
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvgoat3.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c3"
+  ]
+ },
+ "tvredeem3": {
+  "top": "he said this card was $20,000 and now it's maybe $500",
+  "hl": {
+   "$500": "#FF2A2A"
+  },
+  "music": [
+   "sentamento_n",
+   57.5
+  ],
+  "capHl": {
+   "$20,000": "#58EE28",
+   "$500": "#FF2A2A",
+   "redeem": "#FFD23A",
+   "time?": "#FFD23A",
+   "time": "#FFD23A",
+   "dislike": "#FF2A2A",
+   "really?": "#FFD23A"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "$500"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "$20,000"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c4",
+     "dislike"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "$20,000"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "now?"
+   ],
+   [
+    "hook",
+    "$500"
+   ],
+   [
+    "c1",
+    "$20,000"
+   ],
+   [
+    "c2",
+    "redeem"
+   ],
+   [
+    "c2",
+    "time?"
+   ],
+   [
+    "c3",
+    "finish"
+   ],
+   [
+    "c4",
+    "dislike"
+   ],
+   [
+    "c4",
+    "really?"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "$500"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ],
+   [
+    "c4"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "$500"
+    ],
+    "kind": "sfx",
+    "file": "m_meme-trombone.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook",
+     "$500"
+    ],
+    "kind": "png",
+    "file": "emoji/1f4c9.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "hook",
+     "$500"
+    ],
+    "kind": "sfx",
+    "file": "s_fahhh.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "$20,000"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "$20,000"
+    ],
+    "kind": "png",
+    "file": "emoji/1f4b0.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c1",
+     "$20,000"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c2",
+     "time?"
+    ],
+    "kind": "png",
+    "file": "emoji/23f0.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c2",
+     "time?"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c4",
+     "really?"
+    ],
+    "kind": "png",
+    "file": "emoji/1f633.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c4",
+     "really?"
+    ],
+    "kind": "sfx",
+    "file": "pop.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook",
+     "What"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "So"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "Because"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c4",
+     "Oh"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvredeem3.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c4"
+  ]
+ },
+ "tvneck3": {
+  "top": "they pulled a davis mills card and roasted his neck",
+  "hl": {
+   "neck": "#FF2A2A"
+  },
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "capHl": {
+   "ew!": "#FF2A2A",
+   "neck": "#FF2A2A",
+   "longer": "#FFD23A",
+   "glennon": "#FFD23A",
+   "davis": "#58EE28",
+   "mills": "#58EE28",
+   "trevor": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "Ew!"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c1",
+     "Davis"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "Davis"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "Ew!"
+   ],
+   [
+    "hook",
+    "neck"
+   ],
+   [
+    "hook",
+    "Glennon"
+   ],
+   [
+    "hook",
+    "Trevor"
+   ],
+   [
+    "c1",
+    "Red"
+   ],
+   [
+    "c1",
+    "Davis"
+   ],
+   [
+    "c2",
+    "guys"
+   ],
+   [
+    "c2",
+    "nothing"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "neck"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Ew!"
+    ],
+    "kind": "sfx",
+    "file": "s_fahhh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook",
+     "neck"
+    ],
+    "kind": "png",
+    "file": "emoji/1f480.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "hook",
+     "neck"
+    ],
+    "kind": "sfx",
+    "file": "shock.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "Davis"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c1",
+     "Davis"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "guys"
+    ],
+    "kind": "png",
+    "file": "emoji/1f602.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c2",
+     "guys"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   }
+  ],
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_tvneck3.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c2"
+  ]
+ },
+ "bbpapa": {
+  "top": "a random viewer got a free box and it hit a 1/1",
+  "hl": {
+   "1/1": "#58EE28"
+  },
+  "music": [
+   "phonk_n",
+   22.4
+  ],
+  "capHl": {
+   "papa": "#FFD23A",
+   "free": "#58EE28",
+   "$1850": "#58EE28",
+   "reason": "#FF2A2A",
+   "obi": "#3CE0FF",
+   "kenobi": "#3CE0FF"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "Papa"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c4",
+     "Papa"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c4",
+    "Papa"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "Papa"
+   ],
+   [
+    "hook",
+    "reason"
+   ],
+   [
+    "c1",
+    "randomize"
+   ],
+   [
+    "c1",
+    "free"
+   ],
+   [
+    "c2",
+    "Obi"
+   ],
+   [
+    "c3",
+    "Papa"
+   ],
+   [
+    "c4",
+    "Papa"
+   ],
+   [
+    "c4",
+    "tell"
+   ],
+   [
+    "c5",
+    "congratulations"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Papa"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ],
+   [
+    "c5"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c4",
+     "Papa"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26
+   },
+   {
+    "at": [
+     "c4",
+     "Papa"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c4",
+     "Papa"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "free"
+    ],
+    "kind": "png",
+    "file": "emoji/1f381.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c1",
+     "free"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "Obi"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c2",
+     "Obi"
+    ],
+    "kind": "sfx",
+    "file": "pop.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c5",
+     "congratulations"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c5",
+     "congratulations"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "I'm"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c4",
+     "What'd"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c4",
+     "What'd",
+     1
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c5",
+     "Where's"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_bbpapa.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c5"
+  ]
+ },
+ "bbsuper": {
+  "top": "2 chatters got a free box and it hit a superfractor",
+  "hl": {
+   "superfractor": "#FFD23A"
+  },
+  "music": [
+   "montagem_n",
+   24.0
+  ],
+  "capHl": {
+   "superfractor": "#FFD23A",
+   "free": "#58EE28",
+   "positive": "#58EE28",
+   "helping": "#58EE28",
+   "never": "#FF2A2A",
+   "insane": "#FF2A2A",
+   "rookie": "#3CE0FF",
+   "harper": "#3CE0FF"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "Superfractor"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "free"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "free"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "insane"
+   ],
+   [
+    "hook",
+    "Superfractor"
+   ],
+   [
+    "c1",
+    "first"
+   ],
+   [
+    "c1",
+    "Superfractor"
+   ],
+   [
+    "c2",
+    "never"
+   ],
+   [
+    "c2",
+    "positive"
+   ],
+   [
+    "c2",
+    "free"
+   ],
+   [
+    "c3",
+    "Harper"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Superfractor"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "Superfractor"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26
+   },
+   {
+    "at": [
+     "c1",
+     "Superfractor"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "Superfractor"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c2",
+     "positive"
+    ],
+    "kind": "png",
+    "file": "emoji/1f64f.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c2",
+     "positive"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c2",
+     "free"
+    ],
+    "kind": "png",
+    "file": "emoji/1f381.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c2",
+     "free"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "Harper"
+    ],
+    "kind": "png",
+    "file": "emoji/1f92f.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c3",
+     "Harper"
+    ],
+    "kind": "sfx",
+    "file": "shock.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_bbsuper.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c3"
+  ]
+ },
+ "bbmora": {
+  "top": "first time on stream and he pulled a mora 1/1",
+  "hl": {
+   "1/1": "#58EE28"
+  },
+  "music": [
+   "funkabn_n",
+   0.5
+  ],
+  "capHl": {
+   "mora": "#58EE28",
+   "mora!": "#58EE28",
+   "disgusting!": "#FF2A2A",
+   "called": "#FFD23A",
+   "shot!": "#FFD23A",
+   "fourth": "#58EE28",
+   "mexico!": "#58EE28",
+   "first": "#3CE0FF"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "called"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "Mora"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c3",
+    "Mora"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "No"
+   ],
+   [
+    "hook",
+    "called"
+   ],
+   [
+    "c1",
+    "fourth"
+   ],
+   [
+    "c2",
+    "guy"
+   ],
+   [
+    "c2",
+    "Rookie"
+   ],
+   [
+    "c3",
+    "Mora"
+   ],
+   [
+    "c3",
+    "disgusting"
+   ],
+   [
+    "c4",
+    "first"
+   ],
+   [
+    "c4",
+    "Viva"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "called"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c4"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "Mora"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26
+   },
+   {
+    "at": [
+     "c3",
+     "Mora"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "Mora"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "fourth"
+    ],
+    "kind": "png",
+    "file": "emoji/1f4af.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c1",
+     "fourth"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c3",
+     "disgusting"
+    ],
+    "kind": "png",
+    "file": "emoji/1f92f.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c3",
+     "disgusting"
+    ],
+    "kind": "sfx",
+    "file": "shock.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c4",
+     "Viva"
+    ],
+    "kind": "png",
+    "file": "emoji/1f3c6.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c4",
+     "Viva"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_bbmora.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c4"
+  ]
+ },
+ "bbdebut": {
+  "top": "he said this could be a million dollar card",
+  "hl": {
+   "million": "#58EE28"
+  },
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "capHl": {
+   "million": "#58EE28",
+   "dollar": "#58EE28",
+   "debut": "#FFD23A",
+   "debut!": "#FFD23A",
+   "goosebumps!": "#FF2A2A",
+   "auto": "#3CE0FF",
+   "patch": "#3CE0FF"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "million"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "debut!"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "debut!"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "goosebumps"
+   ],
+   [
+    "hook",
+    "million"
+   ],
+   [
+    "c1",
+    "did"
+   ],
+   [
+    "c1",
+    "debut!"
+   ],
+   [
+    "c2",
+    "middle"
+   ],
+   [
+    "c2",
+    "auto"
+   ],
+   [
+    "c3",
+    "grown"
+   ],
+   [
+    "c3",
+    "Rookie"
+   ],
+   [
+    "c3",
+    "live"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "million"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c2"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "debut!"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26
+   },
+   {
+    "at": [
+     "c1",
+     "debut!"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "debut!"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c2",
+     "middle"
+    ],
+    "kind": "png",
+    "file": "emoji/1f440.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c2",
+     "middle"
+    ],
+    "kind": "sfx",
+    "file": "pop.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "Rookie"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c3",
+     "Rookie"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   }
+  ],
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_bbdebut.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c3"
+  ]
+ },
+ "bbbrady": {
+  "top": "only 10 of these exist and they pulled one",
+  "hl": {
+   "10": "#58EE28"
+  },
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "capHl": {
+   "10": "#58EE28",
+   "first": "#FFD23A",
+   "goat!": "#FFD23A",
+   "sp": "#58EE28",
+   "earth": "#58EE28",
+   "best": "#58EE28",
+   "serious?": "#FF2A2A",
+   "kidding": "#FF2A2A",
+   "joking?": "#FF2A2A"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "GOAT"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c1",
+     "only"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c1",
+    "only"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "GOAT"
+   ],
+   [
+    "c1",
+    "first"
+   ],
+   [
+    "c1",
+    "10"
+   ],
+   [
+    "c1",
+    "most"
+   ],
+   [
+    "c1",
+    "earth"
+   ],
+   [
+    "c2",
+    "best"
+   ],
+   [
+    "c2",
+    "entire"
+   ],
+   [
+    "c3",
+    "serious"
+   ],
+   [
+    "c3",
+    "kidding"
+   ],
+   [
+    "c3",
+    "joking"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "GOAT"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "10"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26
+   },
+   {
+    "at": [
+     "c1",
+     "10"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "10"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "earth"
+    ],
+    "kind": "png",
+    "file": "emoji/1f48e.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c1",
+     "earth"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "kidding"
+    ],
+    "kind": "png",
+    "file": "emoji/1f631.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c3",
+     "kidding"
+    ],
+    "kind": "sfx",
+    "file": "s_fahhh.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c3",
+     "Are"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "Are",
+     1
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "Are",
+     2
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_bbbrady.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c3"
+  ]
+ },
+ "bballen": {
+  "top": "they thought it was herbert and it was josh allen",
+  "hl": {
+   "allen": "#58EE28"
+  },
+  "music": [
+   "sentamento_n",
+   57.5
+  ],
+  "capHl": {
+   "allen!": "#58EE28",
+   "allen": "#58EE28",
+   "joshua": "#58EE28",
+   "herbert": "#3CE0FF",
+   "unbelievable": "#FFD23A",
+   "quarterback": "#FFD23A"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "Allen"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c2",
+     "Allen"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c2",
+    "Allen"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "Allen"
+   ],
+   [
+    "hook",
+    "Joshua"
+   ],
+   [
+    "c1",
+    "auto"
+   ],
+   [
+    "c2",
+    "Quarterback"
+   ],
+   [
+    "c2",
+    "Herbert"
+   ],
+   [
+    "c2",
+    "Allen"
+   ],
+   [
+    "c3",
+    "unbelievable"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Joshua"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "Allen"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26
+   },
+   {
+    "at": [
+     "c2",
+     "Allen"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "Allen"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c2",
+     "Herbert"
+    ],
+    "kind": "png",
+    "file": "emoji/1f914.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c2",
+     "Herbert"
+    ],
+    "kind": "sfx",
+    "file": "pop.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3",
+     "unbelievable"
+    ],
+    "kind": "png",
+    "file": "emoji/1f92f.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c3",
+     "unbelievable"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c1",
+     "Is"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "Quarterback"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_bballen.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c3"
+  ]
+ },
+ "bbwemby": {
+  "top": "first auto of the box was wemby on wemby friday",
+  "hl": {
+   "wemby": "#FFD23A"
+  },
+  "music": [
+   "chess_n",
+   2.0
+  ],
+  "capHl": {
+   "wembanyama": "#FFD23A",
+   "greatest": "#58EE28",
+   "him": "#58EE28",
+   "missile": "#FF2A2A",
+   "sweat": "#FF2A2A",
+   "free": "#58EE28",
+   "wemby": "#FFD23A"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "him"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3",
+     "Victor"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [
+   [
+    "c3",
+    "Victor"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "him"
+   ],
+   [
+    "c1",
+    "missile"
+   ],
+   [
+    "c1",
+    "sweat"
+   ],
+   [
+    "c2",
+    "Victor"
+   ],
+   [
+    "c2",
+    "greatest"
+   ],
+   [
+    "c3",
+    "first"
+   ],
+   [
+    "c4",
+    "3,500"
+   ],
+   [
+    "c5",
+    "free"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "him"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c4"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "sweat"
+    ],
+    "kind": "sfx",
+    "file": "m_heartbeat-loud.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "Victor"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26
+   },
+   {
+    "at": [
+     "c2",
+     "Victor"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "Victor"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c2",
+     "greatest"
+    ],
+    "kind": "png",
+    "file": "emoji/1f410.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c2",
+     "greatest"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "c4",
+     "3,500"
+    ],
+    "kind": "png",
+    "file": "emoji/1f4b0.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c4",
+     "3,500"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_bbwemby.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c5"
+  ]
  }
 }
