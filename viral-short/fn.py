@@ -11,7 +11,12 @@ FD = f'{ROOT}/footage/fn'
 RES = f'{ROOT}/public/res'
 FONT = '/usr/share/fonts/opentype/inter/Inter-Black.otf'
 W = json.load(open(f'{FD}/vod.words.json'))
-SRC = {7820: f'{FD}/clip7820.mp4', 5450: f'{FD}/clip5450.mp4'}
+SRC = {b: f'{FD}/clip{b}.mp4' for b in (7820, 5450, 3590, 3750, 2590, 2980)}
+LEN = {7820: 180, 5450: 160, 3590: 110, 3750: 50, 2590: 50, 2980: 50}
+
+
+def src_for(t):
+    return next(b for b in SRC if b <= t < b + LEN[b] - 0.5)
 BAD = re.compile(r"^(fuck\w*|shit\w*|damn\w*|dammit|bitch\w*|ass|asshole|goddamn)$", re.I)
 FIX = {}
 FACE = (150, 438, 324, 224)  # facecam crop in 1080p (below the channel logo, right of the donation box)
@@ -37,6 +42,22 @@ V = {
      (5572.0, 5576.0, 960, dict(punch=1, flash=1, label=('*#1 VICTORY*', '&H5CE65C&'))),
      (5576.0, 5581.3, 960, {}),
      (5584.1, 5587.3, 960, dict(end=('*31 IN A ROW*', '1f3c6')))]),
+'fnantelope': dict(top="Tim explained why he froze in the last fight 😭", base=0, music=('chess_n', 8.0),
+     fix={"it's": '', 'baby': ''}, segs=[
+     (3777.4, 3778.6, 960, dict(g=3666.0, punch=1)),
+     (3779.8, 3782.3, 960, dict(g=3667.6)),
+     (3782.3, 3785.8, 960, dict(g=3670.4, punch=1, label=('*PACK OF LIONS*', '&H3C3CFF&'))),
+     (3647.2, 3651.3, 960, dict(g=3650.6, label=('*MOMENTS EARLIER*', '&H4AE1FF&'))),
+     (3655.4, 3660.4, 960, dict(g=3655.4, nocap=1, label=('*THE FREEZE*', '&HFFFFFF&'))),
+     (3790.9, 3793.0, 960, dict(g=3673.0, end=('*NO WAY OUT*', '1f480'), bw=1))]),
+ 'fndad': dict(top="Tim thinks he's on the biggest dad win streak in Fortnite 😭", base=0, music=('brevis_n', 36.0), segs=[
+     (2624.0, 2625.6, 960, dict(g=2980.1, punch=1, label=('*28 FOR 28*', '&H4AE1FF&'))),
+     (2625.6, 2627.5, 960, dict(g=5572.2, flash=1)),
+     (2627.8, 2629.1, 960, dict(g=7953.0, flash=1, label=('*WORLD RECORD?*', '&H5CE65C&'))),
+     (2629.7, 2631.0, 960, {}),
+     (2590.2, 2592.6, 960, dict(punch=1)),
+     (2615.5, 2622.5, 960, {}),
+     (7989.0, 7990.8, 960, dict(g=7952.6, end=('*IT HIT 34*', '1f3c6')))]),
 }
 
 
@@ -56,8 +77,9 @@ def segment(i, s, base, wd):
     z = "1+0.0005*on" + ("+0.12*max(0,1-on/14)" if o.get('punch') else '')
     endv = ''
     if o.get('end'):
-        endv = f",eq=saturation='1':brightness=0,fade=out:st={max(0, t1 - t0 - 0.45):.2f}:d=0.45:color=black@0.6"
-    fc = (f"[0:v]fps=60,split=2[a][b];"
+        endv = (",hue=s=0" if o.get('bw') else '') + f",fade=out:st={max(0, t1 - t0 - 0.45):.2f}:d=0.45:color=black@0.6"
+    g = o.get('g', t0); gb = src_for(g); fb = src_for(t0)
+    fc = (f"[0:v]fps=60[a];[1:v]fps=60[b];"
           f"[a]crop={fw}:{fh}:{fx}:{fy},scale=1080:744:flags=lanczos,unsharp=7:7:1.1:5:5:0,{GRADE}[face];"
           f"[b]crop=992:1080:{gx}:0,scale=1620:1764:flags=lanczos,zoompan=z='{z}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x1176:fps=60,{GRADE}"
           + (",fade=in:st=0:d=0.18:color=white" if o.get('flash') else '') + "[game];"
@@ -66,7 +88,8 @@ def segment(i, s, base, wd):
     af = ','.join(["highpass=f=60"] + [f"volume=0:enable='between(t,{a:.2f},{b:.2f})'" for a, b in ms]) + ",aresample=48000"
     out = f'{wd}/s{i:02d}.mkv'
     if os.environ.get('REUSE') and os.path.exists(out): return out, n / 60
-    sh('ffmpeg', '-v', 'error', '-y', '-ss', f'{t0 - base:.3f}', '-t', f'{t1 - t0 + 0.1:.3f}', '-i', SRC[base], '-filter_complex', fc,
+    sh('ffmpeg', '-v', 'error', '-y', '-ss', f'{t0 - fb:.3f}', '-t', f'{t1 - t0 + 0.1:.3f}', '-i', SRC[fb],
+       '-ss', f'{g - gb:.3f}', '-t', f'{t1 - t0 + 0.1:.3f}', '-i', SRC[gb], '-filter_complex', fc,
        '-map', '[vout]', '-map', '0:a', '-af', af, '-frames:v', str(n), '-c:v', 'libx264', '-crf', '15', '-preset', 'fast',
        '-c:a', 'pcm_s16le', '-ac', '2', '-t', f'{n / 60:.3f}', out)
     return out, n / 60
