@@ -7,8 +7,8 @@ SRC = '../footage/bybres'
 C = lambda y, z=1.8: (960, z, round(y * 0.84375))
 V = {'vert': True}
 EDITS = {
- 'bbtwopapas': ('omg_we_cant_be_hotter', (0, 69), {'101': '1/1', 'papa': 'Papa', 'papa.': 'Papa', 'papas': 'Papas'}, [
-     ('hook', 0.00, 2.45, [(0.00, C(560, 1.6)), (1.15, C(360, 2.0))]),
+ 'bbtwopapas': ('omg_we_cant_be_hotter', (0, 69), {'101': '1/1', 'papa': 'Papa', 'papa.': 'Papa', 'papas': 'Papas', 'say': '', 'say,': '', 'drink': '', 'drink,': '', 'drink.': '', 'it': '', 'it.': ''}, [
+     ('hook', 0.00, 2.45, [(0.00, C(560, 1.6)), (1.15, C(640, 1.9))]),
      ('c1', 5.70, 11.45, [(5.70, C(420))]),
      ('c2', 12.85, 16.00, [(12.85, C(760)), (14.20, C(700, 2.0))]),
      ('c3', 33.00, 35.90, [(33.00, C(800))], 'm'),
