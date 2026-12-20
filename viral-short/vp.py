@@ -6,7 +6,7 @@
 Speed + pitch up (1.05x) and light denoise happen in the master step (.work/render_byb27.sh).
 
 EDITS = {id: (source, (xa, xb), fix_map, [(scene, a, b, [(t, (cx, cz, cy)), ...], 'm'?), ...], opts)}
-opts: {'vert': True} for 9:16 sources (scaled to 608x1080 and padded into the 1920x1080 canvas), 'blur': [(y0, y1, t0, t1)] source px.
+opts: {'res': '2560:1440'} renders the excerpt bigger (sharper zooms; crops stay in 1920x1080 coords), 'mute': [(t0, t1)] source s (profanity), {'vert': True} for 9:16 sources (scaled to 608x1080 and padded into the 1920x1080 canvas), 'blur': [(y0, y1, t0, t1)] source px.
 """
 import json, os, re, subprocess
 
@@ -37,11 +37,13 @@ def build(EDITS, CFG, SRC):
                 pre += ''.join(f"split[bx{i}][by{i}];[by{i}]crop=iw:{y1 - y0}:0:{y0},boxblur=22:2[bz{i}];[bx{i}][bz{i}]overlay=0:{y0}:enable='between(t,{max(0, t0 - xa):.2f},{t1 - xa:.2f})',"
                                for i, (y0, y1, t0, t1) in enumerate(opts['blur']))
             if opts.get('vert'): pre += 'scale=608:1080:flags=lanczos,pad=1920:1080:656:0:black,'
+            if opts.get('res'): pre += f"scale={opts['res']}:flags=lanczos,"
+            af = ','.join(f"volume=0:enable='between(t,{a - xa:.2f},{b - xa:.2f})'" for a, b in opts.get('mute', [])) or 'anull'
             vf = pre + G67
             if mir:
                 en = '+'.join(f'between(t,{a:.3f},{b:.3f})' for a, b in mir)
                 vf += f",split[m0][m1];[m1]hflip[mf];[m0][mf]overlay=0:0:enable='{en}'"
-            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(xa), '-to', str(xb), '-i', f'{SRC}/{src}.mp4', '-filter_complex', f'[0:v]{vf}[vo]', '-map', '[vo]', '-map', '0:a',
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(xa), '-to', str(xb), '-i', f'{SRC}/{src}.mp4', '-filter_complex', f'[0:v]{vf}[vo]', '-map', '[vo]', '-map', '0:a', '-af', af,
                             '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-map_metadata', '-1', out], check=True)
         Wd = json.load(open(f'{SRC}/{src}.words.json'))
         scenes = []

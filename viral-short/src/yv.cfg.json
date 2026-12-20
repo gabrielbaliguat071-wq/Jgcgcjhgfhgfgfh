@@ -14645,5 +14645,1004 @@
   "ctaAt": [
    "c5"
   ]
+ },
+ "mrhaunter": {
+  "top": "they ripped packs in a movie theater and hit a $2,337 card",
+  "hl": {
+   "$2,337": "#58EE28"
+  },
+  "music": [
+   "phonk_n",
+   22.4
+  ],
+  "capHl": {
+   "got": "#58EE28",
+   "you!": "#58EE28",
+   "spinning!": "#FFD23A",
+   "go!": "#58EE28",
+   "like": "#FFD23A"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "got"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "got"
+   ],
+   [
+    "c1",
+    "spinning"
+   ],
+   [
+    "c1",
+    "got"
+   ],
+   [
+    "c3",
+    "got"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 0
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_cinematic-suspense-riser.mp3",
+    "v": 0.3,
+    "off": 150
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_heartbeat-loud.mp3",
+    "v": 0.35,
+    "off": 150
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 0
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 0
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 0
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "png",
+    "file": "emoji/1f4b0.png",
+    "x": 820,
+    "y": 640,
+    "size": 220,
+    "off": 40
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.25,
+    "off": 40
+   },
+   {
+    "at": [
+     "c3",
+     "got"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c3",
+     "got"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   }
+  ],
+  "capY": 1540,
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_mrhaunter.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c3"
+  ]
+ },
+ "mrpika": {
+  "top": "a whole theater screamed over this $1,267 card",
+  "hl": {
+   "$1,267": "#58EE28"
+  },
+  "music": [
+   "montagem_n",
+   24.0
+  ],
+  "capHl": {
+   "god!": "#58EE28",
+   "come": "#FFD23A",
+   "on!": "#FFD23A",
+   "that?": "#FF2A2A"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "god"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "god"
+   ],
+   [
+    "c1",
+    "come"
+   ],
+   [
+    "c3",
+    "god"
+   ],
+   [
+    "c3",
+    "see"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c0"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 0
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_paper-tear.mp3",
+    "v": 0.5,
+    "off": 4
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_cinematic-suspense-riser.mp3",
+    "v": 0.3,
+    "off": 120
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_heartbeat-loud.mp3",
+    "v": 0.35,
+    "off": 120
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 36
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 36
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 36
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "png",
+    "file": "emoji/1f631.png",
+    "x": 820,
+    "y": 640,
+    "size": 220,
+    "off": 50
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "shock.mp3",
+    "v": 0.3,
+    "off": 50
+   },
+   {
+    "at": [
+     "c3",
+     "Did"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   }
+  ],
+  "capY": 1540,
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_mrpika.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c3"
+  ]
+ },
+ "mralaka": {
+  "top": "he grabbed his head when this $1,698 card came out",
+  "hl": {
+   "$1,698": "#58EE28"
+  },
+  "music": [
+   "funkabn_n",
+   0.5
+  ],
+  "capHl": {
+   "alakazam!": "#FFD23A",
+   "man!": "#58EE28",
+   "go!": "#58EE28",
+   "come": "#FFD23A",
+   "on!": "#FFD23A"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "go"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "go"
+   ],
+   [
+    "c1",
+    "come"
+   ],
+   [
+    "c2",
+    "go"
+   ],
+   [
+    "c3",
+    "Alakazam"
+   ],
+   [
+    "c3",
+    "man"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 0
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_paper-tear.mp3",
+    "v": 0.5,
+    "off": 36
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_cinematic-suspense-riser.mp3",
+    "v": 0.3,
+    "off": 170
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_heartbeat-loud.mp3",
+    "v": 0.35,
+    "off": 170
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 46
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 46
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 46
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "png",
+    "file": "emoji/1f92f.png",
+    "x": 820,
+    "y": 640,
+    "size": 220,
+    "off": 100
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "shock.mp3",
+    "v": 0.3,
+    "off": 100
+   },
+   {
+    "at": [
+     "c3",
+     "Alakazam"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c3",
+     "Alakazam"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   }
+  ],
+  "capY": 1540,
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_mralaka.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c3"
+  ]
+ },
+ "mrgengar": {
+  "top": "he asked what happens if they hit another one and they did",
+  "hl": {
+   "did": "#58EE28"
+  },
+  "music": [
+   "brevis_n",
+   36.0
+  ],
+  "capHl": {
+   "another": "#FFD23A",
+   "burn": "#FF2A2A",
+   "burn!": "#FF2A2A",
+   "city!": "#58EE28",
+   "go!": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "Burn"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Burn"
+   ],
+   [
+    "c1",
+    "another"
+   ],
+   [
+    "c1",
+    "Burn"
+   ],
+   [
+    "c1",
+    "city"
+   ],
+   [
+    "c2",
+    "Burn"
+   ],
+   [
+    "c2",
+    "city"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 0
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_cinematic-suspense-riser.mp3",
+    "v": 0.3,
+    "off": 200
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_heartbeat-loud.mp3",
+    "v": 0.35,
+    "off": 200
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 36
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 36
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 36
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 820,
+    "y": 640,
+    "size": 220,
+    "off": 60
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.25,
+    "off": 60
+   },
+   {
+    "at": [
+     "c1",
+     "Burn"
+    ],
+    "kind": "png",
+    "file": "emoji/1f525.png",
+    "x": 540,
+    "y": 1290,
+    "size": 280
+   },
+   {
+    "at": [
+     "c1",
+     "Burn"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "If"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   }
+  ],
+  "capY": 1540,
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_mrgengar.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c2"
+  ]
+ },
+ "mrmew": {
+  "top": "they yelled spin it and it pulled exactly what he wanted",
+  "hl": {
+   "wanted": "#58EE28"
+  },
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "capHl": {
+   "spin": "#FFD23A",
+   "spin!": "#FFD23A",
+   "mind!": "#FF2A2A",
+   "exactly": "#58EE28",
+   "wanted!": "#58EE28",
+   "love": "#58EE28",
+   "game!": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "Exactly"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Exactly"
+   ],
+   [
+    "c1",
+    "Spin"
+   ],
+   [
+    "c1",
+    "mind"
+   ],
+   [
+    "c2",
+    "Exactly"
+   ],
+   [
+    "c2",
+    "love"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c1"
+   ]
+  ],
+  "streaks": [
+   [
+    "c2"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 0
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_paper-tear.mp3",
+    "v": 0.5,
+    "off": 102
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_cinematic-suspense-riser.mp3",
+    "v": 0.3,
+    "off": 230
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_heartbeat-loud.mp3",
+    "v": 0.35,
+    "off": 230
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 39
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 39
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 39
+   },
+   {
+    "at": [
+     "c2",
+     "love"
+    ],
+    "kind": "png",
+    "file": "emoji/1f3c6.png",
+    "x": 820,
+    "y": 640,
+    "size": 220,
+    "off": 0
+   },
+   {
+    "at": [
+     "c2",
+     "love"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 0
+   }
+  ],
+  "capY": 1540,
+  "cta": "",
+  "musicVol": 0.4,
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_mrmew.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c2"
+  ]
  }
 }
