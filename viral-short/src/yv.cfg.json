@@ -15873,5 +15873,608 @@
   "ctaAt": [
    "c6"
   ]
+ },
+ "bbmindboggle": {
+  "top": "he said if they hit a double people would call it juice",
+  "hl": {
+   "double": "#58EE28",
+   "juice": "#FF9A3C"
+  },
+  "music": [
+   "funkabn_n",
+   0.5
+  ],
+  "musicVol": 0.28,
+  "capHl": {
+   "mind-boggling.": "#FF9A3C",
+   "mind-boggling": "#FF9A3C",
+   "black": "#3CE0FF",
+   "auto": "#58EE28",
+   "kon": "#FFD23A",
+   "kon!": "#FFD23A",
+   "double": "#58EE28",
+   "double?": "#58EE28",
+   "juice": "#FF9A3C",
+   "slab": "#58EE28",
+   "10!": "#3CE0FF"
+  },
+  "tints": [
+   [
+    [
+     "hook"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c6"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "mind-boggling"
+   ],
+   [
+    "c1",
+    "god"
+   ],
+   [
+    "c3",
+    "Kon!"
+   ],
+   [
+    "c4",
+    "juice"
+   ],
+   [
+    "c5",
+    "process"
+   ],
+   [
+    "c6",
+    "Double"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "mind-boggling"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c4"
+   ]
+  ],
+  "streaks": [
+   [
+    "c3"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 0
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 0
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 0
+   },
+   {
+    "at": [
+     "c6"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 40
+   },
+   {
+    "at": [
+     "c6"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 40
+   },
+   {
+    "at": [
+     "c6"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 40
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_cinematic-suspense-riser.mp3",
+    "v": 0.22
+   },
+   {
+    "at": [
+     "c4",
+     "juice"
+    ],
+    "kind": "png",
+    "file": "emoji/1f914.png",
+    "x": 820,
+    "y": 640,
+    "size": 220
+   },
+   {
+    "at": [
+     "c4",
+     "juice"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c6",
+     "Double"
+    ],
+    "kind": "png",
+    "file": "emoji/1f92f.png",
+    "x": 820,
+    "y": 640,
+    "size": 220
+   },
+   {
+    "at": [
+     "c6",
+     "Double"
+    ],
+    "kind": "sfx",
+    "file": "shock.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c1",
+     "That"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c2",
+     "Yo"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c4",
+     "Can"
+    ],
+    "kind": "sfx",
+    "file": "s_awk.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_bbmindboggle.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c6"
+  ]
+ },
+ "bbredauto": {
+  "top": "the last spot in the break just hit a 5 figure red auto",
+  "hl": {
+   "last": "#FF2A2A",
+   "red": "#FF2A2A"
+  },
+  "music": [
+   "phonk_n",
+   22.4
+  ],
+  "musicVol": 0.26,
+  "capHl": {
+   "red": "#FF2A2A",
+   "auto": "#58EE28",
+   "spot": "#FFD23A",
+   "last": "#FF2A2A",
+   "kidding": "#FF9A3C",
+   "one": "#3CE0FF",
+   "telling": "#FF9A3C",
+   "tried": "#FF9A3C"
+  },
+  "tints": [
+   [
+    [
+     "hook"
+    ],
+    "G"
+   ],
+   [
+    [
+     "c3"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "c1",
+    "red"
+   ],
+   [
+    "c2",
+    "auto"
+   ],
+   [
+    "c4",
+    "kidding"
+   ],
+   [
+    "c4",
+    "last"
+   ],
+   [
+    "c5",
+    "doing"
+   ]
+  ],
+  "blowouts": [
+   [
+    "c3"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c1"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 0
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 0
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 0
+   },
+   {
+    "at": [
+     "c2"
+    ],
+    "kind": "sfx",
+    "file": "m_heartbeat-loud.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c4",
+     "last"
+    ],
+    "kind": "png",
+    "file": "emoji/1f631.png",
+    "x": 820,
+    "y": 640,
+    "size": 220
+   },
+   {
+    "at": [
+     "c4",
+     "last"
+    ],
+    "kind": "sfx",
+    "file": "shock.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c5",
+     "doing"
+    ],
+    "kind": "png",
+    "file": "emoji/1f62d.png",
+    "x": 820,
+    "y": 640,
+    "size": 220
+   },
+   {
+    "at": [
+     "c5",
+     "doing"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_bbredauto.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c5"
+  ]
+ },
+ "bbrigged": {
+  "top": "he knew people would call this giveaway rigged",
+  "hl": {
+   "rigged": "#FF2A2A"
+  },
+  "music": [
+   "empire_n",
+   18.8
+  ],
+  "musicVol": 0.27,
+  "capHl": {
+   "rigged": "#FF2A2A",
+   "rigged.": "#FF2A2A",
+   "goat": "#FFD23A",
+   "chosen": "#FFD23A",
+   "prince": "#FFD23A",
+   "one": "#3CE0FF",
+   "pick": "#3CE0FF",
+   "duval": "#3CE0FF",
+   "duval.": "#3CE0FF",
+   "325": "#58EE28",
+   "free": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "hook"
+    ],
+    "R"
+   ],
+   [
+    [
+     "c3"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "rigged"
+   ],
+   [
+    "c2",
+    "goat"
+   ],
+   [
+    "c3",
+    "chosen"
+   ],
+   [
+    "c4",
+    "pick"
+   ],
+   [
+    "c5",
+    "rigged"
+   ],
+   [
+    "c6",
+    "325"
+   ],
+   [
+    "c7",
+    "Duval"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "rigged"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "c3"
+   ]
+  ],
+  "streaks": [
+   [
+    "c5"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "m_mg-boom.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "ov",
+    "file": "greenflash2.mp4",
+    "dur": 26,
+    "off": 20
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3,
+    "off": 20
+   },
+   {
+    "at": [
+     "c3"
+    ],
+    "kind": "sfx",
+    "file": "s_ding.mp3",
+    "v": 0.25,
+    "off": 20
+   },
+   {
+    "at": [
+     "c1"
+    ],
+    "kind": "sfx",
+    "file": "m_cinematic-suspense-riser.mp3",
+    "v": 0.22
+   },
+   {
+    "at": [
+     "c2",
+     "goat"
+    ],
+    "kind": "png",
+    "file": "emoji/1f410.png",
+    "x": 820,
+    "y": 640,
+    "size": 220
+   },
+   {
+    "at": [
+     "c2",
+     "goat"
+    ],
+    "kind": "sfx",
+    "file": "s_whoosh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c6",
+     "325"
+    ],
+    "kind": "png",
+    "file": "emoji/1f4b8.png",
+    "x": 820,
+    "y": 640,
+    "size": 220
+   },
+   {
+    "at": [
+     "c6",
+     "325"
+    ],
+    "kind": "sfx",
+    "file": "m_cha-ching.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "c7",
+     "Duval"
+    ],
+    "kind": "png",
+    "file": "emoji/1f3c6.png",
+    "x": 820,
+    "y": 640,
+    "size": 220
+   },
+   {
+    "at": [
+     "c7",
+     "Duval"
+    ],
+    "kind": "sfx",
+    "file": "pop.mp3",
+    "v": 0.3
+   }
+  ],
+  "cta": "",
+  "track": "none",
+  "calls": [],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "s_camflash.mp3",
+  "src": "g67_bbrigged.mp4",
+  "blurBg": true,
+  "ctaAt": [
+   "c7"
+  ]
  }
 }
