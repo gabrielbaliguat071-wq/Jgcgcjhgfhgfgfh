@@ -30,6 +30,7 @@ import {SpitShort, SpitStills, SPIT_MS} from './inside/SpitShort';
 import {Max2Test} from './inside/Max2Test';
 import {RoadsterShort, RoadsterStills, ROADSTER_MS} from './inside/RoadsterShort';
 import {TaleTest, TALE_MS} from './inside/TaleTest';
+import {TaleCinderella, CIND_MS} from './inside/TaleCinderella';
 import {GLASS_MEMORY_MS, GlassMemory} from './glass/memory';
 import {GOAT31_MS, JorhoGoat31, GOAT30_MS, JorhoGoat30, GOAT28_MS, JorhoGoat28, GOAT26_MS, JorhoGoat26, RED25_MS, JorhoRedeem25, GOAT24_MS, JorhoGoat24, GOAT22_MS, JorhoGoat22, GOAT21A_MS, JorhoGoat21A, GOAT21B_MS, JorhoGoat21B, GOAT19_MS, JorhoGoat19, JorhoGoatInk, JorhoGoatJourney, JorhoGoatPixel, JorhoGoatCollage, JorhoGoatNeon, JorhoGoatPremium, JorhoGoat14, JorhoGoatArcade, JorhoGoatChalk, JorhoGoatChat, JorhoGoatComic, JorhoGoatWhiteboard, JorhoGoat12, JorhoTT11, TT11_MS, GOLF10_MS, JorhoGolf10, JorhoPlaybook10, PB10_MS, JorhoLefty9, JorhoLefty8, LEFTY8_MS, CELLY7_MS, GIFT7_MS, JorhoCelly7, JorhoGift7, JorhoNeck7, NECK7_MS, JOSH3D_MS, JorhoGoat3D, JorhoJosh3D, JorhoRedeem3D, REDEEM3D_MS, GOAT_MS, JorhoGoat, JorhoPen, JorhoPen3D, PEN_MS, JorhoLefty, JorhoPlaybook, LEFTY_J_MS, PLAYBOOK_J_MS, COEN_MS, GOLF_MS, JorhoCoen, JorhoGolf, JorhoPeyton, JorhoRedeem, PEYTON_MS, REDEEM_MS} from './jorho/clips';
 
@@ -98,6 +99,7 @@ export const RemotionRoot = () => (
   <Composition id="RoadsterShort" component={RoadsterShort} fps={30} width={1080} height={1920} durationInFrames={Math.ceil((ROADSTER_MS / 1000) * 30)} />
   <Composition id="RoadsterStills" component={RoadsterStills} fps={30} width={1080} height={1920} durationInFrames={18} />
   <Composition id="TaleTest" component={TaleTest} fps={30} width={1080} height={1920} durationInFrames={Math.round((TALE_MS / 1000) * 30)} />
+  <Composition id="TaleCinderella" component={TaleCinderella} fps={30} width={1080} height={1920} durationInFrames={Math.round((CIND_MS / 1000) * 30)} />
   <Composition id="WingTest" component={WingTest} fps={30} width={1080} height={1920} durationInFrames={10} />
   <Composition id="CountShort" component={CountShort} fps={30} width={1080} height={1920} durationInFrames={Math.round((COUNT_MS / 1000) * 30)} />
   <Composition id="Ep2Dance" component={Ep2Dance} fps={30} width={1080} height={1920} durationInFrames={Math.round((EP2_MS / 1000) * 30)} />

@@ -140,7 +140,7 @@ const Doves = ({o}: {o: number}) => {
   const {geo, mat} = useMemo(() => {
     const g = new THREE.BufferGeometry();
     g.setAttribute('position', new THREE.Float32BufferAttribute([0, 0, 0.5, -1.2, 0.2, -0.1, -0.15, 0, -0.3, 0, 0, 0.5, 1.2, 0.2, -0.1, 0.15, 0, -0.3], 3)); g.computeVertexNormals();
-    return {geo: g, mat: new THREE.MeshBasicMaterial({color: [1.6, 1.6, 1.7], side: THREE.DoubleSide, toneMapped: false})};
+    return {geo: g, mat: new THREE.MeshBasicMaterial({color: new THREE.Color(1.6, 1.6, 1.7), side: THREE.DoubleSide, toneMapped: false})};
   }, []);
   return <>{Array.from({length: 8}, (_, i) => {
     const a = random(`d${i}`) * 6.28 + o / (1600 + 400 * random(`ds${i}`)), r = 1.4 + random(`dr${i}`) * 2.4, fl = Math.sin(o / 70 + i * 2.1);
