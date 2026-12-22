@@ -11,7 +11,9 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = f'{ROOT}/../footage/nico/gameshow.mp4'
 W = json.load(open(f'{ROOT}/../footage/nico/gameshow.words.json'))
 _S = json.load(open(f'{ROOT}/../footage/nico/gameshow.small.json'))  # small.en re-transcription of the picked windows
-W = [w for w in W if not any(a <= w['start'] < b for a, b in _S['wins'])] + _S['words']
+_S2 = json.load(open(f'{ROOT}/../footage/nico/gameshow.small2.json'))
+_wins = _S['wins'] + _S2['wins']
+W = [w for w in W if not any(a <= w['start'] < b for a, b in _wins)] + _S['words'] + _S2['words']
 W.sort(key=lambda w: w['start'])
 NAMES = {'rony': 'roni', 'ronin': 'roni', 'ronnie': 'roni', 'babe': 'baby'}
 RES = f'{ROOT}/public/res'
@@ -33,6 +35,17 @@ V = {
      (543.8, 566.5, dict(reframe=[(551.5, (0, 0, 1920, 1080)), (553.75, DEF), (555.9, (0, 0, 1920, 1080)), (558.0, DEF)], fx=[(552.0, 'm_record-scratch.mp3', -16), (564.4, 'm_meme-tada.mp3', -13)]))]),
  'gsbabyoil': dict(top='"why did you have baby oil so close to you?" 💔🥀', fix={'maybe': 'baby', 'door': 'door', "you're": "you're"}, segs=[
      (815.8, 847.6, dict(fx=[(820.3, 'm_vine-boom.mp3', -16), (831.0, 'm_vine-boom.mp3', -15), (839.0, 'm_vine-boom.mp3', -15)]))]),
+ 'gslag': dict(top='"I lagged a little bit but I saw Nico\'s first" 💀🥀', segs=[
+     (336.0, 383.1, dict(reframe=[(340.0, DEF)], crop=(0, 0, 1920, 1080), fx=[(349.0, 'm_vine-boom.mp3', -15), (376.0, 'm_vine-boom.mp3', -14)]))]),
+ 'gstyping': dict(top='"Greg, what are you typing there?" 😭🥀', segs=[
+     (438.3, 466.8, dict(crop=(0, 0, 1920, 1080), reframe=[(440.9, DEF), (461.4, (0, 0, 1920, 1080)), (462.9, DEF)], fx=[(448.2, 'm_keyboard-typing.mp3', -20), (458.5, 'm_vine-boom.mp3', -15)]))]),
+ 'gsmath': dict(top='"answers all over the board" 💀🥀', segs=[
+     (467.0, 494.8, dict(crop=(0, 0, 1920, 1080), reframe=[(469.5, DEF), (490.2, (0, 0, 1920, 1080)), (491.9, DEF)], fx=[(484.0, 'm_vine-boom.mp3', -15), (492.5, 'm_spongebob-boowomp.mp3', -13)]))]),
+ 'gsspoon': dict(top='"hey, that\'s a ladle" 😭🥀', segs=[
+     (743.6, 772.6, dict(reframe=[(744.5, (0, 0, 1920, 1080)), (746.7, DEF)], fx=[(762.0, 'm_vine-boom.mp3', -14)]))]),
+ 'gsrolex': dict(top='"I\'m frugal" 💀🥀', segs=[
+     (139.6, 156.1, dict(fx=[(152.0, 'm_vine-boom.mp3', -15)])),
+     (216.7, 229.8, dict(fx=[(229.3, 'm_spongebob-boowomp.mp3', -14)]))]),
  'gstaser': dict(top='"something that could be used as a weapon" 💀', segs=[
      (856.6, 859.15, dict(punch=1, sfx=('m_metal-pipe-clang.mp3', -16))),
      (696.0, 703.0, dict(label='final round')),
