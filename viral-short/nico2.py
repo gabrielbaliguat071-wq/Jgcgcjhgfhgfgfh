@@ -26,25 +26,13 @@ EM = {'💔': '1f494', '🥀': '1f940', '💀': '1f480', '😭': '1f62d', '👀'
 # seg: (t0, t1, opts) opts: crop=(x,y,w,h), punch, boom (vine boom), sfx=(file, dB), label (yellow text on top of the video)
 V = {
  'gsmouces': dict(top='"it\'s m-o-u-c-e-s" 💀🥀', fix={'mooses': 'mouces', 'mouse?': 'mouse?'}, segs=[
-     (281.4, 287.95, dict(punch=1, spell=1)),
-     (258.3, 259.45, dict(crop=(0, 0, 960, 720))),
-     (263.6, 268.6, {}),
-     (288.2, 291.3, dict(boom=1)),
-     (298.5, 302.5, dict(sfx=('m_spongebob-boowomp.mp3', -12)))]),
- 'gsalphabet': dict(top='how many letters are in "the alphabet"? 🥀', segs=[
-     (564.4, 566.3, dict(punch=1)),
-     (504.3, 506.05, dict(crop=(0, 0, 960, 720))),
-     (508.0, 512.0, dict(boom=1)),
-     (523.6, 525.4, {}),
-     (544.0, 546.85, dict(boom=1)),
-     (551.9, 554.3, dict(crop=(0, 0, 1200, 900))),
-     (555.3, 558.0, {}),
-     (563.0, 566.3, dict(punch=1, sfx=('m_meme-tada.mp3', -12)))]),
+     (257.0, 302.7, dict(crop2=(259.7, DEF), crop=(0, 0, 960, 720), spell=1, skip=[(278.0, 280.9)],
+                         fx=[(285.5, 'm_vine-boom.mp3', -15), (290.6, 'm_meme-tada.mp3', -14), (302.0, 'm_spongebob-boowomp.mp3', -13)]))]),
+ 'gsalphabet': dict(top='how many letters are in "the alphabet"? 🥀', fix={'thanks': '26'}, segs=[
+     (507.9, 534.05, dict(reframe=[(527.5, (0, 0, 1920, 1080)), (529.8, DEF)], fx=[(508.0, 'm_vine-boom.mp3', -16)])),
+     (543.8, 566.5, dict(reframe=[(551.5, (0, 0, 1920, 1080)), (553.75, DEF), (555.9, (0, 0, 1920, 1080)), (558.0, DEF)], fx=[(552.0, 'm_record-scratch.mp3', -16), (564.4, 'm_meme-tada.mp3', -13)]))]),
  'gsbabyoil': dict(top='"why did you have baby oil so close to you?" 💔🥀', fix={'maybe': 'baby', 'door': 'door', "you're": "you're"}, segs=[
-     (826.2, 829.95, dict(punch=1)),
-     (817.4, 825.85, dict(label='scavenger hunt item #4')),
-     (830.9, 834.35, dict(boom=1)),
-     (838.0, 839.6, dict(punch=1, sfx=('m_vine-boom.mp3', -12)))]),
+     (815.8, 847.6, dict(fx=[(820.3, 'm_vine-boom.mp3', -16), (831.0, 'm_vine-boom.mp3', -15), (839.0, 'm_vine-boom.mp3', -15)]))]),
  'gstaser': dict(top='"something that could be used as a weapon" 💀', segs=[
      (856.6, 859.15, dict(punch=1, sfx=('m_metal-pipe-clang.mp3', -16))),
      (696.0, 703.0, dict(label='final round')),
@@ -81,6 +69,11 @@ def segment(i, s, wd):
           f"[a]crop={w}:{h}:{x}:{y},scale=-2:1920,crop=1080:1920,boxblur=40:3,eq=brightness=-0.04:saturation=0.9[bg];"
           f"[b]crop={w}:{h}:{x}:{y},scale={VW * 3 // 2}:{VH * 3 // 2}:flags=lanczos,zoompan=z='{z}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={VW}x{VH}:fps=30,{GRADE}[fg];"
           f"[bg][fg]overlay=0:{VY},format=yuv420p[vout]")
+    if (w, h) == (1920, 1080):  # full slide: fit the whole 16:9 frame inside the band, blurred band behind it
+        fc = (f"[0:v]fps=30,split=3[a][b][c];"
+              f"[a]crop=1200:900:380:60,scale=-2:1920,crop=1080:1920,boxblur=40:3,eq=brightness=-0.04:saturation=0.9[bg];"
+              f"[c]crop=1440:1080:240:0,scale={VW}:{VH},boxblur=30:2[bb];[bg][bb]overlay=0:{VY}[bg2];"
+              f"[b]crop=1920:940:0:0,scale=1080:528:flags=lanczos,{GRADE}[fg];[bg2][fg]overlay=0:{VY + (VH - 528) // 2},format=yuv420p[vout]")
     ms = [(max(a, t0) - t0, min(b, t1) - t0) for a, b in mutes(t0, t1) if b > t0 and a < t1]
     af = ','.join(["highpass=f=70"] + [f"volume=0:enable='between(t,{a:.2f},{b:.2f})'" for a, b in ms]) + ",aresample=48000"
     out = f'{wd}/s{i:02d}.mkv'
@@ -140,6 +133,7 @@ def captions(cfg, starts, wd):
         for w in W:
             a, b = w['start'], w['end']
             if not (t0 - 0.05 <= a < t1 - 0.05): continue
+            if any(x <= a < y for x, y in o.get('skip', [])): continue
             t = w['text'].strip()
             if BAD.match(t.strip('.,!?').lower()): continue
             t = fx.get(t.lower().strip('.,'), NAMES.get(t.lower().strip('.,!?'), t))
@@ -167,8 +161,39 @@ def captions(cfg, starts, wd):
     return out
 
 
+def tighten(segs, gap=0.9, pre=0.2, post=0.35):
+    """Cut only dead air: split a take where nobody talks for > gap s, keep every spoken word whole."""
+    out = []
+    for t0, t1, o in segs:
+        ws = [w for w in W if t0 <= w['start'] < t1]
+        if not ws: out.append((t0, t1, o)); continue
+        groups = [[ws[0]]]
+        for w in ws[1:]:
+            if w['start'] - groups[-1][-1]['end'] > gap: groups.append([w])
+            else: groups[-1].append(w)
+        for k, g in enumerate(groups):
+            a = t0 if k == 0 and not o.get('trimlead') else max(t0, g[0]['start'] - pre)
+            b = t1 if k == len(groups) - 1 else min(t1, g[-1]['end'] + post)
+            oo = {kk: v for kk, v in o.items() if kk not in ('fx', 'label', 'punch')}
+            if k == 0: oo.update({kk: o[kk] for kk in ('label', 'punch') if kk in o})
+            oo['fx'] = [f for f in o.get('fx', []) if a <= f[0] < b]
+            out.append((a, b, oo))
+    return out
+
+
 def build(vid):
-    cfg = V[vid]; wd = f'{ROOT}/out/nicowork2/{vid}'; os.makedirs(wd, exist_ok=True)
+    cfg = dict(V[vid]); wd = f'{ROOT}/out/nicowork2/{vid}'; os.makedirs(wd, exist_ok=True)
+    segs = []  # crop2=(t, crop): same continuous take, just reframed at t (e.g. slide -> speaker); no time is cut
+    for t0, t1, o in cfg['segs']:
+        rf = list(o.get('reframe', [])) + ([o['crop2']] if o.get('crop2') else [])
+        base = {k: v for k, v in o.items() if k not in ('crop2', 'reframe')}
+        cuts = [t0] + [t for t, _ in rf] + [t1]; crops = [o.get('crop', DEF)] + [c for _, c in rf]
+        for k in range(len(cuts) - 1):
+            oo = dict(base, crop=crops[k])
+            if k: oo['trimlead'] = 1; oo.pop('label', None); oo.pop('punch', None)
+            oo['fx'] = [f for f in base.get('fx', []) if cuts[k] <= f[0] < cuts[k + 1]]
+            segs.append((cuts[k], cuts[k + 1], oo))
+    cfg['segs'] = tighten(segs)
     files, starts, t = [], [], 0.0
     for i, s in enumerate(cfg['segs']):
         f, d = segment(i, s, wd); files.append(f); starts.append(t); t += d
@@ -186,6 +211,7 @@ def build(vid):
     for (t0, t1, o), st in zip(cfg['segs'], starts):
         if st > 0 and o.get('label'): sfx.append(('m_fast-whoosh.mp3', max(0, st - 0.1), -20))
         if o.get('boom'): sfx.append(('m_vine-boom.mp3', st + 0.03, -15))
+        for ft, f, g in o.get('fx', []): sfx.append((f, st + ft - t0, g))
         if o.get('sfx'): f, g = o['sfx']; sfx.append((f, st + max(0, t1 - t0 - 1.2) if f in ('m_spongebob-boowomp.mp3', 'm_meme-tada.mp3', 'm_vine-boom.mp3') else st, g))
     a_in = sum((['-i', f'{RES}/{f}'] for f, _, _ in sfx), [])
     fa = ["[0:a]acompressor=threshold=0.08:ratio=3:attack=8:release=180:makeup=2[sp]"]; mix = ['[sp]']
