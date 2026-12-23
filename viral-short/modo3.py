@@ -78,7 +78,7 @@ def paste(dst, im, cx, cy, s=1.0, a=1.0):
     p = p[y0 - y:y1 - y, x0 - x:x1 - x]; al = p[..., 3:] * a
     dst[y0:y1, x0:x1] = dst[y0:y1, x0:x1] * (1 - al) + p[..., 2::-1] * al
 Wt, Rd, Gr, Yl = 'white', '#FF3131', '#3BFF6B', '#FFE14A'
-H1 = [text([('They said they’d ', Wt), ('burn', Rd)], 72), text([('the city', Rd), (' if they ', Wt), ('hit again', Gr)], 72, emoji='1f62d')]
+H1 = [text([('They said this ', Wt), ('8 seconds', Rd)], 80), text([('before ', Wt), ('it happened', Gr), ('…', Wt)], 80, emoji='1f633')]
 H2 = [text([('They actually ', Wt), ('hit it', Gr)], 80, emoji='1f480'), text([('$1,286', Gr), (' on ', Wt), ('Modo Rips', Rd)], 80)]
 CP = [(text([(t, Yl if '!' in t else Wt)], 98, 10), a, b) for t, a, b in CAPT]
 
