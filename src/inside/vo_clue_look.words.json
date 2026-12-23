@@ -1,0 +1,170 @@
+[
+{
+"text": "One",
+"startMs": 0,
+"endMs": 140,
+"p": 0.92
+},
+{
+"text": "of",
+"startMs": 140,
+"endMs": 260,
+"p": 1.0
+},
+{
+"text": "these",
+"startMs": 260,
+"endMs": 420,
+"p": 0.99
+},
+{
+"text": "blades",
+"startMs": 420,
+"endMs": 780,
+"p": 0.97
+},
+{
+"text": "killed",
+"startMs": 780,
+"endMs": 1120,
+"p": 1.0
+},
+{
+"text": "a",
+"startMs": 1120,
+"endMs": 1320,
+"p": 1.0
+},
+{
+"text": "man,",
+"startMs": 1320,
+"endMs": 1620,
+"p": 1.0
+},
+{
+"text": "nobody",
+"startMs": 2000,
+"endMs": 2240,
+"p": 0.98
+},
+{
+"text": "confessed,",
+"startMs": 2240,
+"endMs": 2820,
+"p": 1.0
+},
+{
+"text": "but",
+"startMs": 3220,
+"endMs": 3340,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 3340,
+"endMs": 3460,
+"p": 1.0
+},
+{
+"text": "clue",
+"startMs": 3460,
+"endMs": 3780,
+"p": 1.0
+},
+{
+"text": "is",
+"startMs": 3780,
+"endMs": 4320,
+"p": 0.99
+},
+{
+"text": "already",
+"startMs": 4320,
+"endMs": 4600,
+"p": 1.0
+},
+{
+"text": "on",
+"startMs": 4600,
+"endMs": 4840,
+"p": 1.0
+},
+{
+"text": "your",
+"startMs": 4840,
+"endMs": 5000,
+"p": 1.0
+},
+{
+"text": "screen.",
+"startMs": 5000,
+"endMs": 5400,
+"p": 1.0
+},
+{
+"text": "This",
+"startMs": 5840,
+"endMs": 6020,
+"p": 1.0
+},
+{
+"text": "is",
+"startMs": 6020,
+"endMs": 6160,
+"p": 1.0
+},
+{
+"text": "a",
+"startMs": 6160,
+"endMs": 6300,
+"p": 1.0
+},
+{
+"text": "real",
+"startMs": 6300,
+"endMs": 6500,
+"p": 1.0
+},
+{
+"text": "case,",
+"startMs": 6500,
+"endMs": 6900,
+"p": 1.0
+},
+{
+"text": "and",
+"startMs": 7140,
+"endMs": 7300,
+"p": 1.0
+},
+{
+"text": "this",
+"startMs": 7300,
+"endMs": 7560,
+"p": 1.0
+},
+{
+"text": "is",
+"startMs": 7560,
+"endMs": 8020,
+"p": 0.99
+},
+{
+"text": "the",
+"startMs": 8020,
+"endMs": 8160,
+"p": 1.0
+},
+{
+"text": "actual",
+"startMs": 8160,
+"endMs": 8580,
+"p": 1.0
+},
+{
+"text": "page.",
+"startMs": 8580,
+"endMs": 8940,
+"p": 1.0
+}
+]
