@@ -13,9 +13,9 @@ W = json.load(open(f'{ROOT}/../footage/nico/gameshow.words.json'))
 _S = json.load(open(f'{ROOT}/../footage/nico/gameshow.small.json'))  # small.en re-transcription of the picked windows
 _S2 = json.load(open(f'{ROOT}/../footage/nico/gameshow.small2.json'))
 _wins = _S['wins'] + _S2['wins']
-W = [w for w in W if not any(a <= w['start'] < b for a, b in _wins)] + _S['words'] + _S2['words']
+W = [w for w in W if not any(a <= w['start'] < b for a, b in _wins)] + _S['words'] + [w for w in _S2['words'] if not any(a <= w['start'] < b for a, b in _S['wins'])]
 W.sort(key=lambda w: w['start'])
-NAMES = {'rony': 'roni', 'ronin': 'roni', 'ronnie': 'roni', 'babe': 'baby'}
+NAMES = {'rony': 'roni', 'ronin': 'roni', 'ronnie': 'roni', 'babe': 'baby', 'niko': 'nico', "niko's": "nico's"}
 RES = f'{ROOT}/public/res'
 FB = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
 BAD = re.compile(r"^(\*+|f\W*k\w*|fuck\w*|shit\w*|damn\w*|dammit|bitch\w*|ass|asshole|goddamn|dick\w*|hell|\w*\*\*+\w*)$", re.I)
@@ -35,6 +35,8 @@ V = {
      (543.8, 566.5, dict(reframe=[(551.5, (0, 0, 1920, 1080)), (553.75, DEF), (555.9, (0, 0, 1920, 1080)), (558.0, DEF)], fx=[(552.0, 'm_record-scratch.mp3', -16), (564.4, 'm_meme-tada.mp3', -13)]))]),
  'gsbabyoil': dict(top='"why did you have baby oil so close to you?" 💔🥀', fix={'maybe': 'baby', 'door': 'door', "you're": "you're"}, segs=[
      (815.8, 847.6, dict(fx=[(820.3, 'm_vine-boom.mp3', -16), (831.0, 'm_vine-boom.mp3', -15), (839.0, 'm_vine-boom.mp3', -15)]))]),
+ 'gsbabyoil2': dict(top='Charles\' face when the item was baby oil 💀🥀', fix={'maybe': 'baby', 'babe': 'baby', 'niko,': 'nico,'}, segs=[
+     (822.5, 866.4, dict(reframe=[(851.7, (0, 0, 1920, 1080)), (854.6, DEF)], fx=[(826.5, 'm_vine-boom.mp3', -15), (831.0, 'm_vine-boom.mp3', -15), (857.2, 'm_vine-boom.mp3', -14), (864.0, 'm_spongebob-boowomp.mp3', -14)]))]),
  'gslag': dict(top='"I lagged a little bit but I saw Nico\'s first" 💀🥀', segs=[
      (336.0, 383.1, dict(reframe=[(340.0, DEF)], crop=(0, 0, 1920, 1080), fx=[(349.0, 'm_vine-boom.mp3', -15), (376.0, 'm_vine-boom.mp3', -14)]))]),
  'gstyping': dict(top='"Greg, what are you typing there?" 😭🥀', segs=[
