@@ -1,0 +1,434 @@
+[
+{
+"text": "Did",
+"startMs": 0,
+"endMs": 120,
+"p": 0.5
+},
+{
+"text": "you",
+"startMs": 120,
+"endMs": 240,
+"p": 0.99
+},
+{
+"text": "see",
+"startMs": 240,
+"endMs": 440,
+"p": 1.0
+},
+{
+"text": "it,",
+"startMs": 440,
+"endMs": 580,
+"p": 0.99
+},
+{
+"text": "look",
+"startMs": 640,
+"endMs": 740,
+"p": 0.87
+},
+{
+"text": "here,",
+"startMs": 740,
+"endMs": 980,
+"p": 0.98
+},
+{
+"text": "flies.",
+"startMs": 1320,
+"endMs": 1400,
+"p": 0.96
+},
+{
+"text": "They",
+"startMs": 1820,
+"endMs": 1860,
+"p": 0.99
+},
+{
+"text": "can",
+"startMs": 1860,
+"endMs": 2020,
+"p": 1.0
+},
+{
+"text": "smell",
+"startMs": 2020,
+"endMs": 2320,
+"p": 1.0
+},
+{
+"text": "blood",
+"startMs": 2320,
+"endMs": 2600,
+"p": 1.0
+},
+{
+"text": "that",
+"startMs": 2600,
+"endMs": 2780,
+"p": 0.98
+},
+{
+"text": "you",
+"startMs": 2780,
+"endMs": 2940,
+"p": 1.0
+},
+{
+"text": "can't",
+"startMs": 2940,
+"endMs": 3220,
+"p": 1.0
+},
+{
+"text": "see.",
+"startMs": 3220,
+"endMs": 3500,
+"p": 1.0
+},
+{
+"text": "The",
+"startMs": 3920,
+"endMs": 4040,
+"p": 0.99
+},
+{
+"text": "investigator",
+"startMs": 4040,
+"endMs": 4460,
+"p": 0.93
+},
+{
+"text": "asks,",
+"startMs": 4460,
+"endMs": 5040,
+"p": 0.99
+},
+{
+"text": "whose",
+"startMs": 5220,
+"endMs": 5320,
+"p": 0.37
+},
+{
+"text": "is",
+"startMs": 5320,
+"endMs": 5500,
+"p": 0.99
+},
+{
+"text": "this?",
+"startMs": 5500,
+"endMs": 5780,
+"p": 1.0
+},
+{
+"text": "It's",
+"startMs": 6140,
+"endMs": 6280,
+"p": 0.99
+},
+{
+"text": "the",
+"startMs": 6280,
+"endMs": 6380,
+"p": 1.0
+},
+{
+"text": "man",
+"startMs": 6380,
+"endMs": 6580,
+"p": 1.0
+},
+{
+"text": "who",
+"startMs": 6580,
+"endMs": 6760,
+"p": 1.0
+},
+{
+"text": "wanted",
+"startMs": 6760,
+"endMs": 6980,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 6980,
+"endMs": 7160,
+"p": 1.0
+},
+{
+"text": "loan,",
+"startMs": 7160,
+"endMs": 7460,
+"p": 0.95
+},
+{
+"text": "even",
+"startMs": 7660,
+"endMs": 7900,
+"p": 1.0
+},
+{
+"text": "now",
+"startMs": 7900,
+"endMs": 8180,
+"p": 1.0
+},
+{
+"text": "he",
+"startMs": 8180,
+"endMs": 8360,
+"p": 0.94
+},
+{
+"text": "denies",
+"startMs": 8360,
+"endMs": 8640,
+"p": 1.0
+},
+{
+"text": "it.",
+"startMs": 8640,
+"endMs": 9020,
+"p": 1.0
+},
+{
+"text": "So",
+"startMs": 9300,
+"endMs": 9380,
+"p": 1.0
+},
+{
+"text": "he's",
+"startMs": 9380,
+"endMs": 9580,
+"p": 0.97
+},
+{
+"text": "told,",
+"startMs": 9580,
+"endMs": 9820,
+"p": 1.0
+},
+{
+"text": "look",
+"startMs": 9820,
+"endMs": 10060,
+"p": 0.94
+},
+{
+"text": "at",
+"startMs": 10060,
+"endMs": 10180,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 10180,
+"endMs": 10300,
+"p": 1.0
+},
+{
+"text": "others,",
+"startMs": 10300,
+"endMs": 10560,
+"p": 0.99
+},
+{
+"text": "no",
+"startMs": 10920,
+"endMs": 11060,
+"p": 0.98
+},
+{
+"text": "flies,",
+"startMs": 11060,
+"endMs": 11460,
+"p": 0.99
+},
+{
+"text": "only",
+"startMs": 11580,
+"endMs": 11840,
+"p": 1.0
+},
+{
+"text": "yours.",
+"startMs": 11840,
+"endMs": 12200,
+"p": 1.0
+},
+{
+"text": "He",
+"startMs": 12660,
+"endMs": 12760,
+"p": 1.0
+},
+{
+"text": "falls",
+"startMs": 12760,
+"endMs": 12940,
+"p": 0.99
+},
+{
+"text": "to",
+"startMs": 12940,
+"endMs": 13160,
+"p": 1.0
+},
+{
+"text": "his",
+"startMs": 13160,
+"endMs": 13280,
+"p": 1.0
+},
+{
+"text": "knees",
+"startMs": 13280,
+"endMs": 13580,
+"p": 1.0
+},
+{
+"text": "and",
+"startMs": 13580,
+"endMs": 13860,
+"p": 0.99
+},
+{
+"text": "confesses.",
+"startMs": 13860,
+"endMs": 14520,
+"p": 1.0
+},
+{
+"text": "This",
+"startMs": 14920,
+"endMs": 15080,
+"p": 1.0
+},
+{
+"text": "is",
+"startMs": 15080,
+"endMs": 15220,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 15220,
+"endMs": 15400,
+"p": 0.99
+},
+{
+"text": "real",
+"startMs": 15400,
+"endMs": 15640,
+"p": 1.0
+},
+{
+"text": "page",
+"startMs": 15640,
+"endMs": 16100,
+"p": 1.0
+},
+{
+"text": "from",
+"startMs": 16100,
+"endMs": 16360,
+"p": 0.99
+},
+{
+"text": "a",
+"startMs": 16360,
+"endMs": 16480,
+"p": 1.0
+},
+{
+"text": "book",
+"startMs": 16480,
+"endMs": 16680,
+"p": 1.0
+},
+{
+"text": "written",
+"startMs": 16680,
+"endMs": 16960,
+"p": 0.99
+},
+{
+"text": "in",
+"startMs": 16960,
+"endMs": 17100,
+"p": 1.0
+},
+{
+"text": "1247.",
+"startMs": 17100,
+"endMs": 17880,
+"p": 0.99
+},
+{
+"text": "Now",
+"startMs": 18500,
+"endMs": 18680,
+"p": 1.0
+},
+{
+"text": "watch",
+"startMs": 18680,
+"endMs": 18980,
+"p": 0.92
+},
+{
+"text": "the",
+"startMs": 18980,
+"endMs": 19220,
+"p": 0.99
+},
+{
+"text": "start",
+"startMs": 19220,
+"endMs": 19460,
+"p": 0.99
+},
+{
+"text": "again.",
+"startMs": 19460,
+"endMs": 19760,
+"p": 0.99
+},
+{
+"text": "The",
+"startMs": 20240,
+"endMs": 20340,
+"p": 1.0
+},
+{
+"text": "flies",
+"startMs": 20340,
+"endMs": 20640,
+"p": 0.99
+},
+{
+"text": "were",
+"startMs": 20640,
+"endMs": 20960,
+"p": 0.99
+},
+{
+"text": "already",
+"startMs": 20960,
+"endMs": 21260,
+"p": 1.0
+},
+{
+"text": "there.",
+"startMs": 21260,
+"endMs": 21600,
+"p": 1.0
+}
+]

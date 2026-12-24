@@ -1,0 +1,536 @@
+[
+{
+"text": "Did",
+"startMs": 0,
+"endMs": 140,
+"p": 0.46
+},
+{
+"text": "you",
+"startMs": 140,
+"endMs": 280,
+"p": 1.0
+},
+{
+"text": "see",
+"startMs": 280,
+"endMs": 460,
+"p": 1.0
+},
+{
+"text": "it?",
+"startMs": 460,
+"endMs": 620,
+"p": 1.0
+},
+{
+"text": "Look",
+"startMs": 720,
+"endMs": 840,
+"p": 0.97
+},
+{
+"text": "at",
+"startMs": 840,
+"endMs": 960,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 960,
+"endMs": 1060,
+"p": 1.0
+},
+{
+"text": "waterfall.",
+"startMs": 1060,
+"endMs": 1520,
+"p": 0.99
+},
+{
+"text": "It's",
+"startMs": 2000,
+"endMs": 2220,
+"p": 0.99
+},
+{
+"text": "blurry",
+"startMs": 2220,
+"endMs": 2560,
+"p": 1.0
+},
+{
+"text": "because",
+"startMs": 2560,
+"endMs": 2960,
+"p": 0.93
+},
+{
+"text": "the",
+"startMs": 2960,
+"endMs": 3140,
+"p": 1.0
+},
+{
+"text": "water",
+"startMs": 3140,
+"endMs": 3380,
+"p": 1.0
+},
+{
+"text": "was",
+"startMs": 3380,
+"endMs": 3600,
+"p": 1.0
+},
+{
+"text": "moving.",
+"startMs": 3600,
+"endMs": 3980,
+"p": 1.0
+},
+{
+"text": "Now",
+"startMs": 4460,
+"endMs": 4580,
+"p": 0.99
+},
+{
+"text": "look",
+"startMs": 4580,
+"endMs": 4760,
+"p": 0.85
+},
+{
+"text": "at",
+"startMs": 4760,
+"endMs": 4900,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 4900,
+"endMs": 5040,
+"p": 1.0
+},
+{
+"text": "fairies.",
+"startMs": 5040,
+"endMs": 5500,
+"p": 0.81
+},
+{
+"text": "They're",
+"startMs": 5900,
+"endMs": 6140,
+"p": 0.98
+},
+{
+"text": "supposed",
+"startMs": 6140,
+"endMs": 6420,
+"p": 1.0
+},
+{
+"text": "to",
+"startMs": 6420,
+"endMs": 6680,
+"p": 1.0
+},
+{
+"text": "be",
+"startMs": 6680,
+"endMs": 6820,
+"p": 1.0
+},
+{
+"text": "dancing,",
+"startMs": 6820,
+"endMs": 7240,
+"p": 1.0
+},
+{
+"text": "but",
+"startMs": 7620,
+"endMs": 7820,
+"p": 1.0
+},
+{
+"text": "they",
+"startMs": 7820,
+"endMs": 7940,
+"p": 1.0
+},
+{
+"text": "are",
+"startMs": 7940,
+"endMs": 8100,
+"p": 1.0
+},
+{
+"text": "perfectly",
+"startMs": 8100,
+"endMs": 8560,
+"p": 1.0
+},
+{
+"text": "sharp.",
+"startMs": 8560,
+"endMs": 9000,
+"p": 1.0
+},
+{
+"text": "They",
+"startMs": 9400,
+"endMs": 9480,
+"p": 1.0
+},
+{
+"text": "never",
+"startMs": 9480,
+"endMs": 9720,
+"p": 1.0
+},
+{
+"text": "moved",
+"startMs": 9720,
+"endMs": 10060,
+"p": 1.0
+},
+{
+"text": "at",
+"startMs": 10060,
+"endMs": 10220,
+"p": 1.0
+},
+{
+"text": "all.",
+"startMs": 10220,
+"endMs": 10580,
+"p": 1.0
+},
+{
+"text": "Someone",
+"startMs": 11060,
+"endMs": 11300,
+"p": 0.99
+},
+{
+"text": "even",
+"startMs": 11300,
+"endMs": 11560,
+"p": 1.0
+},
+{
+"text": "warned",
+"startMs": 11560,
+"endMs": 11960,
+"p": 1.0
+},
+{
+"text": "Conan",
+"startMs": 11960,
+"endMs": 12360,
+"p": 0.97
+},
+{
+"text": "Doyle",
+"startMs": 12360,
+"endMs": 12700,
+"p": 0.99
+},
+{
+"text": "about",
+"startMs": 12700,
+"endMs": 13080,
+"p": 1.0
+},
+{
+"text": "that",
+"startMs": 13080,
+"endMs": 13320,
+"p": 1.0
+},
+{
+"text": "waterfall.",
+"startMs": 13320,
+"endMs": 13860,
+"p": 1.0
+},
+{
+"text": "He",
+"startMs": 14380,
+"endMs": 14520,
+"p": 1.0
+},
+{
+"text": "printed",
+"startMs": 14520,
+"endMs": 14740,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 14740,
+"endMs": 14940,
+"p": 1.0
+},
+{
+"text": "warning",
+"startMs": 14940,
+"endMs": 15220,
+"p": 1.0
+},
+{
+"text": "in",
+"startMs": 15220,
+"endMs": 15400,
+"p": 1.0
+},
+{
+"text": "his",
+"startMs": 15400,
+"endMs": 15520,
+"p": 1.0
+},
+{
+"text": "own",
+"startMs": 15520,
+"endMs": 15700,
+"p": 1.0
+},
+{
+"text": "book",
+"startMs": 15700,
+"endMs": 16020,
+"p": 1.0
+},
+{
+"text": "and",
+"startMs": 16020,
+"endMs": 16340,
+"p": 0.5
+},
+{
+"text": "he",
+"startMs": 16340,
+"endMs": 16460,
+"p": 1.0
+},
+{
+"text": "still",
+"startMs": 16460,
+"endMs": 16700,
+"p": 0.99
+},
+{
+"text": "believed.",
+"startMs": 16700,
+"endMs": 17200,
+"p": 1.0
+},
+{
+"text": "The",
+"startMs": 17720,
+"endMs": 17860,
+"p": 0.99
+},
+{
+"text": "truth",
+"startMs": 17860,
+"endMs": 18080,
+"p": 0.99
+},
+{
+"text": "came",
+"startMs": 18080,
+"endMs": 18340,
+"p": 1.0
+},
+{
+"text": "out",
+"startMs": 18340,
+"endMs": 18580,
+"p": 1.0
+},
+{
+"text": "in",
+"startMs": 18580,
+"endMs": 18740,
+"p": 0.99
+},
+{
+"text": "1983.",
+"startMs": 18740,
+"endMs": 19360,
+"p": 0.99
+},
+{
+"text": "The",
+"startMs": 20020,
+"endMs": 20140,
+"p": 1.0
+},
+{
+"text": "fairies",
+"startMs": 20140,
+"endMs": 20500,
+"p": 0.97
+},
+{
+"text": "were",
+"startMs": 20500,
+"endMs": 20660,
+"p": 0.96
+},
+{
+"text": "paper,",
+"startMs": 20660,
+"endMs": 21080,
+"p": 1.0
+},
+{
+"text": "drawn,",
+"startMs": 21380,
+"endMs": 21780,
+"p": 1.0
+},
+{
+"text": "cut",
+"startMs": 21960,
+"endMs": 22140,
+"p": 1.0
+},
+{
+"text": "out",
+"startMs": 22140,
+"endMs": 22400,
+"p": 0.97
+},
+{
+"text": "and",
+"startMs": 22400,
+"endMs": 22600,
+"p": 0.51
+},
+{
+"text": "held",
+"startMs": 22600,
+"endMs": 22800,
+"p": 1.0
+},
+{
+"text": "up",
+"startMs": 22800,
+"endMs": 23000,
+"p": 1.0
+},
+{
+"text": "with",
+"startMs": 23000,
+"endMs": 23160,
+"p": 1.0
+},
+{
+"text": "hat",
+"startMs": 23160,
+"endMs": 23380,
+"p": 0.98
+},
+{
+"text": "pins.",
+"startMs": 23380,
+"endMs": 23760,
+"p": 0.96
+},
+{
+"text": "The",
+"startMs": 24360,
+"endMs": 24440,
+"p": 1.0
+},
+{
+"text": "poses",
+"startMs": 24440,
+"endMs": 24720,
+"p": 0.99
+},
+{
+"text": "came",
+"startMs": 24720,
+"endMs": 25080,
+"p": 1.0
+},
+{
+"text": "from",
+"startMs": 25080,
+"endMs": 25300,
+"p": 1.0
+},
+{
+"text": "this",
+"startMs": 25300,
+"endMs": 25540,
+"p": 1.0
+},
+{
+"text": "children's",
+"startMs": 25540,
+"endMs": 26060,
+"p": 0.99
+},
+{
+"text": "book.",
+"startMs": 26060,
+"endMs": 26300,
+"p": 1.0
+},
+{
+"text": "Now",
+"startMs": 26820,
+"endMs": 26880,
+"p": 0.98
+},
+{
+"text": "look",
+"startMs": 26880,
+"endMs": 27100,
+"p": 0.9
+},
+{
+"text": "again.",
+"startMs": 27100,
+"endMs": 27460,
+"p": 0.98
+},
+{
+"text": "Do",
+"startMs": 27860,
+"endMs": 27960,
+"p": 1.0
+},
+{
+"text": "you",
+"startMs": 27960,
+"endMs": 28040,
+"p": 1.0
+},
+{
+"text": "still",
+"startMs": 28040,
+"endMs": 28260,
+"p": 1.0
+},
+{
+"text": "see",
+"startMs": 28260,
+"endMs": 28540,
+"p": 1.0
+},
+{
+"text": "fairies?",
+"startMs": 28540,
+"endMs": 29140,
+"p": 0.99
+}
+]

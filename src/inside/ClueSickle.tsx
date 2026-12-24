@@ -23,7 +23,7 @@ const bladeGeo = () => {
   const g = new THREE.ExtrudeGeometry(sh, {depth: 0.003, bevelEnabled: true, bevelThickness: 0.002, bevelSize: 0.004, bevelSegments: 2, curveSegments: 8});
   g.rotateX(-Math.PI / 2); return g;
 };
-const useSickle = (env: THREE.Texture) => useMemo(() => ({
+export const useSickle = (env: THREE.Texture) => useMemo(() => ({
   blade: bladeGeo(), handle: (() => { const g = new THREE.CylinderGeometry(0.014, 0.018, 0.3, 14, 6); const p = g.attributes.position as THREE.BufferAttribute;
     for (let i = 0; i < p.count; i++) p.setX(i, p.getX(i) + 0.006 * Math.sin(p.getY(i) * 14)); g.rotateX(Math.PI / 2); g.translate(0.03, 0.008, 0.15); g.computeVertexNormals(); return g; })(),
   steel: [0, 1, 2].map((i) => new THREE.MeshStandardMaterial({color: ['#7c8286', '#6a625a', '#747a7c'][i], metalness: 0.75, roughness: 0.42, roughnessMap: noiseTex('steel', 512, 14, [5, 5]),
@@ -78,9 +78,9 @@ const Fly = ({f, o, p, yaw, s, flying, seed}: {f: ReturnType<typeof useFly>; o: 
   </group>;
 };
 const FLIES = Array.from({length: 11}, (_, i) => ({u: [0.3, 0.44, 0.56, 0.16, 0.67, 0.38, 0.5, 0.24, 0.6, 0.78, 0.1][i], land: i < 4 ? -1 : 700 + i * 520 - 2000 * (i % 2), yaw: random(`fy${i}`) * 6.28, side: (random(`fs${i}`) - 0.5) * 0.022}));
-export const Flies = ({o, env, s}: {o: number; env: THREE.Texture; s: number}) => {
+export const Flies = ({o, env, s, n = 11}: {o: number; env: THREE.Texture; s: number; n?: number}) => {
   const f = useFly(env);
-  return <>{FLIES.map((q, i) => {
+  return <>{FLIES.slice(0, n).map((q, i) => {
     const b = onBlade(q.u + 0.012 * Math.sin(o / 900 + i * 2)), t = toWorld([b[0] + q.side, b[1], b[2] + q.side * 0.5]), k = smoother(clamp01((o - q.land + 900) / 900)), a = o / 190 + i * 1.9, R = (1 - k) * (0.16 + 0.06 * (i % 3));
     const fly = k < 1;
     return <Fly key={i} f={f} o={o} seed={i} s={s} flying={fly ? 1 : 0} yaw={fly ? -a : q.yaw + 0.25 * Math.sin(o / 700 + i) + (Math.floor(o / 640 + i * 0.37) % 3) * 0.35}
