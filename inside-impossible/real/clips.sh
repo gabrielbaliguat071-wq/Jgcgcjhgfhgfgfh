@@ -1,0 +1,3 @@
+# clips.sh <workdir> name:step ... : frames -> smooth 30 fps clips in public/inside/clue2/real_<name>.mp4
+cd $1; shift; O=/home/user/Jgcgcjhgfhgfgfh/public/inside/clue2
+for a in "$@"; do n=${a%:*}; s=${a#*:}; ffmpeg -v error -y -framerate 15/$s -pattern_type glob -i "f/${n}_*.png" -vf "tpad=stop_mode=clone:stop=2,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none,scale=1080:1920:flags=lanczos,unsharp=5:5:0.5,noise=alls=4:allf=t,tpad=stop_mode=clone:stop=8" -c:v libx264 -crf 15 -preset fast -g 15 -pix_fmt yuv420p $O/real_$n.mp4; echo $n $(ffprobe -v error -show_entries stream=nb_frames -of csv=p=0 $O/real_$n.mp4); done

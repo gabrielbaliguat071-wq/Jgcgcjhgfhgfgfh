@@ -46,7 +46,7 @@ const Shot = ({id, o}: {id: K; o: number}) => {
   const d = o - S[id], l = prog(o, S[id], T1(id)), t = smoother(l), full = 1080 / PW;
   switch (id) {
     case 'hook': case 'who': case 'beck': case 'cam': case 'dark': case 'book': case 'turn': case 'truth': case 'pins': return null; // filmed clips, see CLIPS
-    case 'saw': return <Photo cx={lerp(0.5, 0.45, t)} cy={0.52} s={lerp(0.62, 0.8, t)} top={330} h={1100} />;
+    case 'saw': return <Photo cx={lerp(0.5, 0.45, t)} cy={0.52} s={lerp(0.81, 0.94, t)} top={330} h={1100} />;
     case 'told': return <Photo cx={lerp(0.56, 0.6, t)} cy={0.6} s={lerp(1.35, 1.6, l)} top={330} h={1100} />;
     case 'miss': return <Photo cx={0.335} cy={0.5} s={lerp(0.845, 0.92, l)} />;
     case 'belief': return <Scan src="cover.jpg" w={1777} h={2705} x={910} y={lerp(1180, 1050, t)} s={lerp(0.62, 0.72, t)} sy={860} rot={lerp(2.5, 0.6, t)} />;
@@ -66,12 +66,12 @@ const Shot = ({id, o}: {id: K; o: number}) => {
   }
 };
 /** clip name, seconds into the clip */
-const CLIPS: Partial<Record<K, [string, number]>> = {hook: ['lens', 0], turn: ['lens', 2], who: ['book', 0], beck: ['beck', 0], cam: ['cam', 0], dark: ['dark', 0], book: ['book2', 0], truth: ['truth', 0], pins: ['pins', 0]};
+const CLIPS: Partial<Record<K, [string, number]>> = {hook: ['lens', 0.9], turn: ['lens', 2.1], who: ['book', 0], beck: ['beck', 0], cam: ['cam', 0], dark: ['dark', 0], book: ['book2', 0], truth: ['truth', 0], pins: ['pins', 0]};
 const Tag = ({children, top = 215}: {children: ReactNode; top?: number}) => <div style={{...big, top, fontSize: 38, opacity: 0.95}}><span style={{background: 'rgba(0,0,0,.72)', padding: '10px 24px', borderRadius: 14}}>{children}</span></div>;
 const Overlays = ({o, id}: {o: number; id: K}) => { const n = 5 - Math.floor((o - S.count) / 1000), ph = ((o - S.count) % 1000) / 1000, d = o - S[id];
   return <>
-    {id === 'hook' && <div style={{...big, top: 165, fontSize: 70, lineHeight: 1.12}}>The creator of Sherlock Holmes<br />believed <span style={{color: '#FFD84A'}}>THIS was real</span></div>}
-    {id === 'who' && <Tag>His real book, 1922</Tag>}
+    {id === 'hook' && <div style={{...big, top: 165, fontSize: 60, lineHeight: 1.18}}>The creator of Sherlock Holmes<br />believed <span style={{color: '#FFD84A'}}>THIS was real</span></div>}
+    {id === 'who' && <Tag>His real book cover, 1922 (scene recreated)</Tag>}
     {(id === 'saw' || id === 'told') && <Tag>REAL PHOTO · 1917</Tag>}
     {id === 'miss' && <div style={{...big, top: 170, fontSize: 70, lineHeight: 1.1}}>He missed <span style={{color: '#ff4138'}}>one clue</span></div>}
     {(id === 'beck' || id === 'cam') && <Tag>Cottingley, England · 1917 (recreation)</Tag>}
