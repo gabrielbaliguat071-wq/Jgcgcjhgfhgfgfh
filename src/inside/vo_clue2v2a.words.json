@@ -1,0 +1,800 @@
+[
+{
+"text": "Did",
+"startMs": 0,
+"endMs": 120,
+"p": 0.58
+},
+{
+"text": "you",
+"startMs": 120,
+"endMs": 240,
+"p": 0.99
+},
+{
+"text": "know",
+"startMs": 240,
+"endMs": 420,
+"p": 0.99
+},
+{
+"text": "Arthur",
+"startMs": 420,
+"endMs": 740,
+"p": 0.94
+},
+{
+"text": "Conan",
+"startMs": 740,
+"endMs": 1060,
+"p": 0.99
+},
+{
+"text": "Doyle?",
+"startMs": 1060,
+"endMs": 1400,
+"p": 1.0
+},
+{
+"text": "Yes,",
+"startMs": 1880,
+"endMs": 2060,
+"p": 0.99
+},
+{
+"text": "the",
+"startMs": 2240,
+"endMs": 2320,
+"p": 0.99
+},
+{
+"text": "one",
+"startMs": 2320,
+"endMs": 2440,
+"p": 1.0
+},
+{
+"text": "who",
+"startMs": 2440,
+"endMs": 2580,
+"p": 1.0
+},
+{
+"text": "created",
+"startMs": 2580,
+"endMs": 2920,
+"p": 1.0
+},
+{
+"text": "Sherlock",
+"startMs": 2920,
+"endMs": 3380,
+"p": 0.97
+},
+{
+"text": "Holmes,",
+"startMs": 3380,
+"endMs": 3740,
+"p": 0.99
+},
+{
+"text": "the",
+"startMs": 3960,
+"endMs": 4060,
+"p": 0.98
+},
+{
+"text": "greatest",
+"startMs": 4060,
+"endMs": 4360,
+"p": 0.97
+},
+{
+"text": "detective",
+"startMs": 4360,
+"endMs": 4800,
+"p": 1.0
+},
+{
+"text": "ever.",
+"startMs": 4800,
+"endMs": 5180,
+"p": 0.99
+},
+{
+"text": "In",
+"startMs": 5680,
+"endMs": 5780,
+"p": 0.99
+},
+{
+"text": "1920,",
+"startMs": 5780,
+"endMs": 6400,
+"p": 0.53
+},
+{
+"text": "he",
+"startMs": 6880,
+"endMs": 6960,
+"p": 0.99
+},
+{
+"text": "saw",
+"startMs": 6960,
+"endMs": 7160,
+"p": 1.0
+},
+{
+"text": "this",
+"startMs": 7160,
+"endMs": 7380,
+"p": 1.0
+},
+{
+"text": "photo",
+"startMs": 7380,
+"endMs": 7740,
+"p": 1.0
+},
+{
+"text": "and",
+"startMs": 7740,
+"endMs": 8100,
+"p": 0.99
+},
+{
+"text": "told",
+"startMs": 8100,
+"endMs": 8280,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 8280,
+"endMs": 8420,
+"p": 1.0
+},
+{
+"text": "world",
+"startMs": 8420,
+"endMs": 8640,
+"p": 1.0
+},
+{
+"text": "that",
+"startMs": 8640,
+"endMs": 8840,
+"p": 1.0
+},
+{
+"text": "fairies",
+"startMs": 8840,
+"endMs": 9240,
+"p": 0.94
+},
+{
+"text": "are",
+"startMs": 9240,
+"endMs": 9400,
+"p": 1.0
+},
+{
+"text": "real,",
+"startMs": 9400,
+"endMs": 9740,
+"p": 1.0
+},
+{
+"text": "but",
+"startMs": 10120,
+"endMs": 10260,
+"p": 1.0
+},
+{
+"text": "he",
+"startMs": 10260,
+"endMs": 10380,
+"p": 1.0
+},
+{
+"text": "missed",
+"startMs": 10380,
+"endMs": 10560,
+"p": 1.0
+},
+{
+"text": "one",
+"startMs": 10560,
+"endMs": 10840,
+"p": 1.0
+},
+{
+"text": "clue,",
+"startMs": 10840,
+"endMs": 11200,
+"p": 1.0
+},
+{
+"text": "and",
+"startMs": 11540,
+"endMs": 11640,
+"p": 0.99
+},
+{
+"text": "it's",
+"startMs": 11640,
+"endMs": 11780,
+"p": 1.0
+},
+{
+"text": "on",
+"startMs": 11780,
+"endMs": 11880,
+"p": 1.0
+},
+{
+"text": "your",
+"startMs": 11880,
+"endMs": 12020,
+"p": 1.0
+},
+{
+"text": "screen",
+"startMs": 12020,
+"endMs": 12340,
+"p": 1.0
+},
+{
+"text": "right",
+"startMs": 12340,
+"endMs": 12600,
+"p": 0.99
+},
+{
+"text": "now.",
+"startMs": 12600,
+"endMs": 13000,
+"p": 1.0
+},
+{
+"text": "It",
+"startMs": 13480,
+"endMs": 13580,
+"p": 1.0
+},
+{
+"text": "starts",
+"startMs": 13580,
+"endMs": 13860,
+"p": 1.0
+},
+{
+"text": "in",
+"startMs": 13860,
+"endMs": 14080,
+"p": 1.0
+},
+{
+"text": "England",
+"startMs": 14080,
+"endMs": 14420,
+"p": 1.0
+},
+{
+"text": "in",
+"startMs": 14420,
+"endMs": 14680,
+"p": 0.97
+},
+{
+"text": "1917.",
+"startMs": 14680,
+"endMs": 15660,
+"p": 0.63
+},
+{
+"text": "Two",
+"startMs": 16520,
+"endMs": 16680,
+"p": 0.99
+},
+{
+"text": "young",
+"startMs": 16680,
+"endMs": 16900,
+"p": 1.0
+},
+{
+"text": "cousins",
+"startMs": 16900,
+"endMs": 17260,
+"p": 0.99
+},
+{
+"text": "borrow",
+"startMs": 17260,
+"endMs": 17600,
+"p": 0.99
+},
+{
+"text": "a",
+"startMs": 17600,
+"endMs": 17820,
+"p": 1.0
+},
+{
+"text": "camera",
+"startMs": 17820,
+"endMs": 18180,
+"p": 1.0
+},
+{
+"text": "and",
+"startMs": 18180,
+"endMs": 18520,
+"p": 0.98
+},
+{
+"text": "go",
+"startMs": 18520,
+"endMs": 18680,
+"p": 1.0
+},
+{
+"text": "down",
+"startMs": 18680,
+"endMs": 18960,
+"p": 1.0
+},
+{
+"text": "to",
+"startMs": 18960,
+"endMs": 19160,
+"p": 1.0
+},
+{
+"text": "a",
+"startMs": 19160,
+"endMs": 19280,
+"p": 0.99
+},
+{
+"text": "stream.",
+"startMs": 19280,
+"endMs": 19680,
+"p": 1.0
+},
+{
+"text": "Less",
+"startMs": 20160,
+"endMs": 20260,
+"p": 1.0
+},
+{
+"text": "than",
+"startMs": 20260,
+"endMs": 20420,
+"p": 1.0
+},
+{
+"text": "an",
+"startMs": 20420,
+"endMs": 20520,
+"p": 1.0
+},
+{
+"text": "hour",
+"startMs": 20520,
+"endMs": 20680,
+"p": 1.0
+},
+{
+"text": "later,",
+"startMs": 20680,
+"endMs": 21000,
+"p": 1.0
+},
+{
+"text": "they",
+"startMs": 21000,
+"endMs": 21220,
+"p": 1.0
+},
+{
+"text": "come",
+"startMs": 21220,
+"endMs": 21380,
+"p": 1.0
+},
+{
+"text": "back",
+"startMs": 21380,
+"endMs": 21640,
+"p": 1.0
+},
+{
+"text": "with",
+"startMs": 21640,
+"endMs": 21840,
+"p": 1.0
+},
+{
+"text": "this,",
+"startMs": 21840,
+"endMs": 22200,
+"p": 1.0
+},
+{
+"text": "tiny",
+"startMs": 22480,
+"endMs": 22740,
+"p": 0.83
+},
+{
+"text": "fairies",
+"startMs": 22740,
+"endMs": 23260,
+"p": 0.98
+},
+{
+"text": "dancing",
+"startMs": 23260,
+"endMs": 23600,
+"p": 0.94
+},
+{
+"text": "in",
+"startMs": 23600,
+"endMs": 23880,
+"p": 1.0
+},
+{
+"text": "front",
+"startMs": 23880,
+"endMs": 24040,
+"p": 1.0
+},
+{
+"text": "of",
+"startMs": 24040,
+"endMs": 24160,
+"p": 1.0
+},
+{
+"text": "a",
+"startMs": 24160,
+"endMs": 24280,
+"p": 1.0
+},
+{
+"text": "girl.",
+"startMs": 24280,
+"endMs": 24480,
+"p": 1.0
+},
+{
+"text": "The",
+"startMs": 24960,
+"endMs": 25060,
+"p": 1.0
+},
+{
+"text": "father",
+"startMs": 25060,
+"endMs": 25340,
+"p": 0.99
+},
+{
+"text": "develops",
+"startMs": 25340,
+"endMs": 25760,
+"p": 1.0
+},
+{
+"text": "it",
+"startMs": 25760,
+"endMs": 26000,
+"p": 1.0
+},
+{
+"text": "himself.",
+"startMs": 26000,
+"endMs": 26400,
+"p": 0.99
+},
+{
+"text": "He",
+"startMs": 26840,
+"endMs": 26940,
+"p": 1.0
+},
+{
+"text": "can't",
+"startMs": 26940,
+"endMs": 27200,
+"p": 1.0
+},
+{
+"text": "explain",
+"startMs": 27200,
+"endMs": 27580,
+"p": 1.0
+},
+{
+"text": "it.",
+"startMs": 27580,
+"endMs": 27880,
+"p": 1.0
+},
+{
+"text": "A",
+"startMs": 27880,
+"endMs": 28240,
+"p": 0.82
+},
+{
+"text": "photo",
+"startMs": 28240,
+"endMs": 28540,
+"p": 1.0
+},
+{
+"text": "expert",
+"startMs": 28540,
+"endMs": 29000,
+"p": 0.99
+},
+{
+"text": "checks",
+"startMs": 29000,
+"endMs": 29240,
+"p": 0.99
+},
+{
+"text": "it",
+"startMs": 29240,
+"endMs": 29500,
+"p": 0.99
+},
+{
+"text": "and",
+"startMs": 29500,
+"endMs": 29660,
+"p": 0.96
+},
+{
+"text": "says",
+"startMs": 29660,
+"endMs": 29840,
+"p": 0.99
+},
+{
+"text": "it's",
+"startMs": 29840,
+"endMs": 30080,
+"p": 0.96
+},
+{
+"text": "not",
+"startMs": 30080,
+"endMs": 30260,
+"p": 0.99
+},
+{
+"text": "a",
+"startMs": 30260,
+"endMs": 30420,
+"p": 0.99
+},
+{
+"text": "fake.",
+"startMs": 30420,
+"endMs": 30700,
+"p": 1.0
+},
+{
+"text": "So",
+"startMs": 31280,
+"endMs": 31340,
+"p": 0.98
+},
+{
+"text": "Conan",
+"startMs": 31340,
+"endMs": 31620,
+"p": 0.85
+},
+{
+"text": "Doyle,",
+"startMs": 31620,
+"endMs": 31980,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 32220,
+"endMs": 32280,
+"p": 0.96
+},
+{
+"text": "master",
+"startMs": 32280,
+"endMs": 32540,
+"p": 0.83
+},
+{
+"text": "of",
+"startMs": 32540,
+"endMs": 32720,
+"p": 1.0
+},
+{
+"text": "mysteries,",
+"startMs": 32720,
+"endMs": 33120,
+"p": 0.99
+},
+{
+"text": "writes",
+"startMs": 33260,
+"endMs": 33480,
+"p": 1.0
+},
+{
+"text": "a",
+"startMs": 33480,
+"endMs": 33660,
+"p": 1.0
+},
+{
+"text": "whole",
+"startMs": 33660,
+"endMs": 33860,
+"p": 1.0
+},
+{
+"text": "book",
+"startMs": 33860,
+"endMs": 34080,
+"p": 1.0
+},
+{
+"text": "about",
+"startMs": 34080,
+"endMs": 34340,
+"p": 1.0
+},
+{
+"text": "it.",
+"startMs": 34340,
+"endMs": 34580,
+"p": 1.0
+},
+{
+"text": "Now",
+"startMs": 35020,
+"endMs": 35080,
+"p": 0.86
+},
+{
+"text": "it's",
+"startMs": 35080,
+"endMs": 35280,
+"p": 0.95
+},
+{
+"text": "your",
+"startMs": 35280,
+"endMs": 35380,
+"p": 0.99
+},
+{
+"text": "turn",
+"startMs": 35380,
+"endMs": 35640,
+"p": 1.0
+},
+{
+"text": "to",
+"startMs": 35640,
+"endMs": 35820,
+"p": 1.0
+},
+{
+"text": "be",
+"startMs": 35820,
+"endMs": 35980,
+"p": 1.0
+},
+{
+"text": "Sherlock.",
+"startMs": 35980,
+"endMs": 36320,
+"p": 0.99
+},
+{
+"text": "One",
+"startMs": 36920,
+"endMs": 37040,
+"p": 0.99
+},
+{
+"text": "thing",
+"startMs": 37040,
+"endMs": 37240,
+"p": 1.0
+},
+{
+"text": "in",
+"startMs": 37240,
+"endMs": 37360,
+"p": 0.99
+},
+{
+"text": "this",
+"startMs": 37360,
+"endMs": 37500,
+"p": 0.99
+},
+{
+"text": "photo",
+"startMs": 37500,
+"endMs": 37820,
+"p": 1.0
+},
+{
+"text": "makes",
+"startMs": 37820,
+"endMs": 38100,
+"p": 0.99
+},
+{
+"text": "no",
+"startMs": 38100,
+"endMs": 38400,
+"p": 1.0
+},
+{
+"text": "sense.",
+"startMs": 38400,
+"endMs": 38720,
+"p": 1.0
+},
+{
+"text": "You",
+"startMs": 39120,
+"endMs": 39260,
+"p": 0.99
+},
+{
+"text": "have",
+"startMs": 39260,
+"endMs": 39440,
+"p": 1.0
+},
+{
+"text": "five",
+"startMs": 39440,
+"endMs": 39740,
+"p": 0.9
+},
+{
+"text": "seconds,",
+"startMs": 39740,
+"endMs": 40280,
+"p": 1.0
+},
+{
+"text": "find",
+"startMs": 40500,
+"endMs": 40720,
+"p": 0.99
+},
+{
+"text": "it.",
+"startMs": 40720,
+"endMs": 40940,
+"p": 1.0
+}
+]
