@@ -91,7 +91,7 @@ const Overlays = ({o, id}: {o: number; id: K}) => { const n = 5 - Math.floor((o 
 /** audioOnly: sound mix without drawing the shots (fast wav export) */
 export const ClueFairies = ({audioOnly}: {audioOnly?: boolean}) => {
   const f = useCurrentFrame(), o = (f / 30) * 1000, CA = useMemo(() => chunks(A), []), CB = useMemo(() => chunks(B), []);
-  let id: K = 'hook'; KEYS.forEach((k) => { if (o >= S[k]) id = k; });
+  let id: K = 'hook'; KEYS.forEach((k) => { if (f >= fr(S[k])) id = k; });
   const fl = ([S.snap, S.dance, S.saw, S.beck, S.water, S.back]).reduce((q, t, i) => Math.max(q, o >= t ? (i ? 0.45 : 1) * (1 - (o - t) / (i ? 130 : 420)) : 0), 0);
   return <AbsoluteFill style={{background: '#000'}}>
     {!audioOnly && <Shot id={id} o={o} />}
