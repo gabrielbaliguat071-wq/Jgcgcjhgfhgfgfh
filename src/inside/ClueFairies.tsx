@@ -1,12 +1,10 @@
 // "The Clue Is On Screen" #2: the Cottingley fairy photo (1917). Facts and sources in inside-impossible/videos/clue-002-fairies/SCRIPT.md
 // The historical photo and pages are shown as scanned; only cropping, zooms and highlights are added. The 3D parts are recreations.
 import {ThreeCanvas} from '@remotion/three';
-import {useLoader} from '@react-three/fiber';
-import {Suspense, useEffect, useMemo, useState, type ReactNode} from 'react';
+import {useEffect, useMemo, useState, type ReactNode} from 'react';
 import {AbsoluteFill, Audio, Img, Sequence, continueRender, delayRender, random, staticFile, useCurrentFrame} from 'remotion';
 import * as THREE from 'three';
 import '../mgFonts';
-import {Villager} from './ClueSickle';
 import {Captions, chunks, fr, loadWords, wordAt} from './kit/overlay';
 import {Cam, Env, Post, clamp01, gradientTex, lerp, lerp3, noiseTex, prog, smoother} from './kit/three';
 import rawA from './vo_clue2a.words.json';
@@ -17,9 +15,9 @@ const OFF = 200, A = loadWords(rawA as R, OFF), COUNT = A[A.length - 1].at + 480
 const a = (w: string, n = 0) => wordAt(A, w, n), b = (w: string, n = 0) => wordAt(B, w, n);
 export const CLUE2_MS = B[B.length - 1].at + 1700;
 const S = {
-  hook: 0, cover: a('the') - 100, miss: a('but') - 120, beck: a('england') - 200, cam: a('less') - 120, snap: a('with') - 60, dance: a('tiny') - 120, dark: a('the', 2) - 120, title: a('then') - 120,
-  expert: a('a', 5) - 120, world: a('so') - 120, book: a('he', 2) - 120, odd: a('but', 1) - 120, count: COUNT,
-  seen: b('did') - 100, water: b('look') - 60, sharp: b('now') - 120, still: b('they', 1) - 100, warn: b('someone') - 120, belief: b('and') - 100, truth: b('the', 5) - 120, pins: b('held') - 200, gift: b('the', 7) - 120, back: b('now', 1) - 120,
+  hook: 0, cover: a('the') - 100, miss: a('but') - 120, beck: a('england') - 200, cam: a('less') - 120, snap: a('with') - 60, dance: a('tiny') - 120, dark: a('the', 1) - 120, title: a('then') - 120,
+  expert: a('a', 3) - 120, world: a('so') - 120, book: a('he', 2) - 120, odd: a('but', 1) - 120, count: COUNT,
+  seen: b('did') - 100, water: b('look') - 60, sharp: b('now') - 120, still: b('they', 1) - 100, warn: b('someone') - 120, belief: b('and') - 100, truth: b('the', 4) - 120, pins: b('held') - 200, gift: b('the', 6) - 120, back: b('now', 1) - 120,
 };
 type K = keyof typeof S;
 const KEYS = Object.keys(S) as K[];
@@ -38,10 +36,10 @@ const Photo = ({cx, cy, s, top = 360, h = 1180, tint, children}: {cx: number; cy
 const Ring = ({x, y, w, h, k, c = '#FFD84A'}: {x: number; y: number; w: number; h: number; k: number; c?: string}) => <div style={{position: 'absolute', left: `${(x - w / 2) * 100}%`, top: `${(y - h / 2) * 100}%`, width: `${w * 100}%`, height: `${h * 100}%`,
   border: `9px solid ${c}`, borderRadius: '50%', opacity: k, transform: `scale(${1.35 - 0.35 * k})`, boxShadow: '0 0 26px rgba(0,0,0,.7)'}} />;
 /** a scanned page; the point (x,y) in scan px is placed at (540, sy) */
-const Scan = ({src, w, h, x, y, s, sy, rot = 0, children, dim = 0.55}: {src: string; w: number; h: number; x: number; y: number; s: number; sy: number; rot?: number; children?: ReactNode; dim?: number}) => <Dark src={src}>
+const Scan = ({src, w, h, x, y, s, sy, rot = 0, children, dim = 0.55, band}: {band?: boolean; src: string; w: number; h: number; x: number; y: number; s: number; sy: number; rot?: number; children?: ReactNode; dim?: number}) => <Dark src={src}>
   <div style={{position: 'absolute', left: 540 - x * s, top: sy - y * s, width: w * s, height: h * s, transformOrigin: `${x * s}px ${y * s}px`, transform: `rotate(${rot}deg)`, boxShadow: '0 20px 90px rgba(0,0,0,.8)'}}>
     <Img src={staticFile(`inside/clue2/${src}`)} style={{width: '100%', height: '100%'}} /><div style={{position: 'absolute', left: 0, top: 0, width: w, height: h, transformOrigin: '0 0', transform: `scale(${s})`}}>{children}</div></div>
-  <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(0,0,0,${dim}) 100%), linear-gradient(transparent 60%, rgba(0,0,0,.6) 64%, rgba(0,0,0,.6) 69%, transparent 75%)`}} /></Dark>;
+  <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(0,0,0,${dim}) 100%), linear-gradient(transparent 60%, rgba(0,0,0,.6) 64%, rgba(0,0,0,.6) 69%, transparent 75%)${band ? ', linear-gradient(rgba(0,0,0,.92) 17%, transparent 27%)' : ''}`}} /></Dark>;
 const Mark = ({x, y, w, h, k}: {x: number; y: number; w: number; h: number; k: number}) => <div style={{position: 'absolute', left: x, top: y, width: w * clamp01(k), height: h, background: 'rgba(255,212,40,.6)', mixBlendMode: 'multiply', borderRadius: 8}} />;
 
 // ---- 3D recreations ----------------------------------------------------------------------------------------------------------------
@@ -72,16 +70,38 @@ const Beck = ({m, o}: {m: M; o: number}) => { m.water.bumpMap!.offset.y = o / 90
   {Array.from({length: 420}, (_, i) => { const x = (random(`gx${i}`) - 0.35) * 6, z = 3.5 - random(`gz${i}`) * 9, h = 0.07 + 0.17 * random(`gh${i}`); if (Math.abs(x + 1.7 + 0.09 * (z + 4)) < 1.05) return null; return <mesh key={i} material={m.blade} position={[x, h / 2, z]} rotation={[0, i, 0.2 * Math.sin(i) + 0.06 * Math.sin(o / 500 + i)]}><coneGeometry args={[0.012, h, 4]} /></mesh>; })}</>; };
 const Walk = ({o, id}: {o: number; id: string}) => { const m = useSet(), t = prog(o, S.beck, S.cam), z = lerp(2.0, -1.2, t), st = (o - S.beck) / 620, c = smoother(prog(o, S.cam - 100, S.snap)), press = clamp01((o - S.snap + 260) / 120);
   if (id === 'cam') return <><Env bg={m.bg} fog={['#d6dfc6', 3, 24]} /><Lights /><Beck m={m} o={o} />
-    <group position={[0.35, 1.0, 0]}><Boxy m={m} flash={press} /><mesh position={[0.115, 0.02, 0.06]} scale={[0.024, 0.036, 0.05]}><sphereGeometry args={[1, 20, 14]} /><meshStandardMaterial color="#d9a27e" roughness={0.7} /></mesh><mesh position={[-0.1, -0.05, 0.02]} scale={[0.024, 0.045, 0.06]}><sphereGeometry args={[1, 20, 14]} /><meshStandardMaterial color="#d9a27e" roughness={0.7} /></mesh></group>
-    <group position={[0.35, 0, -0.42]}><Villager i={61} o={o} h={0.92} p={[0, 0, 0]} pose={{bun: true, face: true, color: '#d8d2c2', rot: 0, armR: [-1.25, 0, 0.12], armL: [-1.25, 0, -0.12]}} /></group>
-    <Cam p={lerp3([0.02, 1.12, 1.15], [0.28, 1.02, 0.72], c)} l={[0.35, lerp(1.08, 1.0, c), 0]} fov={42} near={0.02} /><Post focus={[0.35, 1.0, 0.12]} bokeh={2.4} bloom={0.25} /></>;
+    <group position={[0.35, 0.86, 0.02]}><Boxy m={m} flash={press} /></group><Girl p={[0.35, 0, -0.3]} h={0.95} rot={0} d={G1} hold />
+    <Cam p={lerp3([-0.05, 1.12, 1.5], [0.25, 0.98, 0.95], c)} l={[0.35, lerp(1.08, 0.97, c), 0]} fov={42} near={0.02} /><Post focus={[0.35, 0.95, 0.1]} bokeh={1.6} bloom={0.25} /></>;
   return <><Env bg={m.bg} fog={['#d6dfc6', 5, 26]} /><Lights /><Beck m={m} o={o} />
-    <Villager i={61} o={o} h={0.92} p={[0.25, 0, z]} pose={{bun: true, color: '#d8d2c2', rot: Math.PI - 0.1, walk: st, armR: [-0.75, 0, -0.05]}} /><Villager i={66} o={o} h={0.74} p={[0.95, 0, z + 0.25]} pose={{bun: true, color: '#b9c6cf', rot: Math.PI + 0.05, walk: st + 0.45}} />
-    <group position={[0.42, 0.72 + 0.012 * Math.sin(st * 12.6), z - 0.33]} scale={0.95}><Boxy m={m} /></group>
-    <Cam p={lerp3([1.5, 1.3, 5.1], [0.9, 1.05, 3.2], smoother(t))} l={lerp3([0.0, 0.85, -1], [0.1, 0.8, -3], smoother(t))} fov={48} /><Post focus={[0.6, 0.8, z]} bokeh={1.6} bloom={0.35} /></>; };
+    <Girl p={[0.25, 0, z]} h={0.98} rot={Math.PI - 0.12} walk={st} d={G1} /><Girl p={[0.86, 0, z + 0.2]} h={0.8} rot={Math.PI + 0.1} walk={st + 0.45} d={G2} />
+    <group position={[0.49, 0.62 + 0.012 * Math.sin(st * 12.6), z + 0.02]} scale={0.95}><Boxy m={m} /></group>
+    <Cam p={lerp3([1.5, 1.3, 5.1], [0.95, 1.0, 1.75], smoother(t))} l={lerp3([0.2, 0.85, -1], [0.45, 0.85, -3], smoother(t))} fov={46} /><Post focus={[0.6, 0.8, z]} bokeh={1.6} bloom={0.35} /></>; };
 
+type Dress = {dress: string; hair: string; ribbon: string; hat?: boolean};
+/** a 1917 schoolgirl in a short frock: h = height scale (1 = 1.6 m) */
+const Girl = ({p, h, rot, walk = 0, d, hold}: {p: [number, number, number]; h: number; rot: number; walk?: number; d: Dress; hold?: boolean}) => {
+  const m = useMemo(() => { const st = (c: string, r = 0.9, k?: string) => new THREE.MeshStandardMaterial({color: c, roughness: r, side: THREE.DoubleSide, ...(k ? {bumpMap: noiseTex(k, 512, 60, [6, 6]), bumpScale: 1.5} : {})});
+    const sk = new THREE.LatheGeometry([[0.27, 0.52], [0.25, 0.62], [0.2, 0.78], [0.145, 0.93], [0.14, 0.97]].map(([x, y]) => new THREE.Vector2(x, y)), 72); const q = sk.attributes.position as THREE.BufferAttribute;
+    for (let i = 0; i < q.count; i++) { const x = q.getX(i), z = q.getZ(i), a = Math.atan2(z, x), w = 1 + 0.075 * Math.sin(a * 15) * clamp01((0.95 - q.getY(i)) / 0.4); q.setX(i, x * w); q.setZ(i, z * w); } sk.computeVertexNormals();
+    return {sk, dress: st(d.dress, 0.95, 'cotton'), skin: st('#dba685', 0.65), hair: st(d.hair, 0.75, 'hair'), sock: st('#1e1c1b'), boot: st('#2b1a10', 0.5), rib: st(d.ribbon, 0.6), straw: st('#cfae6d', 1, 'straw'), eye: st('#241a14', 0.2), lip: st('#b0685a', 0.6)}; }, [d.dress, d.hair, d.ribbon]);
+  const c = Math.sin(walk * 6.28), bob = 0.012 * Math.abs(Math.cos(walk * 6.28));
+  return <group position={[p[0], p[1] + bob, p[2]]} rotation={[0, rot, 0]} scale={h}>
+    {[-1, 1].map((k) => <group key={k} position={[k * 0.065, 0.6, 0]} rotation={[-0.42 * k * c, 0, 0]}><mesh material={m.sock} position={[0, -0.24, 0]} castShadow><cylinderGeometry args={[0.05, 0.034, 0.5, 20]} /></mesh><mesh material={m.boot} position={[0, -0.53, 0.03]} scale={[0.045, 0.05, 0.09]} castShadow><sphereGeometry args={[1, 24, 16]} /></mesh></group>)}
+    <mesh geometry={m.sk} material={m.dress} rotation={[0, 0.03 * c, 0]} castShadow /><mesh material={m.rib} position={[0, 0.96, 0]}><cylinderGeometry args={[0.146, 0.15, 0.05, 40]} /></mesh>
+    <mesh material={m.dress} position={[0, 1.12, 0]} scale={[0.155, 0.2, 0.108]} castShadow><sphereGeometry args={[1, 40, 28]} /></mesh><mesh material={m.rib} position={[0, 0.96, -0.16]} rotation={[0, 0, 0.5]} scale={[0.09, 0.045, 0.03]}><sphereGeometry args={[1, 20, 14]} /></mesh>
+    {[-1, 1].map((k) => <group key={`a${k}`} position={[k * 0.15, 1.24, 0]} rotation={hold ? [-0.72, 0, k * -0.12] : [0.42 * k * c, 0, k * 0.13]}><mesh material={m.dress} position={[0, -0.06, 0]} scale={[0.062, 0.1, 0.062]} castShadow><sphereGeometry args={[1, 24, 18]} /></mesh><mesh material={m.dress} position={[0, -0.16, 0]} castShadow><cylinderGeometry args={[0.042, 0.036, 0.2, 18]} /></mesh>
+      <group position={[0, -0.26, 0]} rotation={[hold ? -0.85 : -0.2, 0, hold ? k * -0.42 : 0]}><mesh material={m.skin} position={[0, -0.11, 0]} castShadow><cylinderGeometry args={[0.029, 0.022, 0.23, 16]} /></mesh><mesh material={m.skin} position={[0, -0.25, 0]} scale={[0.026, 0.044, 0.03]}><sphereGeometry args={[1, 18, 14]} /></mesh></group></group>)}
+    <mesh material={m.skin} position={[0, 1.33, 0]}><cylinderGeometry args={[0.036, 0.042, 0.1, 18]} /></mesh><mesh material={m.skin} position={[0, 1.47, 0.008]} scale={[0.088, 0.112, 0.095]} castShadow><sphereGeometry args={[1, 40, 30]} /></mesh>
+    {[-1, 1].map((k) => <group key={`e${k}`}><mesh material={m.eye} position={[k * 0.033, 1.482, 0.094]} scale={[0.012, 0.014, 0.008]}><sphereGeometry args={[1, 16, 12]} /></mesh><mesh material={m.hair} position={[k * 0.034, 1.51, 0.096]} rotation={[0, 0, k * -0.12]}><boxGeometry args={[0.032, 0.006, 0.008]} /></mesh></group>)}
+    <mesh material={m.skin} position={[0, 1.458, 0.106]} scale={[0.011, 0.017, 0.013]}><sphereGeometry args={[1, 14, 10]} /></mesh><mesh material={m.lip} position={[0, 1.422, 0.095]} scale={[0.02, 0.005, 0.006]}><sphereGeometry args={[1, 14, 8]} /></mesh>
+    <mesh material={m.hair} position={[0, 1.495, -0.018]} scale={[0.102, 0.112, 0.1]} castShadow><sphereGeometry args={[1, 40, 28]} /></mesh>
+    {Array.from({length: 13}, (_, i) => { const a = -1.35 + i * 0.225, sw = 0.05 * c; return <mesh key={i} material={m.hair} position={[Math.sin(a) * 0.088, 1.31 + 0.015 * Math.sin(i * 3), -Math.cos(a) * 0.07 - 0.012]} rotation={[0.1 + sw, 0, Math.sin(a) * 0.12]} castShadow><capsuleGeometry args={[0.021, 0.26 + 0.05 * Math.sin(i * 5), 6, 12]} /></mesh>; })}
+    {d.hat ? <group position={[0, 1.56, -0.012]} rotation={[-0.1, 0, 0]}><mesh material={m.straw} castShadow><cylinderGeometry args={[0.2, 0.21, 0.012, 48]} /></mesh><mesh material={m.straw} position={[0, 0.045, 0]} castShadow><cylinderGeometry args={[0.092, 0.106, 0.085, 40]} /></mesh><mesh material={m.rib} position={[0, 0.022, 0]}><cylinderGeometry args={[0.108, 0.109, 0.028, 40]} /></mesh></group>
+      : <group position={[0, 1.585, -0.05]}>{[-1, 1].map((k) => <mesh key={k} material={m.rib} position={[k * 0.055, 0, 0]} rotation={[0, 0, k * 0.35]} scale={[0.058, 0.034, 0.02]} castShadow><sphereGeometry args={[1, 20, 14]} /></mesh>)}</group>}
+  </group>; };
+const G1: Dress = {dress: '#efe8d8', hair: '#6b3f22', ribbon: '#5f7d95', hat: true}, G2: Dress = {dress: '#b7c9d6', hair: '#4a2e1c', ribbon: '#f0e9dc'};
 const FA = [{n: 0, x: -0.36, z: 0.02, h: 0.46, w: 636 / 930}, {n: 2, x: 0.03, z: -0.05, h: 0.46, w: 616 / 938}, {n: 3, x: 0.38, z: 0.03, h: 0.5, w: 642 / 1026}];
-const Paper = ({o, id}: {o: number; id: string}) => { const m = useSet(), tx = useLoader(THREE.TextureLoader, FA.map((f) => staticFile(`inside/clue2/fairy${f.n}.png`)));
+const Paper = ({o, id, tx}: {o: number; id: string; tx: THREE.Texture[]}) => { const m = useSet();
   const mats = useMemo(() => tx.map((t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return {front: new THREE.MeshStandardMaterial({map: t, alphaTest: 0.5, roughness: 0.95, color: '#f3ecdd'}), back: new THREE.MeshStandardMaterial({alphaMap: undefined, map: t, alphaTest: 0.5, roughness: 1, color: '#d8cdb6', side: THREE.BackSide})}; }), [tx]);
   const t = smoother(prog(o, S.truth + 1500, S.pins)), k = smoother(prog(o, S.pins - 100, S.gift + 200)), an = id === 'pins' ? lerp(2.35, 2.75, k) : lerp(0, 1.45, t), Rr = id === 'pins' ? lerp(1.05, 0.8, k) : lerp(1.75, 1.5, t);
   return <><Env bg={m.bg} fog={['#d6dfc6', 3, 16]} /><Lights /><Beck m={m} o={o} />
@@ -92,10 +112,11 @@ const Paper = ({o, id}: {o: number; id: string}) => { const m = useSet(), tx = u
     {[[-0.62, 0.16], [0.12, 0.34], [0.66, 0.2]].map(([x, z], i) => <group key={i} position={[x, 0.0, z]} scale={0.8 + 0.3 * (i % 2)}><mesh material={m.white} position={[0, 0.05, 0]}><cylinderGeometry args={[0.012, 0.016, 0.1, 12]} /></mesh><mesh material={m.cap} position={[0, 0.1, 0]} scale={[0.05, 0.034, 0.05]}><sphereGeometry args={[1, 24, 14, 0, 6.3, 0, 1.6]} /></mesh></group>)}
     {Array.from({length: 150}, (_, i) => { const q = random(`fb${i}`) * 6.28, r = 0.55 + 0.75 * random(`fr${i}`), x = Math.cos(q) * r * 1.05, z = Math.sin(q) * r * 0.5, h = 0.05 + 0.1 * random(`fh${i}`), y = -0.32 + 0.42 * Math.sqrt(Math.max(0, 1 - (x / 1.5) ** 2 - (z / 0.75) ** 2)); return <mesh key={i} material={m.blade} position={[x, y + h / 2 - 0.01, z]} rotation={[0, i, 0.3 * Math.sin(i)]}><coneGeometry args={[0.007, h, 4]} /></mesh>; })}
     <Cam p={[Math.sin(an) * Rr + (id === 'pins' ? 0.1 : 0), lerp(0.42, 0.5, t), Math.cos(an) * Rr]} l={[0, 0.3, 0]} fov={id === 'pins' ? 44 : 46} near={0.02} /><Post focus={[0, 0.3, 0]} bokeh={1.8} bloom={0.25} /></>; };
-/** hold the frame until the cut-out textures are decoded */
-const Ready = ({onReady}: {onReady: () => void}) => { useEffect(() => { onReady(); }, [onReady]); return null; };
-const Three = ({id, o}: {id: string; o: number}) => { const [h] = useState(() => delayRender('fairy textures')); return <ThreeCanvas width={1080} height={1920} linear={false} shadows gl={{antialias: true}}>
-  <Suspense fallback={null}>{id === 'truth' || id === 'pins' ? <Paper o={o} id={id} /> : <Walk o={o} id={id} />}<Ready onReady={() => continueRender(h)} /></Suspense></ThreeCanvas>; };
+/** load the cut-outs before the canvas mounts, and hold the frame until then */
+const PaperShot = ({id, o}: {id: string; o: number}) => { const [tx, set] = useState<THREE.Texture[] | null>(null), [h] = useState(() => delayRender('fairy textures'));
+  useEffect(() => { const L = new THREE.TextureLoader(); Promise.all(FA.map((f) => L.loadAsync(staticFile(`inside/clue2/fairy${f.n}.png`)))).then((t) => { set(t); continueRender(h); }); }, [h]);
+  return tx ? <ThreeCanvas width={1080} height={1920} linear={false} shadows gl={{antialias: true}}><Paper o={o} id={id} tx={tx} /></ThreeCanvas> : null; };
+const Three = ({id, o}: {id: string; o: number}) => id === 'truth' || id === 'pins' ? <PaperShot id={id} o={o} /> : <ThreeCanvas width={1080} height={1920} linear={false} shadows gl={{antialias: true}}><Walk o={o} id={id} /></ThreeCanvas>;
 
 // ---- shots ------------------------------------------------------------------------------------------------------------------------
 const Shot = ({id, o}: {id: K; o: number}) => {
@@ -112,15 +133,15 @@ const Shot = ({id, o}: {id: K; o: number}) => {
       {[0, 1, 2].map((i) => <div key={i} style={{position: 'absolute', left: 100, top: 520 + i * 260 + 26 * Math.sin(o / 500 + i), width: 880, height: 46, background: 'linear-gradient(transparent, rgba(255,190,160,.13), transparent)', transform: `rotate(${3 * Math.sin(o / 700 + i * 2)}deg)`}} />)}
       <AbsoluteFill style={{background: 'rgba(255,52,26,.72)', mixBlendMode: 'multiply'}} /><AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, transparent 35%, rgba(0,0,0,.85) 100%)'}} /></AbsoluteFill>; }
     case 'title': return <Scan src="title.jpg" w={1747} h={2781} x={870} y={lerp(900, 760, t)} s={lerp(0.7, 0.98, t)} sy={820} rot={lerp(1.5, 0, t)}><Mark x={390} y={740} w={970} h={84} k={(d - 700) / 500} /></Scan>;
-    case 'expert': return <Scan src="plate.jpg" w={2781} h={1825} x={lerp(760, 1150, t)} y={1560} s={1.02} sy={930}><Mark x={778} y={1546} w={1408} h={32} k={(d - 250) / 700} /><Mark x={272} y={1579} w={1914} h={32} k={(d - 700) / 800} /></Scan>;
+    case 'expert': return <Scan band src="plate.jpg" w={2781} h={1825} x={lerp(760, 1150, t)} y={1560} s={1.02} sy={930}><Mark x={778} y={1546} w={1408} h={32} k={(d - 250) / 700} /><Mark x={272} y={1579} w={1914} h={32} k={(d - 700) / 800} /></Scan>;
     case 'world': return <AbsoluteFill style={{background: '#0d0b09', overflow: 'hidden'}}>{Array.from({length: 24}, (_, i) => { const q = clamp01((d - i * 62) / 200), x = ((i * 7) % 4) * 270 + 135 + (random(`wx${i}`) - 0.5) * 90, y = ((i * 5) % 6) * 320 + 160 + (random(`wy${i}`) - 0.5) * 90;
       return <Img key={i} src={staticFile('inside/clue2/photo.jpg')} style={{position: 'absolute', left: x - 215, top: y - 153, width: 430, height: 306, border: '10px solid #eee6d3', opacity: q, transform: `rotate(${(random(`wr${i}`) - 0.5) * 34}deg) scale(${1.7 - 0.7 * smoother(q)})`, boxShadow: '0 14px 34px rgba(0,0,0,.7)'}} />; })}<AbsoluteFill style={{background: 'linear-gradient(transparent 58%, rgba(0,0,0,.6) 64%, rgba(0,0,0,.6) 69%, transparent 76%)'}} /></AbsoluteFill>;
     case 'odd': return <Photo cx={0.5} cy={0.5} s={full} top={400} h={770} />;
     case 'count': case 'seen': return <Photo cx={0.5} cy={0.5} s={full} top={400} h={770} />;
-    case 'water': return <Photo cx={lerp(0.3, 0.12, smoother(clamp01(d / 900)))} cy={0.45} s={lerp(1.0, 1.75, smoother(clamp01(d / 1100))) * (1 + d / 60000)}><Ring x={0.075} y={0.47} w={0.2} h={0.62} k={clamp01((d - 700) / 250)} /></Photo>;
+    case 'water': return <Photo cx={lerp(0.3, 0.12, smoother(clamp01(d / 900)))} cy={0.45} s={lerp(1.0, 1.75, smoother(clamp01(d / 1100))) * (1 + d / 60000)}><Ring x={0.088} y={0.47} w={0.165} h={0.62} k={clamp01((d - 700) / 250)} /></Photo>;
     case 'sharp': return <Photo cx={lerp(0.55, 0.6, t)} cy={0.62} s={lerp(1.5, 2.15, t)} />;
     case 'still': return <Photo cx={0.235} cy={0.6} s={lerp(1.75, 1.95, l)} />;
-    case 'warn': return <Scan src="page28.jpg" w={1747} h={2781} x={898} y={lerp(1500, 1790, smoother(clamp01(d / 1300)))} s={lerp(0.62, 0.79, smoother(clamp01(d / 1300)))} sy={800}><Mark x={232} y={1757} w={1330} h={76} k={(d - 1200) / 700} /><Mark x={232} y={1836} w={1330} h={76} k={(d - 1800) / 600} /><Mark x={232} y={1914} w={370} h={76} k={(d - 2300) / 250} /></Scan>;
+    case 'warn': return <Scan band src="page28.jpg" w={1747} h={2781} x={898} y={lerp(1500, 1790, smoother(clamp01(d / 1300)))} s={lerp(0.62, 0.79, smoother(clamp01(d / 1300)))} sy={800}><Mark x={232} y={1757} w={1330} h={76} k={(d - 1200) / 700} /><Mark x={232} y={1836} w={1330} h={76} k={(d - 1800) / 600} /><Mark x={232} y={1914} w={370} h={76} k={(d - 2300) / 250} /></Scan>;
     case 'gift': return <AbsoluteFill style={{background: '#0d0b09'}}>
       <div style={{position: 'absolute', left: 0, top: 250, width: 1080, height: 690, overflow: 'hidden', background: '#f5ecd8'}}><Img src={staticFile('inside/clue2/gift.jpg')} style={{position: 'absolute', width: 1306 * 1.12, height: 1898 * 1.12, left: 540 - 672 * 1.12, top: 345 - 1090 * 1.12}} /><Ring x={0.55} y={0.55} w={0.42} h={0.95} k={clamp01((d - 1100) / 250)} c="#e2322a" /></div>
       <div style={{position: 'absolute', left: 0, top: 955, width: 1080, height: 690, overflow: 'hidden'}}><Img src={staticFile('inside/clue2/photo.jpg')} style={{position: 'absolute', width: PW * 1.5, height: PH * 1.5, left: 540 - 0.585 * PW * 1.5, top: 345 - 0.62 * PH * 1.5}} /><Ring x={0.64} y={0.5} w={0.42} h={1.0} k={clamp01((d - 1500) / 250)} c="#e2322a" /></div></AbsoluteFill>;
@@ -131,11 +152,11 @@ const Tag = ({children, top = 215}: {children: ReactNode; top?: number}) => <div
 const Overlays = ({o, id}: {o: number; id: K}) => { const n = 5 - Math.floor((o - S.count) / 1000), ph = ((o - S.count) % 1000) / 1000, d = o - S[id];
   return <>
     {id === 'hook' && <div style={{...big, top: 170, fontSize: 78, lineHeight: 1.1, transform: `scale(${1 + 0.1 * Math.exp(-o / 90)})`}}>Are these fairies <span style={{color: '#FFD84A'}}>REAL?</span></div>}
-    {id === 'cover' && <Tag>His real book, 1922</Tag>}
+    {id === 'cover' && <Tag top={1390}>His real book, 1922</Tag>}
     {id === 'miss' && <div style={{...big, top: 170, fontSize: 70, lineHeight: 1.1}}>He missed <span style={{color: '#ff4138'}}>one clue</span></div>}
     {(id === 'beck' || id === 'cam') && <Tag>Cottingley, England · 1917 (recreation)</Tag>}
     {id === 'snap' && <Tag top={430}>REAL PHOTO · July 1917</Tag>}
-    {id === 'title' && <Tag>Creator of Sherlock Holmes</Tag>}
+    {id === 'title' && <Tag top={1390}>Creator of Sherlock Holmes</Tag>}
     {id === 'expert' && <div style={{...big, top: 200, fontSize: 54, lineHeight: 1.16}}>“…not the slightest trace of… <span style={{color: '#FFD84A'}}>retouching</span>”<div style={{fontSize: 34, marginTop: 12}}>REAL caption printed under the photo</div></div>}
     {(id === 'count' || id === 'odd') && <div style={{...big, top: 200, fontSize: 78}}>Find the <span style={{color: '#ff4138'}}>clue</span></div>}
     {id === 'count' && <div style={{...big, top: 1370, fontSize: 230, lineHeight: 1, color: n <= 2 ? '#ff4138' : '#FFD84A', transform: `scale(${1 + 0.45 * Math.exp(-ph * 9)})`, opacity: 1 - 0.3 * ph}}>{Math.max(1, n)}</div>}
