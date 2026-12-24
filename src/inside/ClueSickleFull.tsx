@@ -173,13 +173,14 @@ const Overlays = ({o}: {o: number}) => {
   </>;
 };
 
-export const ClueSickleFull = () => {
+/** audioOnly: sound mix without drawing the shots (fast wav export) */
+export const ClueSickleFull = ({audioOnly}: {audioOnly?: boolean}) => {
   const f = useCurrentFrame(), o = (f / 30) * 1000, CA = useMemo(() => chunks(A), []), CB = useMemo(() => chunks(B), []);
   let id: string = 'wide'; KEYS.forEach((k) => { if (o >= S[k]) id = k; });
   const hard = [S.china, S.road, S.hut, S.bring, S.flies, S.page, S.back], fl = hard.reduce((q, t) => Math.max(q, o >= t ? 1 - (o - t) / 120 : 0), 0);
   const heat = (ms: number) => (ms >= S.count && ms < S.flies ? 0.3 : 0);
   return <AbsoluteFill style={{background: '#000'}}>
-    {id === 'page' ? <Page o={o} /> : id === 'china' ? <Teaser o={o} /> : <ThreeCanvas width={1080} height={1920} linear={false} shadows gl={{antialias: true}}>
+    {audioOnly ? null : id === 'page' ? <Page o={o} /> : id === 'china' ? <Teaser o={o} /> : <ThreeCanvas width={1080} height={1920} linear={false} shadows gl={{antialias: true}}>
       {['road', 'closer', 'stolen', 'wounds', 'hatred'].includes(id) ? <Road o={o} id={id} /> : id === 'hut' || id === 'shadow' ? <HutInside o={o} shadow={id === 'shadow'} /> : ['asks', 'owner', 'deny', 'look', 'kneel'].includes(id) ? <Owner o={o} /> : <Square o={o} id={id} />}</ThreeCanvas>}
     <AbsoluteFill style={{background: '#fff3d6', opacity: fl * 0.55}} />
     <Overlays o={o} />

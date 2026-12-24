@@ -70,7 +70,7 @@ const Beck = ({m, o}: {m: M; o: number}) => { m.water.bumpMap!.offset.y = o / 90
   {Array.from({length: 420}, (_, i) => { const x = (random(`gx${i}`) - 0.35) * 6, z = 3.5 - random(`gz${i}`) * 9, h = 0.07 + 0.17 * random(`gh${i}`); if (Math.abs(x + 1.7 + 0.09 * (z + 4)) < 1.05) return null; return <mesh key={i} material={m.blade} position={[x, h / 2, z]} rotation={[0, i, 0.2 * Math.sin(i) + 0.06 * Math.sin(o / 500 + i)]}><coneGeometry args={[0.012, h, 4]} /></mesh>; })}</>; };
 const Walk = ({o, id}: {o: number; id: string}) => { const m = useSet(), t = prog(o, S.beck, S.cam), z = lerp(2.0, -1.2, t), st = (o - S.beck) / 620, c = smoother(prog(o, S.cam - 100, S.snap)), press = clamp01((o - S.snap + 260) / 120);
   if (id === 'cam') return <><Env bg={m.bg} fog={['#d6dfc6', 3, 24]} /><Lights /><Beck m={m} o={o} />
-    <group position={[0.35, 0.86, 0.02]}><Boxy m={m} flash={press} /></group><Girl p={[0.35, 0, -0.3]} h={0.95} rot={0} d={G1} hold />
+    <group position={[0.35, 0.985, 0.03]} scale={1.3}><Boxy m={m} flash={press} /></group><Girl p={[0.35, 0, -0.3]} h={0.95} rot={0} d={G1} hold />
     <Cam p={lerp3([-0.05, 1.12, 1.5], [0.25, 0.98, 0.95], c)} l={[0.35, lerp(1.08, 0.97, c), 0]} fov={42} near={0.02} /><Post focus={[0.35, 0.95, 0.1]} bokeh={1.6} bloom={0.25} /></>;
   return <><Env bg={m.bg} fog={['#d6dfc6', 5, 26]} /><Lights /><Beck m={m} o={o} />
     <Girl p={[0.25, 0, z]} h={0.98} rot={Math.PI - 0.12} walk={st} d={G1} /><Girl p={[0.86, 0, z + 0.2]} h={0.8} rot={Math.PI + 0.1} walk={st + 0.45} d={G2} />
@@ -90,7 +90,7 @@ const Girl = ({p, h, rot, walk = 0, d, hold}: {p: [number, number, number]; h: n
     <mesh geometry={m.sk} material={m.dress} rotation={[0, 0.03 * c, 0]} castShadow /><mesh material={m.rib} position={[0, 0.96, 0]}><cylinderGeometry args={[0.146, 0.15, 0.05, 40]} /></mesh>
     <mesh material={m.dress} position={[0, 1.12, 0]} scale={[0.155, 0.2, 0.108]} castShadow><sphereGeometry args={[1, 40, 28]} /></mesh><mesh material={m.rib} position={[0, 0.96, -0.16]} rotation={[0, 0, 0.5]} scale={[0.09, 0.045, 0.03]}><sphereGeometry args={[1, 20, 14]} /></mesh>
     {[-1, 1].map((k) => <group key={`a${k}`} position={[k * 0.15, 1.24, 0]} rotation={hold ? [-0.72, 0, k * -0.12] : [0.42 * k * c, 0, k * 0.13]}><mesh material={m.dress} position={[0, -0.06, 0]} scale={[0.062, 0.1, 0.062]} castShadow><sphereGeometry args={[1, 24, 18]} /></mesh><mesh material={m.dress} position={[0, -0.16, 0]} castShadow><cylinderGeometry args={[0.042, 0.036, 0.2, 18]} /></mesh>
-      <group position={[0, -0.26, 0]} rotation={[hold ? -0.85 : -0.2, 0, hold ? k * -0.42 : 0]}><mesh material={m.skin} position={[0, -0.11, 0]} castShadow><cylinderGeometry args={[0.029, 0.022, 0.23, 16]} /></mesh><mesh material={m.skin} position={[0, -0.25, 0]} scale={[0.026, 0.044, 0.03]}><sphereGeometry args={[1, 18, 14]} /></mesh></group></group>)}
+      <group position={[0, -0.26, 0]} rotation={[hold ? -0.85 : -0.2, 0, hold ? k * -0.1 : 0]}><mesh material={m.skin} position={[0, -0.11, 0]} castShadow><cylinderGeometry args={[0.029, 0.022, 0.23, 16]} /></mesh><mesh material={m.skin} position={[0, -0.25, 0]} scale={[0.026, 0.044, 0.03]}><sphereGeometry args={[1, 18, 14]} /></mesh></group></group>)}
     <mesh material={m.skin} position={[0, 1.33, 0]}><cylinderGeometry args={[0.036, 0.042, 0.1, 18]} /></mesh><mesh material={m.skin} position={[0, 1.47, 0.008]} scale={[0.088, 0.112, 0.095]} castShadow><sphereGeometry args={[1, 40, 30]} /></mesh>
     {[-1, 1].map((k) => <group key={`e${k}`}><mesh material={m.eye} position={[k * 0.033, 1.482, 0.094]} scale={[0.012, 0.014, 0.008]}><sphereGeometry args={[1, 16, 12]} /></mesh><mesh material={m.hair} position={[k * 0.034, 1.51, 0.096]} rotation={[0, 0, k * -0.12]}><boxGeometry args={[0.032, 0.006, 0.008]} /></mesh></group>)}
     <mesh material={m.skin} position={[0, 1.458, 0.106]} scale={[0.011, 0.017, 0.013]}><sphereGeometry args={[1, 14, 10]} /></mesh><mesh material={m.lip} position={[0, 1.422, 0.095]} scale={[0.02, 0.005, 0.006]}><sphereGeometry args={[1, 14, 8]} /></mesh>
@@ -100,15 +100,15 @@ const Girl = ({p, h, rot, walk = 0, d, hold}: {p: [number, number, number]; h: n
       : <group position={[0, 1.585, -0.05]}>{[-1, 1].map((k) => <mesh key={k} material={m.rib} position={[k * 0.055, 0, 0]} rotation={[0, 0, k * 0.35]} scale={[0.058, 0.034, 0.02]} castShadow><sphereGeometry args={[1, 20, 14]} /></mesh>)}</group>}
   </group>; };
 const G1: Dress = {dress: '#efe8d8', hair: '#6b3f22', ribbon: '#5f7d95', hat: true}, G2: Dress = {dress: '#b7c9d6', hair: '#4a2e1c', ribbon: '#f0e9dc'};
-const FA = [{n: 0, x: -0.36, z: 0.02, h: 0.46, w: 636 / 930}, {n: 2, x: 0.03, z: -0.05, h: 0.46, w: 616 / 938}, {n: 3, x: 0.38, z: 0.03, h: 0.5, w: 642 / 1026}];
+const FA = [{n: 0, x: -0.29, z: 0.02, h: 0.46, w: 636 / 930}, {n: 2, x: 0.03, z: -0.05, h: 0.46, w: 616 / 938}, {n: 3, x: 0.31, z: 0.03, h: 0.5, w: 642 / 1026}];
 const Paper = ({o, id, tx}: {o: number; id: string; tx: THREE.Texture[]}) => { const m = useSet();
-  const mats = useMemo(() => tx.map((t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return {front: new THREE.MeshStandardMaterial({map: t, alphaTest: 0.5, roughness: 0.95, color: '#f3ecdd'}), back: new THREE.MeshStandardMaterial({alphaMap: undefined, map: t, alphaTest: 0.5, roughness: 1, color: '#d8cdb6', side: THREE.BackSide})}; }), [tx]);
-  const t = smoother(prog(o, S.truth + 1500, S.pins)), k = smoother(prog(o, S.pins - 100, S.gift + 200)), an = id === 'pins' ? lerp(2.35, 2.75, k) : lerp(0, 1.45, t), Rr = id === 'pins' ? lerp(1.05, 0.8, k) : lerp(1.75, 1.5, t);
+  const mats = useMemo(() => tx.map((t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return {front: new THREE.MeshStandardMaterial({map: t, alphaTest: 0.5, roughness: 0.95, color: '#ffffff', emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 0.32}), back: new THREE.MeshStandardMaterial({alphaMap: undefined, map: t, alphaTest: 0.5, roughness: 1, color: '#fff6e2', emissive: '#fff6e2', emissiveMap: t, emissiveIntensity: 0.3, side: THREE.BackSide})}; }), [tx]);
+  const t = smoother(prog(o, S.truth + 1500, S.pins)), k = smoother(prog(o, S.pins - 100, S.gift + 200)), an = id === 'pins' ? lerp(2.35, 2.75, k) : lerp(0, 1.45, t), Rr = id === 'pins' ? lerp(1.05, 0.8, k) : lerp(2.05, 1.6, t);
   return <><Env bg={m.bg} fog={['#d6dfc6', 3, 16]} /><Lights /><Beck m={m} o={o} />
     <mesh material={m.bank} position={[0, -0.32, 0]} scale={[1.5, 0.42, 0.75]} receiveShadow castShadow><sphereGeometry args={[1, 60, 40]} /></mesh>
     {FA.map((f, i) => { const y = 0.09 + 0.02 * (i === 1 ? 1 : 0), sw = 0.03 * Math.sin(o / 420 + i * 2); return <group key={i} position={[f.x, y, f.z]} rotation={[0, sw, 0]}>
       <mesh material={mats[i].front} position={[0, f.h / 2, 0]} castShadow><planeGeometry args={[f.h * f.w, f.h]} /></mesh><mesh material={mats[i].back} position={[0, f.h / 2, -0.002]}><planeGeometry args={[f.h * f.w, f.h]} /></mesh>
-      <mesh material={m.pin} position={[0.015, f.h * 0.3, -0.012]} rotation={[0.03, 0, 0]} castShadow><cylinderGeometry args={[0.0034, 0.0022, f.h * 0.95, 10]} /></mesh><mesh material={m.pearl} position={[0.015, f.h * 0.78, -0.004]}><sphereGeometry args={[0.013, 20, 14]} /></mesh></group>; })}
+      <mesh material={m.pin} position={[0.015, f.h * 0.3, -0.012]} rotation={[0.03, 0, 0]} castShadow><cylinderGeometry args={[0.0034, 0.0022, f.h * 0.95, 10]} /></mesh><mesh material={m.pearl} position={[0.015, f.h * 0.78, -0.02]}><sphereGeometry args={[0.013, 20, 14]} /></mesh></group>; })}
     {[[-0.62, 0.16], [0.12, 0.34], [0.66, 0.2]].map(([x, z], i) => <group key={i} position={[x, 0.0, z]} scale={0.8 + 0.3 * (i % 2)}><mesh material={m.white} position={[0, 0.05, 0]}><cylinderGeometry args={[0.012, 0.016, 0.1, 12]} /></mesh><mesh material={m.cap} position={[0, 0.1, 0]} scale={[0.05, 0.034, 0.05]}><sphereGeometry args={[1, 24, 14, 0, 6.3, 0, 1.6]} /></mesh></group>)}
     {Array.from({length: 150}, (_, i) => { const q = random(`fb${i}`) * 6.28, r = 0.55 + 0.75 * random(`fr${i}`), x = Math.cos(q) * r * 1.05, z = Math.sin(q) * r * 0.5, h = 0.05 + 0.1 * random(`fh${i}`), y = -0.32 + 0.42 * Math.sqrt(Math.max(0, 1 - (x / 1.5) ** 2 - (z / 0.75) ** 2)); return <mesh key={i} material={m.blade} position={[x, y + h / 2 - 0.01, z]} rotation={[0, i, 0.3 * Math.sin(i)]}><coneGeometry args={[0.007, h, 4]} /></mesh>; })}
     <Cam p={[Math.sin(an) * Rr + (id === 'pins' ? 0.1 : 0), lerp(0.42, 0.5, t), Math.cos(an) * Rr]} l={[0, 0.3, 0]} fov={id === 'pins' ? 44 : 46} near={0.02} /><Post focus={[0, 0.3, 0]} bokeh={1.8} bloom={0.25} /></>; };
@@ -168,12 +168,13 @@ const Overlays = ({o, id}: {o: number; id: K}) => { const n = 5 - Math.floor((o 
     {id === 'back' && <div style={{...big, top: 170, fontSize: 74}}>Fairies… or <span style={{color: '#FFD84A'}}>paper?</span></div>}
   </>; };
 
-export const ClueFairies = () => {
+/** audioOnly: sound mix without drawing the shots (fast wav export) */
+export const ClueFairies = ({audioOnly}: {audioOnly?: boolean}) => {
   const f = useCurrentFrame(), o = (f / 30) * 1000, CA = useMemo(() => chunks(A), []), CB = useMemo(() => chunks(B), []);
   let id: K = 'hook'; KEYS.forEach((k) => { if (o >= S[k]) id = k; });
   const fl = ([S.snap, S.dance, S.beck, S.water, S.truth, S.back]).reduce((q, t, i) => Math.max(q, o >= t ? (i ? 0.45 : 1) * (1 - (o - t) / (i ? 130 : 420)) : 0), 0);
   return <AbsoluteFill style={{background: '#000'}}>
-    <Shot id={id} o={o} /><AbsoluteFill style={{background: '#fff8e6', opacity: fl}} /><Overlays o={o} id={id} />
+    {!audioOnly && <Shot id={id} o={o} />}<AbsoluteFill style={{background: '#fff8e6', opacity: fl}} /><Overlays o={o} id={id} />
     <Captions o={o} C={CA} keyword={/^(real|sherlock|holmes|clue|1917|camera|fairies|dancing|arthur|conan|doyle|fake|sense|five)$/i} /><Captions o={o} C={CB} keyword={/^(waterfall|blurry|moving|sharp|warned|believed|1983|paper|pins|children's|fairies)$/i} />
     <Sequence from={fr(OFF)}><Audio src={staticFile('inside/vo_clue2a.wav')} /></Sequence><Sequence from={fr(OFFB)}><Audio src={staticFile('inside/vo_clue2b.wav')} /></Sequence>
     <Audio src={staticFile('inside/sfx/drone_dark.wav')} volume={0.13} loop /><Audio src={staticFile('music/Investigations.mp3')} volume={(q) => { const ms = (q / 30) * 1000; return ms > S.count && ms < S.seen ? 0.16 : 0.075; }} />
